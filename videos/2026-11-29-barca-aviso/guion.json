@@ -1,0 +1,290 @@
+{
+ "titulo": "El Barcelona nació de un aviso en el diario (29/11/1899)",
+ "paleta": "diario",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Gamper": "Gámper",
+   "Walter Wild": "Uálter Uíld",
+   "Barça": "Barsa"
+  }
+ },
+ "fuentes": [
+  "https://www.fcbarcelona.es/es/noticias/4153324/125-anos-del-anuncio-de-los-deportes",
+  "https://www.fcbarcelona.es/es/noticias/4205940/aquella-noche-de-un-29-de-noviembre-en-el-gimnasio-sole",
+  "https://en.wikipedia.org/wiki/Joan_Gamper",
+  "https://en.wikipedia.org/wiki/History_of_FC_Barcelona",
+  "https://commons.wikimedia.org/wiki/File:Los_Deportes_(22-10-1899).png"
+ ],
+ "lineas": [
+  {
+   "say": "Un aviso en el diario fundó al Barcelona.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Barcelona, 1899",
+    "palabras": [
+     {
+      "texto": "UN AVISO",
+      "en": "aviso"
+     },
+     {
+      "texto": "EN EL DIARIO",
+      "en": "diario"
+     },
+     {
+      "texto": "*FUNDÓ AL BARÇA*",
+      "en": "Barcelona"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Octubre de mil ochocientos noventa y nueve. Un joven suizo vive en Barcelona: Hans Gamper.",
+   "sub": "Octubre de 1899. Un joven suizo vive en Barcelona: Hans Gamper.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "un suizo en Barcelona",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hans_Gamper_1896.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Hans_Gamper_1896.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Hans Gamper, 1896"
+    },
+    "palabras": [
+     {
+      "texto": "HANS *GAMPER*",
+      "en": "Gamper"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Quiere jugar al fútbol. Entonces publica un aviso en el semanario Los Deportes.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "22 de octubre de 1899",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "LOS DEPORTES",
+     "titular": "NOTAS DE SPORT"
+    },
+    "palabras": [
+     {
+      "texto": "UN *AVISO*",
+      "en": "aviso"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Busca aficionados: que pasen por la redacción los martes y viernes, de nueve a once de la noche.",
+   "sub": "Busca aficionados: que pasen por la redacción los martes y viernes, de 9 a 11 de la noche.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el aviso original",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Los_Deportes_%2822-10-1899%29.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Los_Deportes_(22-10-1899).png",
+     "credito": "Los Deportes (1899) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Los Deportes, 22/10/1899"
+    },
+    "lupa": {
+     "x": 0.5,
+     "y": 0.87,
+     "z": 0.3,
+     "en": "martes"
+    }
+   }
+  },
+  {
+   "say": "El veintinueve de noviembre, a la noche, se juntan en el Gimnasio Solé.",
+   "sub": "El 29 de noviembre, a la noche, se juntan en el Gimnasio Solé.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "rasgado",
+    "etiqueta": "Gimnasio Solé",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 29,
+     "mes": "NOVIEMBRE",
+     "anio": 1899
+    },
+    "palabras": [
+     {
+      "texto": "LA *REUNIÓN*",
+      "en": "juntan"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Suizos, ingleses, alemanes y catalanes. Esa noche nace el Fútbol Club Barcelona.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "los fundadores",
+    "items": [
+     "Suizos",
+     "Ingleses",
+     "Alemanes",
+     "Catalanes"
+    ],
+    "remate": "NACE EL BARÇA"
+   }
+  },
+  {
+   "say": "¿Y el primer presidente? No fue Gamper. Fue otro suizo: Walter Wild.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "primer presidente",
+    "palabras": [
+     {
+      "texto": "GAMPER",
+      "en": "Gamper",
+      "tachar_en": "otro"
+     },
+     {
+      "texto": "*WALTER WILD*",
+      "en": "Walter"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El primer partido, el ocho de diciembre, lo perdieron uno a cero con un equipo de ingleses.",
+   "sub": "El primer partido, el 8 de diciembre, lo perdieron 1 a 0 con un equipo de ingleses.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "8 de diciembre de 1899",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "COLONIA INGLESA",
+       1
+      ],
+      [
+       "BARCELONA",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*DEBUT*",
+      "en": "partido"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Gamper jugó de capitán, y después presidió el club cinco veces.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "el fundador",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Joan_Gamper_1910_year.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Joan_Gamper_1910_year.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Joan Gamper, 1910"
+    },
+    "palabras": [
+     {
+      "texto": "*5 VECES*",
+      "en": "cinco"
+     },
+     {
+      "texto": "PRESIDENTE",
+      "en": "presidió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoy el Barça cumple ciento veintisiete años. ¿Vos lo sabías? Contalo en los comentarios.",
+   "sub": "Hoy el Barça cumple 127 años. ¿Vos lo sabías? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     {
+      "texto": "127 AÑOS",
+      "en": "ciento"
+     },
+     {
+      "texto": "*DE UN AVISO*",
+      "en": "años"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Barcelona, 1899",
+     "lugar": "Gimnasio Solé",
+     "colores": [
+      "#A50044",
+      "#004D98"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El Barcelona nació de un aviso en el diario #shorts",
+  "descripcion": "El 22 de octubre de 1899, el suizo Hans (Joan) Gamper publicó un aviso en el semanario Los Deportes buscando aficionados al fútbol para armar partidos en Barcelona. El 29 de noviembre de 1899, en el Gimnasio Solé, un grupo de suizos, ingleses, alemanes y catalanes fundó el Fútbol Club Barcelona. El primer presidente fue otro suizo, Walter Wild; Gamper fue capitán y más tarde presidió el club cinco veces. El primer partido, el 8 de diciembre de 1899, terminó 1-0 para un equipo de la colonia inglesa. Fotos: Wikimedia Commons (dominio público). ¿Lo sabías?",
+  "hashtags": [
+   "barcelona",
+   "barça",
+   "futbol",
+   "historia",
+   "gamper",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "titulo": "Gato Barbieri, el rosarino del Último tango en París",
+ "paleta": "neon",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ciudad",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Schifrin": "Shífrin",
+   "Bertolucci": "Bertolúchi",
+   "Cherry": "Chérri",
+   "Grammy": "Grami"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Gato_Barbieri",
+  "https://www.grammy.com/awards/categories/best-instrumental-composition/1974/",
+  "https://www.voanews.com/amp/jazz-musician-gato-barbieri-dies-at-83/3266639.html",
+  "https://www.lanacion.com.ar/la-nacion-revista/gato-barbieri-la-trastienda-de-el-ultimo-tango-en-paris-musica-para-una-obra-revulsiva-y-genial-nid27112022/",
+  "https://www.lanacion.com.ar/espectaculos/las-siete-vidas-de-gato-barbieri-nid1845528/"
+ ],
+ "lineas": [
+  {
+   "say": "Un Gato de Rosario ganó un Grammy.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "jazz argentino",
+    "palabras": [
+     {
+      "texto": "UN *GATO*",
+      "en": "Gato"
+     },
+     {
+      "texto": "DE ROSARIO",
+      "en": "Rosario"
+     },
+     {
+      "texto": "GANÓ UN GRAMMY",
+      "en": "Grammy"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Leandro Barbieri nació en Rosario el veintiocho de noviembre de mil novecientos treinta y dos.",
+   "sub": "Leandro Barbieri nació en Rosario el 28 de noviembre de 1932.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "zoom",
+    "kicker": "Rosario, Santa Fe",
+    "palabras": [
+     {
+      "texto": "28 DE NOVIEMBRE",
+      "en": "veintiocho"
+     },
+     {
+      "texto": "*1932*",
+      "en": "treinta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En los años cincuenta corría de club en club con el saxo para tocar. Por eso le dijeron Gato.",
+   "sub": "En los años 50 corría de club en club con el saxo para tocar. Por eso le dijeron Gato.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Argentina, años 50",
+    "objeto": {
+     "tipo": "reloj",
+     "hora": "23:30"
+    },
+    "palabras": [
+     {
+      "texto": "DE CLUB",
+      "en": "club"
+     },
+     {
+      "texto": "EN *CLUB*",
+      "en": "en club"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tocó con Lalo Schifrin, se fue a Europa y grabó jazz con Don Cherry.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "el camino del Gato",
+    "items": [
+     "Lalo Schifrin",
+     "Europa",
+     "Don Cherry"
+    ],
+    "numerada": true
+   }
+  },
+  {
+   "say": "En Roma se hizo amigo de un director de cine: Bernardo Bertolucci.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Roma",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "BERTOLUCCI"
+    },
+    "palabras": [
+     {
+      "texto": "*CINE*",
+      "en": "cine"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un día, Bertolucci le pidió la música de su película más polémica: Último tango en París.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "rasgado",
+    "etiqueta": "1972",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Último tango en París"
+    },
+    "palabras": [
+     {
+      "texto": "LA *MÚSICA*",
+      "en": "música"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bertolucci llevó a Marlon Brando a verlo en vivo. Brando quedó cautivado.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "en vivo",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Gato_barbieri.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Gato_barbieri.jpg",
+     "credito": "Pino alpino / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Gato Barbieri en concierto, 1987"
+    },
+    "palabras": [
+     {
+      "texto": "*BRANDO*",
+      "en": "Brando"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con esa música ganó el Grammy en mil novecientos setenta y cuatro.",
+   "sub": "Con esa música ganó el Grammy en 1974.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "kicker": "mejor composición instrumental",
+    "palabras": [
+     {
+      "texto": "EL *GRAMMY*",
+      "en": "Grammy"
+     },
+     {
+      "texto": "1974",
+      "en": "setenta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y quedó su marca: un saxo que suena como un quejido y el sombrero negro de ala ancha.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "su marca",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gato_Barbieri.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Gato_Barbieri.JPG",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Leandro «Gato» Barbieri"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.08,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.34,
+     "texto": "el sombrero",
+     "en": "sombrero"
+    }
+   }
+  },
+  {
+   "say": "Rosario le dio al mundo un Gato. ¿Lo escuchaste alguna vez? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     {
+      "texto": "¿LO ESCUCHASTE",
+      "en": "escuchaste"
+     },
+     {
+      "texto": "*ALGUNA VEZ?*",
+      "en": "vez"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Gato Barbieri"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El rosarino que ganó un Grammy con Último tango en París #shorts",
+  "descripcion": "Leandro «Gato» Barbieri nació en Rosario el 28 de noviembre de 1932. En los años 50 le pusieron «Gato» por cómo corría de club en club con el saxo. Tocó con Lalo Schifrin, se fue a Europa y grabó con Don Cherry. En Roma conoció a Bernardo Bertolucci, que le encargó la música de «Último tango en París» (1972); con ella ganó el Grammy 1974 a la mejor composición instrumental. Su sonido de saxo tenor y su sombrero negro de ala ancha fueron su marca. Murió en Nueva York en 2016. Fotos: Wikimedia Commons (dominio público). ¿Lo escuchaste alguna vez?",
+  "hashtags": [
+   "gatobarbieri",
+   "jazz",
+   "rosario",
+   "musica",
+   "grammy",
+   "shorts"
+  ],
+  "categoria_youtube": "10"
+ }
+}
