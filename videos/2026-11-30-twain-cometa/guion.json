@@ -1,0 +1,255 @@
+{
+ "titulo": "Mark Twain llegó y se fue con el cometa Halley",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ninguno",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Twain": "Tuéin",
+   "Sawyer": "Sóier",
+   "Huckleberry": "Jákelberi",
+   "Halley": "Jálei"
+  }
+ },
+ "fuentes": [
+  "https://www.snopes.com/fact-check/mark-twain-halleys-comet/",
+  "https://www.pbs.org/newshour/health/mark-twains-weird-but-perfect-ending",
+  "https://www.gutenberg.org/cache/epub/2987/pg2987.html",
+  "https://en.wikipedia.org/wiki/Mark_Twain",
+  "https://en.wikipedia.org/wiki/Halley%27s_Comet",
+  "https://commons.wikimedia.org/wiki/File:Mark_Twain_called_by_death.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Llegó con un cometa y se fue con él.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "LLEGÓ CON",
+      "en": "llegó"
+     },
+     {
+      "texto": "UN *COMETA*",
+      "en": "cometa"
+     },
+     {
+      "texto": "SE FUE CON ÉL",
+      "en": "fue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Samuel Clemens, el escritor Mark Twain, nació el treinta de noviembre de mil ochocientos treinta y cinco.",
+   "sub": "Samuel Clemens, el escritor Mark Twain, nació el 30 de noviembre de 1835.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Samuel Clemens",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mark_Twain_LCCN2004672770.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Mark_Twain_LCCN2004672770.jpg",
+     "credito": "Biblioteca del Congreso de EE.UU. / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Mark Twain, 1907"
+    },
+    "palabras": [
+     {
+      "texto": "MARK *TWAIN*",
+      "en": "Twain"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dos semanas antes, el cometa Halley había pasado cerca del Sol.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "el Halley, en 1835",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 16,
+     "mes": "noviembre",
+     "anio": 1835
+    },
+    "palabras": [
+     {
+      "texto": "*HALLEY*",
+      "en": "Halley"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Es el cometa que vuelve más o menos cada setenta y seis años.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "derecha",
+    "numero": 76,
+    "en": "setenta",
+    "sufijo": " años",
+    "etiqueta": "el Halley vuelve cada",
+    "palabra": "MÁS O MENOS",
+    "palabra_en": "vuelve"
+   }
+  },
+  {
+   "say": "Twain se hizo famoso con Tom Sawyer y Huckleberry Finn.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "sus libros más famosos",
+    "items": [
+     {
+      "texto": "Tom Sawyer",
+      "en": "Sawyer"
+     },
+     {
+      "texto": "Huckleberry Finn",
+      "en": "Huckleberry"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos nueve dijo: llegué con el cometa Halley. Vuelve el año que viene, y espero irme con él.",
+   "sub": "En 1909 dijo: \"Llegué con el cometa Halley. Vuelve el año que viene, y espero irme con él.\"",
+   "emocion": 0.6,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "zoom",
+    "texto": "Llegué con el cometa Halley en 1835. Vuelve el año que viene, y *espero irme con él*.",
+    "autor": "Mark Twain, 1909 (según su biógrafo A. B. Paine)"
+   }
+  },
+  {
+   "say": "Y agregó que Dios seguro diría: llegaron juntos, tienen que irse juntos.",
+   "emocion": 0.6,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "LLEGARON",
+      "en": "llegaron"
+     },
+     {
+      "texto": "JUNTOS",
+      "en": "juntos"
+     },
+     {
+      "texto": "*SE VAN JUNTOS*",
+      "en": "irse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El veinte de abril de mil novecientos diez, el Halley volvió a pasar cerca del Sol.",
+   "sub": "El 20 de abril de 1910, el Halley volvió a pasar cerca del Sol.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "rasgado",
+    "etiqueta": "el Halley, en 1910",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Halley%27s_comet_1910.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Halley%27s_comet_1910.jpg",
+     "credito": "Harvard College Observatory / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "El cometa Halley, abril de 1910",
+     "profundidad": false
+    },
+    "palabras": [
+     {
+      "texto": "20/4/1910",
+      "en": "veinte"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Al día siguiente, Mark Twain murió.",
+   "emocion": 0.8,
+   "pausa": 1.0,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "San Francisco, 22/4/1910",
+    "destello": false,
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mark_Twain_called_by_death.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Mark_Twain_called_by_death.jpg",
+     "credito": "The San Francisco Call, 22/4/1910 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "The San Francisco Call, 1910",
+     "profundidad": false
+    },
+    "lupa": {
+     "x": 0.9,
+     "y": 0.17,
+     "z": 0.3,
+     "en": "murió"
+    }
+   }
+  },
+  {
+   "say": "Su cometa volvió en mil novecientos ochenta y seis. ¿Vos lo viste? Contalo en los comentarios.",
+   "sub": "Su cometa volvió en 1986. ¿Vos lo viste? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     "¿VOS LO",
+     "*VISTE*?"
+    ],
+    "cta": "¿Viste el Halley en 1986? Contalo en los comentarios."
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Mark Twain llegó y se fue con el cometa Halley #shorts",
+  "descripcion": "Mark Twain nació el 30 de noviembre de 1835, dos semanas después de que el cometa Halley pasara cerca del Sol. En 1909 dijo que esperaba irse con él… y murió el 21 de abril de 1910, un día después de que el Halley volviera a pasar. ¿Vos lo viste en 1986?",
+  "hashtags": [
+   "marktwain",
+   "cometahalley",
+   "historia",
+   "efemerides",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": 27
+ }
+}

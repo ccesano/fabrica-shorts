@@ -1,0 +1,277 @@
+{
+ "titulo": "El primer partido oficial entre países terminó 0 a 0 (30/11/1872)",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Queen's Park": "Kuíns Park"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/1872_Scotland_v_England_football_match",
+  "https://www.thefa.com/news/2014/nov/18/england-v-scotland-the-oldest-international",
+  "https://www.scottishsporthistory.com/scotland-v-england-1872.html",
+  "https://nationalfootballmuseum.com/stories/worlds-first-international",
+  "https://commons.wikimedia.org/wiki/File:England_v_scotland_1872_ad.jpg",
+  "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "El primer partido oficial: cero a cero.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "entre dos países",
+    "palabras": [
+     {
+      "texto": "EL PRIMER",
+      "en": "primer"
+     },
+     {
+      "texto": "PARTIDO OFICIAL",
+      "en": "oficial"
+     },
+     {
+      "texto": "*0 A 0*",
+      "en": "cero"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue un treinta de noviembre, como hoy, de mil ochocientos setenta y dos, en Glasgow.",
+   "sub": "Fue un 30 de noviembre, como hoy, de 1872, en Glasgow.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "arriba",
+    "kicker": "Glasgow, Escocia",
+    "palabras": [
+     {
+      "texto": "30 DE NOVIEMBRE",
+      "en": "noviembre"
+     },
+     {
+      "texto": "*1872*",
+      "en": "setenta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Escocia contra Inglaterra, en una cancha de cricket. La entrada costaba un chelín.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "el aviso del partido",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/England_v_scotland_1872_ad.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:England_v_scotland_1872_ad.jpg",
+     "credito": "Autor desconocido, 1872 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Aviso del partido, 1872",
+     "profundidad": false
+    },
+    "marca": {
+     "forma": "subrayado",
+     "x": 0.16,
+     "y": 0.91,
+     "w": 0.68,
+     "h": 0.07,
+     "texto": "un chelín",
+     "en": "chelín"
+    }
+   }
+  },
+  {
+   "say": "Fueron unas cuatro mil personas a verlo.",
+   "emocion": 0.5,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 4000,
+    "en": "cuatro mil",
+    "etiqueta": "espectadores",
+    "palabra": "EN LA CANCHA",
+    "palabra_en": "verlo"
+   }
+  },
+  {
+   "say": "Los once escoceses eran de un mismo club: el Queen's Park.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "el equipo escocés",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Glasgow, 1872",
+     "titular": "Los once, del Queen's Park"
+    },
+    "palabras": [
+     {
+      "texto": "UN SOLO *CLUB*",
+      "en": "club"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Escocia jugó de azul oscuro. Inglaterra, de blanco.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "zoom",
+    "kicker": "las camisetas",
+    "partes": [
+     {
+      "palabra": {
+       "texto": "*AZUL*",
+       "en": "azul"
+      },
+      "objeto": {
+       "tipo": "camiseta",
+       "base": "#1d2b53",
+       "color": "#ffffff",
+       "estilo": "lisa",
+       "nombre": "ESCOCIA",
+       "numero": 11
+      }
+     },
+     {
+      "palabra": {
+       "texto": "BLANCO",
+       "en": "blanco"
+      },
+      "objeto": {
+       "tipo": "camiseta",
+       "base": "#f4f4f4",
+       "color": "#1d2b53",
+       "estilo": "lisa",
+       "nombre": "INGLATERRA",
+       "numero": 11
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y no había travesaño: arriba del arco había una cinta.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "TRAVESAÑO",
+      "en": "travesaño",
+      "tachar_en": "cinta"
+     },
+     {
+      "texto": "*UNA CINTA*",
+      "en": "cinta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Escocia metió un gol, pero se lo anularon: la pelota pasó por encima de la cinta.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "izquierda",
+    "etiqueta": "primer tiempo",
+    "sentido": "derecha",
+    "rivales": 2,
+    "arquero": "parado",
+    "resultado": "afuera",
+    "corrida_en": "metió",
+    "remate_en": "pasó",
+    "arquero_color": "#f2f2f2",
+    "rival_color": "#f2f2f2",
+    "palabras": [
+     {
+      "texto": "ANULADO",
+      "en": "anularon"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Terminó cero a cero. No hay fotos: los jugadores no le aseguraron al fotógrafo que le comprarían las copias.",
+   "sub": "Terminó 0 a 0. No hay fotos: los jugadores no le aseguraron al fotógrafo que le comprarían las copias.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "dibujo de William Ralston",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/1872_engl_v_scotland_ralston.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:1872_engl_v_scotland_ralston.jpg",
+     "credito": "William Ralston (1848-1911) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Escocia-Inglaterra, 1872"
+    },
+    "palabras": [
+     {
+      "texto": "*SIN FOTOS*",
+      "en": "fotos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así empezó todo. ¿Cuál fue el primer partido que viste en la cancha? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     "ASÍ EMPEZÓ",
+     "*TODO*"
+    ],
+    "cta": "¿Cuál fue tu primer partido en la cancha?",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El primer partido oficial entre países terminó 0 a 0 #shorts",
+  "descripcion": "Un 30 de noviembre, como hoy, pero de 1872, Escocia e Inglaterra jugaron en Glasgow el primer partido internacional oficial de la historia. Una cancha de cricket, unos 4.000 espectadores, un chelín la entrada, una cinta en lugar de travesaño… y cero a cero. Dibujos de William Ralston (dominio público). ¿Cuál fue tu primer partido en la cancha?",
+  "hashtags": [
+   "futbol",
+   "historiadelfutbol",
+   "escocia",
+   "inglaterra",
+   "efemerides",
+   "shorts"
+  ],
+  "categoria_youtube": 17
+ }
+}
