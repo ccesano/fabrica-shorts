@@ -1,0 +1,276 @@
+{
+ "titulo": "Rosa Parks no se levantó del asiento",
+ "paleta": "banda",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.history.com/articles/rosa-parks",
+  "https://www.history.com/articles/montgomery-bus-boycott",
+  "https://docsteach.org/document/police-report-on-arrest-of-rosa-parks/",
+  "https://www.americanheritage.com/tired-giving",
+  "https://www.history.com/articles/10-things-you-may-not-know-about-rosa-parks",
+  "https://encyclopediaofalabama.org/media/rosa-parkss-symbolic-bus-ride-1956/"
+ ],
+ "lineas": [
+  {
+   "say": "Dijo que no, y cambió un país.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Estados Unidos, 1955",
+    "palabras": [
+     {
+      "texto": "DIJO QUE *NO*",
+      "en": "no"
+     },
+     {
+      "texto": "Y CAMBIÓ",
+      "en": "cambió"
+     },
+     {
+      "texto": "UN PAÍS",
+      "en": "país"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Primero de diciembre de mil novecientos cincuenta y cinco. Montgomery, Alabama.",
+   "sub": "1 de diciembre de 1955. Montgomery, Alabama.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "arriba",
+    "palabras": [
+     {
+      "texto": "1/12/1955",
+      "en": "Primero"
+     },
+     {
+      "texto": "MONTGOMERY",
+      "en": "Montgomery"
+     },
+     {
+      "texto": "ALABAMA",
+      "en": "Alabama"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Rosa Parks tenía cuarenta y dos años y era costurera en una tienda.",
+   "sub": "Rosa Parks tenía 42 años y era costurera en una tienda.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Rosa Parks",
+    "palabras": [
+     {
+      "texto": "*COSTURERA*",
+      "en": "costurera"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Rosa_Parks_1955_2_%28cropped%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_1955_2_(cropped).jpg",
+     "credito": "Associated Press / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Rosa Parks, 5 de diciembre de 1955"
+    }
+   }
+  },
+  {
+   "say": "En los colectivos de la ciudad, los negros iban atrás, y tenían que ceder el asiento a los blancos.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "la ley de la ciudad",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "MONTGOMERY CITY LINES",
+     "nombre": "Cleveland Avenue",
+     "campos": {
+      "FECHA": "1/12/1955",
+      "CIUDAD": "MONTGOMERY"
+     },
+     "talon": "BUS"
+    },
+    "palabras": [
+     {
+      "texto": "*ATRÁS*",
+      "en": "atrás"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Volvía del trabajo. El chofer les ordenó a cuatro que se levantaran. Tres obedecieron. Ella, no.",
+   "emocion": 0.7,
+   "pausa": 0.7,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "lista",
+    "transicion": "derecha",
+    "etiqueta": "la orden del chofer",
+    "items": [
+     {
+      "texto": "Se levanta",
+      "en": "Tres"
+     },
+     {
+      "texto": "Se levanta",
+      "en": "obedecieron"
+     },
+     {
+      "texto": "Se levanta",
+      "en": "obedecieron"
+     }
+    ],
+    "remate": {
+     "texto": "ROSA: *NO*",
+     "en": "Ella"
+    }
+   }
+  },
+  {
+   "say": "La detuvieron. Y en el juicio la multaron con diez dólares.",
+   "sub": "La detuvieron. Y en el juicio la multaron con 10 dólares.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "rasgado",
+    "numero": 10,
+    "prefijo": "US$ ",
+    "etiqueta": "la multa",
+    "palabra": "de multa",
+    "en": "diez"
+   }
+  },
+  {
+   "say": "Ese día empezó un boicot a los colectivos, encabezado por un pastor de veintiséis años: Martin Luther King.",
+   "sub": "Ese día empezó un boicot a los colectivos, encabezado por un pastor de 26 años: Martin Luther King.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "el boicot",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 5,
+     "mes": "diciembre",
+     "anio": 1955
+    },
+    "palabras": [
+     {
+      "texto": "*BOICOT*",
+      "en": "boicot"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Duró trescientos ochenta y un días, hasta que la Corte Suprema les dio la razón.",
+   "sub": "Duró 381 días, hasta que la Corte Suprema les dio la razón.",
+   "emocion": 0.75,
+   "pausa": 1.1,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 381,
+    "etiqueta": "a pie y en autos compartidos",
+    "palabra": "días",
+    "en": "trescientos"
+   }
+  },
+  {
+   "say": "Ella escribió: no estaba cansada del cuerpo. Estaba cansada de ceder.",
+   "emocion": 0.85,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "Rosa Parks, en sus memorias",
+    "palabras": [
+     {
+      "texto": "CANSADA",
+      "en": "cansada del"
+     },
+     {
+      "texto": "DEL CUERPO",
+      "en": "cuerpo",
+      "tachar_en": "ceder"
+     },
+     {
+      "texto": "DE *CEDER*",
+      "en": "ceder"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un año después se sentó adelante. ¿Vos la conocías? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "21 de diciembre de 1956",
+    "marca": {
+     "forma": "circulo",
+     "x": 0.56,
+     "y": 0.04,
+     "w": 0.25,
+     "h": 0.32,
+     "texto": "adelante",
+     "en": "adelante"
+    },
+    "palabras": [
+     {
+      "texto": "*ADELANTE*",
+      "en": "adelante"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Rosa_Parks_on_bus_on_December_21%2C_1956.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Parks_on_bus_on_December_21,_1956.jpg",
+     "credito": "United Press International / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Montgomery, 21 de diciembre de 1956"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Rosa Parks dijo que no y cambió un país #shorts",
+  "descripcion": "1 de diciembre de 1955, Montgomery (Alabama): Rosa Parks, costurera de 42 años, se negó a ceder su asiento en el colectivo. La detuvieron y empezó un boicot de 381 días, encabezado por Martin Luther King, que terminó con la segregación en los colectivos de la ciudad.",
+  "hashtags": [
+   "rosaparks",
+   "historia",
+   "derechosciviles",
+   "unDiaComoHoy",
+   "historiasreales"
+  ],
+  "categoria_youtube": "27"
+ }
+}

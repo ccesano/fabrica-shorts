@@ -1,0 +1,295 @@
+{
+ "titulo": "Vélez le ganó al Milan en Tokio (Intercontinental 1994)",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/1994_Intercontinental_Cup",
+  "https://rsssf.org/tablest/toyota94.html",
+  "https://www.uefa.com/news-media/news/012c-0e6a11f19d50-2cd6effa8e7f-1000--1994-velez-put-milan-to-shame",
+  "https://www.infobae.com/2012/11/30/684214-velez-sarsfield-le-gano-tokio-al-milan-y-la-mano-del-virrey-hizo-historia/",
+  "https://www.themoscowtimes.com/archive/argentines-show-milan-its-the-goals-that-count"
+ ],
+ "lineas": [
+  {
+   "say": "Vélez, de Liniers, le ganó al Milan.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Tokio, 1994",
+    "palabras": [
+     {
+      "texto": "VÉLEZ",
+      "en": "Vélez"
+     },
+     {
+      "texto": "LE GANÓ",
+      "en": "ganó"
+     },
+     {
+      "texto": "AL *MILAN*",
+      "en": "Milan"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue un primero de diciembre, como hoy, de mil novecientos noventa y cuatro. En Tokio.",
+   "sub": "Fue un 1 de diciembre, como hoy, de 1994. En Tokio.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "de Liniers a Japón",
+    "desde": {
+     "nombre": "Buenos Aires",
+     "lat": -34.6,
+     "lon": -58.38
+    },
+    "hasta": {
+     "nombre": "Tokio",
+     "lat": 35.68,
+     "lon": 139.76
+    },
+    "vehiculo": "avion",
+    "ruta_en": "diciembre",
+    "palabras": [
+     {
+      "texto": "*TOKIO*",
+      "en": "Tokio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Vélez había ganado la Copa Libertadores por penales, contra San Pablo.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Copa Libertadores 1994",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "COPA LIBERTADORES",
+     "nombre": "Vélez vs. San Pablo",
+     "campos": {
+      "AÑO": "1994",
+      "DEFINICIÓN": "PENALES"
+     },
+     "talon": "FINAL"
+    },
+    "palabras": [
+     {
+      "texto": "POR *PENALES*",
+      "en": "penales"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El Milan venía de golear cuatro a cero al Barcelona. Tenía a Baresi, a Maldini, a Desailly.",
+   "sub": "El Milan venía de golear 4 a 0 al Barcelona. Tenía a Baresi, a Maldini, a Desailly.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "El Milan de Capello",
+    "items": [
+     {
+      "texto": "Baresi",
+      "en": "Baresi"
+     },
+     {
+      "texto": "Maldini",
+      "en": "Maldini"
+     },
+     {
+      "texto": "Desailly",
+      "en": "Desailly"
+     }
+    ],
+    "remate": {
+     "texto": "4-0 al Barça",
+     "en": "cuatro a cero"
+    }
+   }
+  },
+  {
+   "say": "El primer tiempo terminó cero a cero.",
+   "sub": "El primer tiempo terminó 0 a 0.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Estadio Nacional de Tokio",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "VÉLEZ",
+       0
+      ],
+      [
+       "MILAN",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "PRIMER TIEMPO",
+      "en": "primer"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A los cinco minutos del segundo, penal a Asad. Trotta, el capitán, lo cambió por gol.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "rasgado",
+    "etiqueta": "Roberto Trotta, el capitán",
+    "objeto": {
+     "tipo": "reloj",
+     "minuto": 50
+    },
+    "palabras": [
+     {
+      "texto": "*PENAL*",
+      "en": "penal"
+     }
+    ],
+    "sello": "GOL",
+    "sello_en": "gol"
+   }
+  },
+  {
+   "say": "Siete minutos después, Asad aprovechó un error de la defensa y metió el segundo.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Omar Asad, minuto 57",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "VÉLEZ",
+       2
+      ],
+      [
+       "MILAN",
+       0
+      ]
+     ],
+     "en": "segundo"
+    },
+    "palabras": [
+     {
+      "texto": "*ASAD*",
+      "en": "Asad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¡Dos a cero! ¡Vélez, campeón del mundo!",
+   "sub": "¡2 a 0! ¡Vélez, campeón del mundo!",
+   "emocion": 0.9,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "¡DOS A CERO!",
+      "en": "Dos"
+     },
+     {
+      "texto": "*CAMPEÓN*",
+      "en": "campeón"
+     },
+     {
+      "texto": "DEL MUNDO",
+      "en": "mundo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El técnico era Carlos Bianchi, que antes había sido goleador de Vélez.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Carlos Bianchi",
+    "palabras": [
+     {
+      "texto": "EL *VIRREY*",
+      "en": "Bianchi"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bianchi_velez.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bianchi_velez.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Bianchi, jugador de Vélez, c. 1970"
+    }
+   }
+  },
+  {
+   "say": "El Fortín llegó a la cima del mundo. ¿Vos lo viste? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     "EL FORTÍN,",
+     "EN LA *CIMA*"
+    ],
+    "cta": "¿Vos lo viste? Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#ffffff",
+     "color": "#1d3f8f",
+     "estilo": "lisa",
+     "nombre": "VÉLEZ",
+     "numero": "94"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Vélez le ganó al Milan y fue campeón del mundo #shorts",
+  "descripcion": "1 de diciembre de 1994, Tokio: el Vélez de Carlos Bianchi le ganó 2-0 al Milan de Capello, campeón de Europa, con goles de Trotta (de penal) y Asad, y se quedó con la Copa Intercontinental. ¿Vos lo viste?",
+  "hashtags": [
+   "velez",
+   "velezsarsfield",
+   "futbolargentino",
+   "bianchi",
+   "milan",
+   "historiasdelfutbol"
+  ],
+  "categoria_youtube": "17"
+ }
+}
