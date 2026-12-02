@@ -1,0 +1,278 @@
+{
+ "titulo": "El último partido en el Viejo Gasómetro",
+ "paleta": "diario",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://billiken.lat/mi-pais/a-46-anos-del-cierre-del-viejo-gasometro-la-emotiva-historia-del-ultimo-partido-de-san-lorenzo-en-avenida-la-plata/",
+  "https://www.pagina12.com.ar/diario/suplementos/libero/10-1847-2004-11-29.html",
+  "https://www.mdzol.com/deportes/2024/12/2/45-anos-del-ultimo-partido-en-el-viejo-gasometro-san-lorenzo-esta-cerca-de-volver-boedo-1170051.html",
+  "https://en.wikipedia.org/wiki/Estadio_Gas%C3%B3metro",
+  "https://442.perfil.com/2012-11-15-171093-vuelve-el-ciclon-goleo-en-la-legislatura/"
+ ],
+ "lineas": [
+  {
+   "say": "Donde jugaba San Lorenzo, hubo un súper.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Boedo",
+    "palabras": [
+     {
+      "texto": "DONDE JUGABA",
+      "en": "jugaba"
+     },
+     {
+      "texto": "SAN LORENZO",
+      "en": "Lorenzo"
+     },
+     {
+      "texto": "UN *SÚPER*",
+      "en": "súper"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su último partido ahí fue un dos de diciembre, como hoy, de mil novecientos setenta y nueve.",
+   "sub": "Su último partido ahí fue un 2 de diciembre, como hoy, de 1979.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "hace 47 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 2,
+     "mes": "DICIEMBRE",
+     "anio": 1979
+    },
+    "palabras": [
+     {
+      "texto": "*EL ÚLTIMO*",
+      "en": "último"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Era el Viejo Gasómetro, en avenida La Plata. Lo habían inaugurado en mil novecientos dieciséis.",
+   "sub": "Era el Viejo Gasómetro, en avenida La Plata. Lo habían inaugurado en 1916.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Av. La Plata, Boedo",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Estadio_gasometro_vista_aerea_1950.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_gasometro_vista_aerea_1950.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "El Gasómetro desde el aire, 1950"
+    },
+    "palabras": [
+     {
+      "texto": "*GASÓMETRO*",
+      "en": "Gasómetro"
+     }
+    ],
+    "lupa": {
+     "x": 0.5,
+     "y": 0.5,
+     "z": 0.3,
+     "en": "inaugurado"
+    }
+   }
+  },
+  {
+   "say": "Le cabían setenta y cinco mil personas.",
+   "sub": "Le cabían 75.000 personas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 75000,
+    "etiqueta": "la capacidad",
+    "palabra": "PERSONAS",
+    "en": "setenta y cinco mil"
+   }
+  },
+  {
+   "say": "Ese domingo, San Lorenzo recibía a Boca, por el Nacional.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Nacional 1979",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "CAMPEONATO NACIONAL",
+     "nombre": "San Lorenzo vs. Boca",
+     "campos": {
+      "FECHA": "2/12/1979",
+      "ESTADIO": "GASÓMETRO"
+     },
+     "talon": "PLATEA"
+    },
+    "palabras": [
+     {
+      "texto": "VS. *BOCA*",
+      "en": "Boca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hubo penal para San Lorenzo. Lo pateó Hugo Coscia… y el Loco Gatti se lo atajó.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "jugada",
+    "etiqueta": "el penal",
+    "corrida_en": "Coscia",
+    "remate_en": "atajó",
+    "sentido": "derecha",
+    "rivales": 0,
+    "arquero": "parado",
+    "resultado": "afuera",
+    "arquero_color": "#1F3A93",
+    "sello": "¡ATAJADO!",
+    "destello": true
+   }
+  },
+  {
+   "say": "Terminó cero a cero. Nunca más jugó San Lorenzo en su cancha.",
+   "sub": "Terminó 0 a 0. Nunca más jugó San Lorenzo en su cancha.",
+   "emocion": 0.65,
+   "pausa": 0.7,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "el último resultado",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "SAN LORENZO",
+       0
+      ],
+      [
+       "BOCA",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*NUNCA MÁS*",
+      "en": "Nunca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con deudas y la presión de la intendencia militar, el club perdió el terreno. Y ahí se levantó un hipermercado.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "Avenida La Plata",
+    "palabras": [
+     {
+      "texto": "CANCHA",
+      "en": "terreno",
+      "tachar_en": "hipermercado"
+     },
+     {
+      "texto": "*HIPERMERCADO*",
+      "en": "hipermercado"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En dos mil doce, la Legislatura porteña votó la Ley de Restitución Histórica. Sin votos en contra.",
+   "sub": "En 2012, la Legislatura porteña votó la Ley de Restitución Histórica. Sin votos en contra.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "15 de noviembre de 2012",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "LEGISLATURA PORTEÑA",
+     "titular": "Ley de Restitución Histórica"
+    },
+    "palabras": [
+     {
+      "texto": "*SIN VOTOS*",
+      "en": "votos"
+     },
+     {
+      "texto": "EN CONTRA",
+      "en": "contra"
+     }
+    ],
+    "sello": "APROBADA",
+    "sello_en": "contra"
+   }
+  },
+  {
+   "say": "El sueño de los hinchas es volver a Boedo. ¿Vos fuiste al Viejo Gasómetro? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     {
+      "texto": "¿FUISTE AL",
+      "en": "fuiste"
+     },
+     {
+      "texto": "*GASÓMETRO?*",
+      "en": "Gasómetro"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Viejo Gasómetro",
+     "lugar": "Av. La Plata, Boedo",
+     "colores": [
+      "#1F3A93",
+      "#C8102E"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Donde jugaba San Lorenzo, hubo un súper #shorts",
+  "descripcion": "El 2 de diciembre de 1979, San Lorenzo jugó su último partido en el Viejo Gasómetro de avenida La Plata, en Boedo, inaugurado en 1916, donde cabían 75.000 personas. Fue 0 a 0 contra Boca por el Nacional, y el Loco Gatti le atajó un penal a Hugo Coscia. Con deudas y la presión de la intendencia militar, el club perdió el terreno y ahí se construyó un hipermercado, que cerró en 2019. En 2012 la Legislatura porteña aprobó la Ley de Restitución Histórica sin votos en contra. ¿Vos fuiste al Viejo Gasómetro? Fotos: Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "sanlorenzo",
+   "gasometro",
+   "boedo",
+   "futbolargentino",
+   "gatti",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

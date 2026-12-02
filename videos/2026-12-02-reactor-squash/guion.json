@@ -1,0 +1,272 @@
+{
+ "titulo": "El primer reactor nuclear, en una cancha de squash",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "textura": "pelicula",
+ "fuentes": [
+  "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm",
+  "https://www.anl.gov/article/7-things-you-might-not-know-about-the-worlds-first-nuclear-reactor",
+  "https://news.uchicago.edu/explainer/first-nuclear-reactor-explained",
+  "https://ahf.nuclearmuseum.org/ahf/history/chicago-pile-1",
+  "https://www.energy.gov/sites/default/files/The%20First%20Reactor.pdf"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Chianti": "Kianti",
+   "squash": "escuásh"
+  }
+ },
+ "lineas": [
+  {
+   "say": "Un reactor nuclear debajo de una tribuna.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Chicago, 1942",
+    "palabras": [
+     {
+      "texto": "UN REACTOR",
+      "en": "reactor"
+     },
+     {
+      "texto": "NUCLEAR",
+      "en": "nuclear"
+     },
+     {
+      "texto": "BAJO UNA *TRIBUNA*",
+      "en": "tribuna"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue un dos de diciembre, como hoy, de mil novecientos cuarenta y dos. En Chicago.",
+   "sub": "Fue un 2 de diciembre, como hoy, de 1942. En Chicago.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "hace 84 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 2,
+     "mes": "DICIEMBRE",
+     "anio": 1942
+    },
+    "palabras": [
+     {
+      "texto": "*CHICAGO*",
+      "en": "Chicago"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bajo la tribuna oeste del estadio de la universidad había una cancha de squash abandonada.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Stagg Field, Chicago",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/HD.5A.022_%2810692800856%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:HD.5A.022_(10692800856).jpg",
+     "credito": "Departamento de Energía de EE.UU. / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "La cancha de squash bajo la tribuna oeste"
+    },
+    "palabras": [
+     {
+      "texto": "*SQUASH*",
+      "en": "squash"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ahí, Enrico Fermi apiló ladrillos de grafito con uranio. Había escapado del fascismo italiano.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Enrico Fermi",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Enrico_Fermi_1943-49.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+     "credito": "Departamento de Energía de EE.UU. / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Enrico Fermi, años 40"
+    },
+    "palabras": [
+     {
+      "texto": "*FERMI*",
+      "en": "Fermi"
+     },
+     {
+      "texto": "GRAFITO",
+      "en": "grafito"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un solo hombre sacaba la última barra de control. Los demás miraban desde un balcón.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "la pila CP-1",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Stagg_Field_reactor.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg",
+     "credito": "Melvin A. Miller, Argonne National Laboratory / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Dibujo de Melvin A. Miller, 1946"
+    },
+    "palabras": [
+     {
+      "texto": "*LA BARRA*",
+      "en": "barra"
+     }
+    ],
+    "marca": {
+     "forma": "flecha",
+     "x": 0.38,
+     "y": 0.22,
+     "w": 0.32,
+     "h": 0.45,
+     "texto": "la pila",
+     "en": "barra"
+    }
+   }
+  },
+  {
+   "say": "Esa tarde, Fermi anunció: la reacción se sostiene sola.",
+   "emocion": 0.88,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "kicker": "Enrico Fermi",
+    "palabras": [
+     {
+      "texto": "SE SOSTIENE",
+      "en": "sostiene"
+     },
+     {
+      "texto": "*SOLA*",
+      "en": "sola"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La dejaron andar veintiocho minutos. Daba medio vatio: apenas para una lamparita.",
+   "sub": "La dejaron andar 28 minutos. Daba medio vatio: apenas para una lamparita.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 28,
+    "etiqueta": "la primera reacción en cadena",
+    "palabra": "MINUTOS",
+    "en": "veintiocho",
+    "destello": false
+   }
+  },
+  {
+   "say": "Compton avisó por teléfono, en clave: «El navegante italiano llegó al Nuevo Mundo».",
+   "emocion": 0.65,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "rasgado",
+    "texto": "El navegante italiano llegó al *Nuevo Mundo*.",
+    "autor": "Arthur Compton, por teléfono"
+   }
+  },
+  {
+   "say": "«¿Y cómo estaban los nativos?», le preguntaron. «Muy amigables».",
+   "emocion": 0.6,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "derecha",
+    "palabras": [
+     {
+      "texto": "¿LOS NATIVOS?",
+      "en": "nativos"
+     },
+     {
+      "texto": "*MUY AMIGABLES*",
+      "en": "amigables"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Brindaron con un Chianti en vasos de papel. ¿Sabías que la era atómica empezó así? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     {
+      "texto": "¿LO",
+      "en": "Sabías"
+     },
+     {
+      "texto": "*SABÍAS?*",
+      "en": "Sabías"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Stagg Field",
+     "lugar": "Chicago, 1942",
+     "colores": [
+      "#2E5E7E",
+      "#E8D9B0"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El primer reactor nuclear estaba debajo de una tribuna #shorts",
+  "descripcion": "El 2 de diciembre de 1942, en una cancha de squash abandonada bajo la tribuna oeste del estadio Stagg Field de la Universidad de Chicago, el equipo de Enrico Fermi logró la primera reacción nuclear en cadena controlada. La pila CP-1 tenía casi 400 toneladas de ladrillos de grafito con uranio. Esa tarde la reacción se volvió autosostenida y la dejaron andar 28 minutos, con apenas medio vatio. Una de las tres fotos es un dibujo de 1946 de Melvin A. Miller. Arthur Compton avisó en clave: «El navegante italiano llegó al Nuevo Mundo». Brindaron con un Chianti en vasos de papel. Fotos: Departamento de Energía de EE.UU. y Argonne National Laboratory (dominio público).",
+  "hashtags": [
+   "historia",
+   "fermi",
+   "ciencia",
+   "chicago",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
