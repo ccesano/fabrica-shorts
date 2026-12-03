@@ -1,0 +1,260 @@
+{
+ "titulo": "Maradona jugó un Mundial con su ídolo",
+ "paleta": "banda",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.losandes.com.ar/mas-deportes/la-palabra-de-bochini-el-idolo-de-maradona-diego-me-emocionaba-cuando-lo-escuchaba-decir-mi-idolo-es-el-bocha",
+  "https://www.thesoccerworldcups.com/games/1986_argentina_belgium.php",
+  "https://www.wikiwand.com/en/articles/Ricardo_Bochini",
+  "https://www.goal.com/it/notizie/ricardo-bochini-el-maestro-leggenda-dellindependiente-campione-del-mondo-con-largentina/1evelxwerv1xi1bw63mmsga0ki",
+  "https://elgrafico.com.ar/articulo/1057/41356/a-40-anios-del-doblete-de-maradona-ante-belgica"
+ ],
+ "lineas": [
+  {
+   "say": "Maradona jugó un Mundial con su ídolo.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "México 86",
+    "palabras": [
+     {
+      "texto": "MARADONA",
+      "en": "Maradona"
+     },
+     {
+      "texto": "Y SU *ÍDOLO*",
+      "en": "ídolo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veinticinco de junio de mil novecientos ochenta y seis. Semifinal del Mundial de México, contra Bélgica.",
+   "sub": "25 de junio de 1986. Semifinal del Mundial de México, contra Bélgica.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "arriba",
+    "kicker": "Mundial de México",
+    "palabras": [
+     {
+      "texto": "25/6/1986",
+      "en": "Veinticinco"
+     },
+     {
+      "texto": "SEMIFINAL",
+      "en": "Semifinal"
+     },
+     {
+      "texto": "VS. *BÉLGICA*",
+      "en": "Bélgica"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el banco estaba Ricardo Bochini, el Bocha. El ídolo de Diego desde chico.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Ricardo Bochini",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bochini_dominada.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bochini_dominada.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público (PD-AR-Photo)",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Bochini, 1983"
+    },
+    "palabras": [
+     {
+      "texto": "*EL BOCHA*",
+      "en": "Bocha"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Jugó casi veinte años en un solo club: Independiente.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "un solo club",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#D81E2A",
+     "color": "#D81E2A",
+     "estilo": "lisa",
+     "nombre": "BOCHINI",
+     "letra": "#F6F3EC"
+    },
+    "palabras": [
+     {
+      "texto": "*INDEPENDIENTE*",
+      "en": "Independiente"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diego decía que quería compartir una cancha con él, aunque fuera unos minutos.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Bochini y Diego, 1981",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bochini_maradona_cambian_camisetas.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bochini_maradona_cambian_camisetas.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público (PD-AR-Photo)",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Bochini y Maradona cambian camisetas, 1981"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.31,
+     "y": 0.13,
+     "w": 0.17,
+     "h": 0.22,
+     "texto": "el Bocha",
+     "en": "él"
+    },
+    "palabras": [
+     {
+      "texto": "*UNOS MINUTOS*",
+      "en": "minutos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Argentina ganaba dos a cero. Los dos goles, de Diego.",
+   "sub": "Argentina ganaba 2 a 0. Los dos goles, de Diego.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "semifinal, México 1986",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "ARGENTINA",
+       2
+      ],
+      [
+       "BÉLGICA",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*DOS* DE DIEGO",
+      "en": "dos goles"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Faltando unos cinco minutos, Bilardo lo mandó a la cancha. Entró por Burruchaga.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 5,
+    "etiqueta": "faltaban",
+    "palabra": "MINUTOS"
+   }
+  },
+  {
+   "say": "Dicen que Diego lo recibió con una frase: «Pase, maestro. Lo estábamos esperando».",
+   "emocion": 0.8,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "corte",
+    "texto": "Pase, *maestro*. Lo estábamos esperando.",
+    "autor": "Maradona, según cuentan"
+   }
+  },
+  {
+   "say": "Fueron sus únicos minutos en un Mundial. Cuatro días después, era campeón del mundo.",
+   "emocion": 0.9,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "arriba",
+    "kicker": "29 de junio de 1986",
+    "palabras": [
+     {
+      "texto": "CAMPEÓN",
+      "en": "campeón"
+     },
+     {
+      "texto": "DEL *MUNDO*",
+      "en": "mundo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diego cumplió su sueño. ¿Vos viste jugar al Bocha? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     {
+      "texto": "¿LO VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*JUGAR?*",
+      "en": "jugar"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Maradona jugó un Mundial con su ídolo: Bochini #shorts",
+  "descripcion": "25 de junio de 1986, semifinal de México 86 contra Bélgica. A los 85 minutos entró Ricardo Bochini, el ídolo de Diego desde chico. Cuatro días después, los dos eran campeones del mundo.",
+  "hashtags": [
+   "Bochini",
+   "Maradona",
+   "Mexico86",
+   "Independiente",
+   "SeleccionArgentina",
+   "futbolargentino"
+  ],
+  "categoria_youtube": 17
+ }
+}

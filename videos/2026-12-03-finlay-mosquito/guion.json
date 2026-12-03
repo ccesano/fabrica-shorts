@@ -1,0 +1,259 @@
+{
+ "titulo": "Le dijeron loco por culpa de un mosquito",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ciudad",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay",
+  "https://www.paho.org/es/noticias/3-12-2011-3-diciembre-dia-medicina-americas",
+  "https://www.lanacion.com.ar/lifestyle/dia-del-medico-por-que-se-celebra-hoy-en-la-argentina-nid03122023/",
+  "https://en.wikipedia.org/wiki/Carlos_Finlay",
+  "https://www.britannica.com/biography/Carlos-J-Finlay",
+  "https://hekint.org/2020/11/02/carlos-j-finlay-the-mosquito-man/"
+ ],
+ "lineas": [
+  {
+   "say": "Le dijeron loco por culpa de un mosquito.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "La Habana",
+    "palabras": [
+     {
+      "texto": "LE DIJERON",
+      "en": "dijeron"
+     },
+     {
+      "texto": "*LOCO*",
+      "en": "loco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoy es el Día del Médico por un cubano que nació un tres de diciembre: Carlos Finlay.",
+   "sub": "Hoy es el Día del Médico por un cubano que nació un 3 de diciembre: Carlos Finlay.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "Día del Médico",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 3,
+     "mes": "DICIEMBRE",
+     "anio": 1833
+    },
+    "palabras": [
+     {
+      "texto": "*FINLAY*",
+      "en": "Finlay"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Era médico en La Habana, golpeada una y otra vez por la fiebre amarilla.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Carlos J. Finlay",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Finlay_Carlos_1833-1915.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Finlay_Carlos_1833-1915.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Carlos J. Finlay (1833-1915)"
+    },
+    "palabras": [
+     {
+      "texto": "FIEBRE",
+      "en": "fiebre"
+     },
+     {
+      "texto": "*AMARILLA*",
+      "en": "amarilla"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Los expertos creían que se contagiaba por el aire.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "lo que se creía",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "FIEBRE AMARILLA",
+     "titular": "¿Viene por el aire?"
+    },
+    "palabras": [
+     {
+      "texto": "EL *AIRE*",
+      "en": "aire"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil ochocientos ochenta y uno, Finlay dijo otra cosa: la transmite un mosquito.",
+   "sub": "En 1881, Finlay dijo otra cosa: la transmite un mosquito.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Aedes aegypti",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Aedes_aegypti_CDC-Gathany.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_CDC-Gathany.jpg",
+     "credito": "James Gathany / CDC",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "El mosquito de la fiebre amarilla"
+    },
+    "lupa": {
+     "x": 0.45,
+     "y": 0.45,
+     "z": 0.3,
+     "en": "mosquito"
+    },
+    "palabras": [
+     {
+      "texto": "UN *MOSQUITO*",
+      "en": "mosquito"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hubo silencio. Después, burlas. Le decían «el hombre mosquito».",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "«el hombre mosquito»",
+    "palabras": [
+     {
+      "texto": "SILENCIO",
+      "en": "silencio"
+     },
+     {
+      "texto": "Y *BURLAS*",
+      "en": "burlas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pasó casi veinte años tratando de probarlo.",
+   "sub": "Pasó casi 20 años tratando de probarlo.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 19,
+    "palabra": "AÑOS",
+    "etiqueta": "de 1881 a 1900"
+   }
+  },
+  {
+   "say": "En mil novecientos, una comisión de Estados Unidos, con Walter Reed, usó mosquitos criados de sus huevos.",
+   "sub": "En 1900, una comisión de Estados Unidos, con Walter Reed, usó mosquitos criados de sus huevos.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Walter Reed",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/WalterReed.jpeg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WalterReed.jpeg",
+     "credito": "Fotógrafo no identificado / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Walter Reed"
+    },
+    "palabras": [
+     {
+      "texto": "*1900*",
+      "en": "novecientos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y lo confirmaron. No era un loco. Tenía razón.",
+   "emocion": 0.88,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "destello": true,
+    "palabras": [
+     {
+      "texto": "LOCO",
+      "en": "loco",
+      "tachar_en": "razón"
+     },
+     {
+      "texto": "TENÍA *RAZÓN*",
+      "en": "razón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Por eso hoy se saluda a los médicos. ¿Ya saludaste al tuyo? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "titulo": [
+     {
+      "texto": "FELIZ DÍA,",
+      "en": "saluda"
+     },
+     {
+      "texto": "*MÉDICOS*",
+      "en": "médicos"
+     }
+    ],
+    "cta": "Contalo en los comentarios."
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Le dijeron loco por un mosquito… y tenía razón #shorts",
+  "descripcion": "Cada 3 de diciembre es el Día del Médico por Carlos J. Finlay, el médico cubano que en 1881 dijo que la fiebre amarilla la transmitía un mosquito. Hubo silencio y burlas, y durante casi veinte años casi nadie le creyó, hasta que en 1900 la comisión de Walter Reed lo confirmó.",
+  "hashtags": [
+   "DiaDelMedico",
+   "CarlosFinlay",
+   "historia",
+   "fiebreamarilla",
+   "medicina"
+  ],
+  "categoria_youtube": 27
+ }
+}
