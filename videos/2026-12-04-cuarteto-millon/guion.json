@@ -1,0 +1,294 @@
+{
+ "titulo": "Elvis pasó a saludar y nació el Cuarteto del Millón de Dólares",
+ "paleta": "diario",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Phillips": "Fílips",
+   "Perkins": "Pérkins",
+   "Jerry Lee Lewis": "Yérri Li Lúis",
+   "Johnny Cash": "Yóni Cash",
+   "Presley": "Présli",
+   "Memphis": "Ménfis",
+   "Elvis": "Élvis"
+  }
+ },
+ "fuentes": [
+  "https://sunrecords.com/million-dollar-quartet-dec-4-1956/",
+  "https://en.wikipedia.org/wiki/Million_Dollar_Quartet",
+  "https://www.elvis.com.au/presley/the-million-dollar-quartet-december-4-1956.shtml",
+  "https://www.songfacts.com/articles/the-story-behind-the-jam-session-dubbed-the-million-dollar-quartet/"
+ ],
+ "lineas": [
+  {
+   "say": "Elvis pasó a saludar. Y nació una leyenda.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Memphis, 1956",
+    "palabras": [
+     {
+      "texto": "ELVIS PASÓ",
+      "en": "Elvis"
+     },
+     {
+      "texto": "A SALUDAR",
+      "en": "saludar"
+     },
+     {
+      "texto": "*LEYENDA*",
+      "en": "leyenda"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Memphis, cuatro de diciembre de mil novecientos cincuenta y seis. Estudio Sun.",
+   "sub": "Memphis, 4 de diciembre de 1956. Estudio Sun.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "izquierda",
+    "kicker": "Estados Unidos",
+    "palabras": [
+     {
+      "texto": "MEMPHIS",
+      "en": "Memphis"
+     },
+     {
+      "texto": "4/12/1956",
+      "en": "cuatro"
+     },
+     {
+      "texto": "ESTUDIO *SUN*",
+      "en": "Estudio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ese día estaba grabando Carl Perkins, con su banda.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Carl Perkins",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Carl_Perkins%2C_Honey_Dont%2C_1956_%284184441306%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Perkins,_Honey_Dont,_1956_(4184441306).jpg",
+     "credito": "Sun Records / Pamla J. Eisenberg (Wikimedia Commons)",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Un disco de Perkins en Sun, 1956"
+    },
+    "palabras": [
+     {
+      "texto": "PERKINS",
+      "en": "Perkins"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sam Phillips, el dueño del sello, trajo a un pianista para acompañarlo.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "el dueño de Sun",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Elvis_Presley%2C_Bob_Neal%2C_and_Sam_Phillips_in_1955.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Elvis_Presley,_Bob_Neal,_and_Sam_Phillips_in_1955.jpg",
+     "credito": "The Cash Box Publishing Co. (Wikimedia Commons)",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Sam Phillips, Elvis y Bob Neal, 1955"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.06,
+     "y": 0.08,
+     "w": 0.3,
+     "h": 0.36,
+     "texto": "Sam Phillips",
+     "en": "Phillips"
+    }
+   }
+  },
+  {
+   "say": "Un muchacho que fuera de Memphis no conocía nadie: Jerry Lee Lewis.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "el pianista",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Jerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg",
+     "credito": "Maurice Seymour, Chicago (Wikimedia Commons)",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Jerry Lee Lewis, años 50"
+    },
+    "palabras": [
+     {
+      "texto": "JERRY LEE",
+      "en": "Jerry"
+     },
+     {
+      "texto": "*LEWIS*",
+      "en": "Lewis"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A la tarde cayó de visita Elvis Presley, de veintiún años. Y se armó una zapada.",
+   "sub": "A la tarde cayó de visita Elvis Presley, de 21 años. Y se armó una zapada.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "la visita",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Elvis_Presley_Publicity_Photo%2C_1956.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo,_1956.jpg",
+     "credito": "Edward Roth (Wikimedia Commons)",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Elvis Presley, 1956"
+    },
+    "palabras": [
+     {
+      "texto": "*ELVIS*",
+      "en": "Elvis"
+     },
+     {
+      "texto": "21 AÑOS",
+      "en": "veintiún"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En algún momento llegó Johnny Cash. Y la cinta seguía grabando.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "el cuarto",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Johnny_Cash_Sun_Records_promotional_portrait_%28cropped%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Johnny_Cash_Sun_Records_promotional_portrait_(cropped).jpg",
+     "credito": "Sun Records (Wikimedia Commons)",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Johnny Cash, 1955"
+    },
+    "palabras": [
+     {
+      "texto": "JOHNNY *CASH*",
+      "en": "Cash"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Al otro día, el diario de Memphis los bautizó: el Cuarteto del Millón de Dólares.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "5 de diciembre de 1956",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Memphis Press-Scimitar",
+     "titular": "Million Dollar Quartet",
+     "en": "bautizó"
+    },
+    "palabras": [
+     {
+      "texto": "EL CUARTETO",
+      "en": "Cuarteto"
+     },
+     {
+      "texto": "DEL *MILLÓN*",
+      "en": "Millón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La cinta recién salió a la venta veinticinco años después, en Europa, en mil novecientos ochenta y uno.",
+   "sub": "La cinta recién salió a la venta 25 años después, en Europa, en 1981.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "derecha",
+    "numero": 25,
+    "sufijo": " años",
+    "etiqueta": "hasta salir a la venta",
+    "palabra": "1981"
+   }
+  },
+  {
+   "say": "¿Cuál de los cuatro es tu favorito? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "titulo": [
+     "CUATRO",
+     "*LEYENDAS*"
+    ],
+    "cta": "¿Cuál es tu favorito?",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Sun · 1956"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Elvis entró de visita y armó el Cuarteto del Millón de Dólares #shorts",
+  "descripcion": "4 de diciembre de 1956, estudio Sun de Memphis: Carl Perkins grababa, Jerry Lee Lewis tocaba el piano, Elvis Presley cayó de visita y llegó Johnny Cash. Al otro día, el diario los llamó el Million Dollar Quartet. Hoy se cumplen 70 años.",
+  "hashtags": [
+   "Elvis",
+   "JohnnyCash",
+   "JerryLeeLewis",
+   "CarlPerkins",
+   "historiasdelamusica"
+  ],
+  "categoria_youtube": 10
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "titulo": "Lanús perdió la final y dio la vuelta igual",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/1996_Copa_CONMEBOL_finals",
+  "https://www.noticiascaracol.com/golcaracol/asi-fue-la-primera-final-continental-de-santa-fe-en-1996-contra-lanus-en-la-copa-conmebol",
+  "https://rsssf.org/sacups/conmebol96det.html",
+  "https://eleconomista.com.ar/deportes/lanus-campeon-recopa-2026-maracana-flamengo-titulos-internacionales-n92946/amp"
+ ],
+ "lineas": [
+  {
+   "say": "Perdió la final. Y dio la vuelta igual.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Copa Conmebol 1996",
+    "palabras": [
+     {
+      "texto": "PERDIÓ",
+      "en": "Perdió"
+     },
+     {
+      "texto": "Y DIO LA",
+      "en": "dio"
+     },
+     {
+      "texto": "*VUELTA*",
+      "en": "vuelta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hace treinta años, Lanús viajó a Bogotá a jugar la vuelta de la final de la Copa Conmebol.",
+   "sub": "Hace 30 años, Lanús viajó a Bogotá a jugar la vuelta de la final de la Copa Conmebol.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "la final, en Colombia",
+    "desde": {
+     "nombre": "Lanús",
+     "lat": -34.7,
+     "lon": -58.39
+    },
+    "hasta": {
+     "nombre": "Bogotá",
+     "lat": 4.65,
+     "lon": -74.08
+    },
+    "resaltar": [
+     "Colombia"
+    ],
+    "vehiculo": "avion",
+    "ruta_en": "viajó",
+    "palabras": [
+     {
+      "texto": "BOGOTÁ",
+      "en": "Bogotá"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El técnico era Héctor Cúper. Y el equipo llevaba ventaja.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "el técnico",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cuper_Hector_%28cropped%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cuper_Hector_(cropped).jpg",
+     "credito": "Roberto Vicario / Wikimedia Commons",
+     "licencia": "CC BY-SA 3.0",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Héctor Cúper, en 2008"
+    },
+    "palabras": [
+     {
+      "texto": "CÚPER",
+      "en": "Cúper"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En la ida, en Lanús, había ganado dos a cero, con goles de Mena e Ibagaza.",
+   "sub": "En la ida, en Lanús, había ganado 2 a 0, con goles de Mena e Ibagaza.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "la ida · 20/11/1996",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Lanús",
+       2
+      ],
+      [
+       "Santa Fe",
+       0
+      ]
+     ],
+     "en": "dos a cero"
+    },
+    "palabras": [
+     {
+      "texto": "MENA",
+      "en": "Mena"
+     },
+     {
+      "texto": "IBAGAZA",
+      "en": "Ibagaza"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero la vuelta era en El Campín, de visitante, frente a los hinchas de Santa Fe.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "rasgado",
+    "etiqueta": "Estadio El Campín",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Estadio_Nemesio_Camacho_El_Camp%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_Nemesio_Camacho_El_Camp%C3%ADn.jpg",
+     "credito": "Darwinjvega / Wikimedia Commons",
+     "licencia": "CC BY-SA 3.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "El Campín, Bogotá"
+    },
+    "palabras": [
+     {
+      "texto": "DE *VISITANTE*",
+      "en": "visitante"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y Santa Fe se puso uno a cero, de penal.",
+   "sub": "Y Santa Fe se puso 1 a 0, de penal.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "Bogotá · 4/12/1996",
+    "palabras": [
+     {
+      "texto": "SANTA FE 1",
+      "en": "Santa Fe"
+     },
+     {
+      "texto": "LANÚS 0",
+      "en": "uno a cero"
+     },
+     {
+      "texto": "*DE PENAL*",
+      "en": "penal"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lanús perdió el partido. Pero no la copa: en el global, ganó dos a uno.",
+   "sub": "Lanús perdió el partido. Pero no la copa: en el global, ganó 2 a 1.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "derecha",
+    "palabras": [
+     {
+      "texto": "PERDIÓ",
+      "en": "perdió",
+      "tachar_en": "Pero"
+     },
+     {
+      "texto": "*CAMPEÓN*",
+      "en": "copa"
+     },
+     {
+      "texto": "GLOBAL 2 A 1",
+      "en": "global"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue el primer título internacional de su historia.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "numero": 1,
+    "sufijo": "°",
+    "etiqueta": "título internacional",
+    "palabra": "LANÚS"
+   }
+  },
+  {
+   "say": "Después vinieron dos Sudamericanas y, este año, la Recopa en el Maracaná.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "izquierda",
+    "etiqueta": "las copas de Lanús",
+    "items": [
+     {
+      "texto": "1996 · Conmebol",
+      "en": "Después"
+     },
+     {
+      "texto": "2013 · Sudamericana",
+      "en": "dos"
+     },
+     {
+      "texto": "2025 · Sudamericana",
+      "en": "Sudamericanas"
+     },
+     {
+      "texto": "2026 · *Recopa*",
+      "en": "Recopa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos te acordás de aquella final? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     "PERDIÓ",
+     "Y FUE *CAMPEÓN*"
+    ],
+    "cta": "¿Te acordás? Contalo abajo",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#7a1f2b",
+     "color": "#ffffff",
+     "estilo": "lisa",
+     "nombre": "LANÚS",
+     "numero": 96
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Lanús perdió la final… y salió campeón #shorts",
+  "descripcion": "4 de diciembre de 1996: Lanús perdió 1-0 con Independiente Santa Fe en El Campín, pero con el 2-0 de la ida ganó la Copa Conmebol, su primer título internacional. Hoy se cumplen 30 años.",
+  "hashtags": [
+   "Lanús",
+   "CopaConmebol",
+   "futbolargentino",
+   "Cúper",
+   "historiasdelfutbol"
+  ],
+  "categoria_youtube": 17
+ }
+}
