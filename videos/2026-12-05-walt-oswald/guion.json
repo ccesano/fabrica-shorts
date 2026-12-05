@@ -1,0 +1,283 @@
+{
+ "titulo": "Walt Disney perdió a su conejo y nació Mickey",
+ "paleta": "neon",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ciudad",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Ub Iwerks": "Ab Áiuerks",
+   "Iwerks": "Áiuerks",
+   "Mintz": "Mints"
+  }
+ },
+ "fuentes": [
+  "https://www.britannica.com/story/walt-disneys-first-cartoon-critter",
+  "https://d23.com/a-to-z/oswald-the-lucky-rabbit/",
+  "https://d23.com/a-to-z/mickey-mouse/",
+  "https://www.espn.com/espn/wire/_/section/nfl/id/2325512",
+  "https://cartoonresearch.com/index.php/disney-without-mickey-mouse-it-could-have-happened-in-1928/",
+  "https://www.npr.org/2006/02/11/5201816/al-michaels-and-oswald-switching-channels"
+ ],
+ "lineas": [
+  {
+   "say": "Perdió a su conejo y nació Mickey.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Walt Disney · 1928",
+    "palabras": [
+     {
+      "texto": "PERDIÓ",
+      "en": "Perdió"
+     },
+     {
+      "texto": "SU *CONEJO*",
+      "en": "conejo"
+     },
+     {
+      "texto": "Y NACIÓ MICKEY",
+      "en": "Mickey"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Walt Disney nació un día como hoy, hace ciento veinticinco años, en Chicago.",
+   "sub": "Walt Disney nació un día como hoy, hace 125 años, en Chicago.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Chicago, Estados Unidos",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 5,
+     "mes": "diciembre",
+     "anio": 1901,
+     "en": "hoy"
+    },
+    "palabras": [
+     {
+      "texto": "125 AÑOS",
+      "en": "ciento veinticinco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "De muy joven, en Kansas City, ya se presentaba como dibujante.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "su sobre, hacia 1921",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Walt_Disney_envelope_ca._1921.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Walt_Disney_envelope_ca._1921.jpg",
+     "credito": "Walt Disney / Walt Disney Family Museum, vía Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Autorretrato en un sobre, c. 1921",
+     "profundidad": false
+    },
+    "marca": {
+     "forma": "subrayado",
+     "x": 0.3,
+     "y": 0.06,
+     "w": 0.62,
+     "h": 0.2,
+     "texto": "«dibujante»",
+     "en": "dibujante"
+    }
+   }
+  },
+  {
+   "say": "En mil novecientos veintisiete creó, con su amigo Ub Iwerks, un conejo de dibujos animados: Oswald.",
+   "sub": "En 1927 creó, con su amigo Ub Iwerks, un conejo de dibujos animados: Oswald.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "1927 · dibujos animados",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "OSWALD",
+     "en": "Oswald"
+    },
+    "palabras": [
+     {
+      "texto": "OSWALD",
+      "en": "Oswald"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero el conejo no era suyo: los derechos eran de Universal.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "palabras": [
+     {
+      "texto": "SU CONEJO",
+      "en": "conejo",
+      "tachar_en": "suyo"
+     },
+     {
+      "texto": "ERA DE",
+      "en": "derechos"
+     },
+     {
+      "texto": "*UNIVERSAL*",
+      "en": "Universal"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos veintiocho fue a Nueva York a pedir más plata. Su distribuidor, Charles Mintz, le ofreció menos.",
+   "sub": "En 1928 fue a Nueva York a pedir más plata. Su distribuidor, Charles Mintz, le ofreció menos.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Nueva York · 1928",
+    "objeto": {
+     "tipo": "billetes",
+     "valor": 100,
+     "en": "plata"
+    },
+    "palabras": [
+     {
+      "texto": "MÁS PLATA",
+      "en": "plata"
+     },
+     {
+      "texto": "*MENOS*",
+      "en": "menos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y además le había sacado a casi todos sus dibujantes. A su lado se quedó su amigo Iwerks.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "izquierda",
+    "etiqueta": "el estudio de Walt",
+    "items": [
+     {
+      "texto": "Los dibujantes: se van",
+      "en": "dibujantes"
+     },
+     {
+      "texto": "*Iwerks*: se queda",
+      "en": "Iwerks"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dicen que en el tren de vuelta imaginó un ratón. Con Iwerks, lo hicieron en secreto.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "el viaje de vuelta",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "TREN",
+     "nombre": "Nueva York – Los Ángeles",
+     "campos": {
+      "Año": "1928"
+     },
+     "talon": "vuelta",
+     "en": "tren"
+    },
+    "palabras": [
+     {
+      "texto": "UN *RATÓN*",
+      "en": "ratón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En noviembre de mil novecientos veintiocho, Mickey llegó al cine con sonido. Y su voz sería la del propio Walt.",
+   "sub": "En noviembre de 1928, Mickey llegó al cine con sonido. Y su voz sería la del propio Walt.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "Walt Disney",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Walt_disney_portrait_right.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Walt_disney_portrait_right.jpg",
+     "credito": "NASA / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Walt Disney, 1954"
+    },
+    "palabras": [
+     {
+      "texto": "SU *VOZ*",
+      "en": "voz"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Setenta y ocho años después, Disney recuperó al conejo: lo cambió por un relator. ¿Lo sabías? Contalo en los comentarios.",
+   "sub": "78 años después, Disney recuperó al conejo: lo cambió por un relator. ¿Lo sabías? Contalo en los comentarios.",
+   "emocion": 0.85,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "destello": true,
+    "titulo": [
+     "EL CONEJO",
+     "*VOLVIÓ* EN 2006"
+    ],
+    "cta": "¿Lo sabías? Contalo abajo",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "2006"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Walt Disney perdió a su conejo… y nació Mickey #shorts",
+  "descripcion": "Walt Disney nació el 5 de diciembre de 1901 en Chicago: hoy se cumplen 125 años. En 1928 perdió a Oswald, el conejo que había creado con Ub Iwerks, porque los derechos eran de Universal, y su distribuidor Charles Mintz se llevó a casi todos sus dibujantes. Así nació Mickey. En 2006, Disney recuperó a Oswald en un canje con NBC Universal por el relator Al Michaels.",
+  "hashtags": [
+   "WaltDisney",
+   "historia",
+   "animacion",
+   "curiosidades",
+   "historiasreales"
+  ],
+  "categoria_youtube": 24
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "titulo": "Racing tricampeón: el desempate que dicen que Evita quería para Banfield",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/1951_Argentine_Primera_Divisi%C3%B3n_finals",
+  "https://rsssf.org/tablesa/arg51.html",
+  "https://www.infobae.com/2012/12/04/684878-de-la-mano-boye-y-stabile-racing-era-el-primer-tricampeon-argentino/",
+  "https://www.a24.com/ovacion/futbol/evita-y-su-apoyo-banfield-1951-cual-es-el-mas-humilde-entonces-quiero-que-salga-campeon-n1032924",
+  "https://elgrafico.com.ar/articulo/%C2%A1habla-memoria!/31160/1949-50-51-el-primer-tricampeon-fue-la-academia"
+ ],
+ "lineas": [
+  {
+   "say": "Dicen que Evita quería que ganara Banfield.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Campeonato 1951",
+    "palabras": [
+     {
+      "texto": "EVITA",
+      "en": "Evita"
+     },
+     {
+      "texto": "QUERÍA",
+      "en": "quería"
+     },
+     {
+      "texto": "*BANFIELD*",
+      "en": "Banfield"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos cincuenta y uno, Racing y Banfield terminaron igualados: cuarenta y cuatro puntos.",
+   "sub": "En 1951, Racing y Banfield terminaron igualados: 44 puntos.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "la tabla final de 1951",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Racing",
+       44
+      ],
+      [
+       "Banfield",
+       44
+      ]
+     ],
+     "en": "igualados"
+    },
+    "palabras": [
+     {
+      "texto": "44 PUNTOS",
+      "en": "cuarenta y cuatro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Banfield tenía mejor diferencia de gol. Pero igual hubo que jugar un desempate.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "diferencia: +30 contra +23",
+    "palabras": [
+     {
+      "texto": "MEJOR",
+      "en": "mejor"
+     },
+     {
+      "texto": "DIFERENCIA",
+      "en": "diferencia"
+     },
+     {
+      "texto": "PERO… *DESEMPATE*",
+      "en": "desempate"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A Racing le decían el club del gobierno: «Sportivo Cereijo», por el ministro de Hacienda.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Estadio Presidente Perón",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Estadio_de_racing_desde_afuera_%281950%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_de_racing_desde_afuera_(1950).jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "La cancha de Racing, 1950"
+    },
+    "palabras": [
+     {
+      "texto": "EL DEL *GOBIERNO*",
+      "en": "gobierno"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dicen que Evita preguntó cuál era el más humilde. Le dijeron: Banfield. «Entonces quiero que salga campeón».",
+   "emocion": 0.7,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "arriba",
+    "texto": "Entonces quiero que salga *campeón*.",
+    "autor": "Evita, según la anécdota"
+   }
+  },
+  {
+   "say": "El primero de diciembre, en la cancha de San Lorenzo, empataron cero a cero.",
+   "sub": "El 1 de diciembre, en la cancha de San Lorenzo, empataron 0 a 0.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "desempate · 1/12/1951",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 1,
+     "mes": "diciembre",
+     "anio": 1951
+    },
+    "palabras": [
+     {
+      "texto": "0 A 0",
+      "en": "cero a cero"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El cinco de diciembre, al empezar el segundo tiempo, Mario Boyé le pegó desde casi treinta y cinco metros.",
+   "sub": "El 5 de diciembre, al empezar el segundo tiempo, Mario Boyé le pegó desde casi 35 metros.",
+   "emocion": 0.75,
+   "pausa": 0.4,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "el desempate · 5/12/1951",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Gol_boye_racing.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Gol_boye_racing.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "El gol de Boyé, 5/12/1951"
+    },
+    "lupa": {
+     "x": 0.72,
+     "y": 0.3,
+     "z": 0.25,
+     "en": "metros"
+    },
+    "palabras": [
+     {
+      "texto": "BOYÉ",
+      "en": "Boyé"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Gol. Racing uno, Banfield cero.",
+   "sub": "Gol. Racing 1, Banfield 0.",
+   "emocion": 0.9,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "impacto",
+    "palabras": [
+     {
+      "texto": "*GOL*",
+      "en": "Gol"
+     },
+     {
+      "texto": "RACING 1",
+      "en": "Racing"
+     },
+     {
+      "texto": "BANFIELD 0",
+      "en": "Banfield"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Racing fue el primer tricampeón del profesionalismo: cuarenta y nueve, cincuenta y cincuenta y uno.",
+   "sub": "Racing fue el primer tricampeón del profesionalismo: 1949, 1950 y 1951.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 3,
+    "etiqueta": "1949 · 1950 · 1951",
+    "palabra": "TRICAMPEÓN",
+    "en": "tricampeón",
+    "destello": false
+   }
+  },
+  {
+   "say": "Banfield esperó hasta dos mil nueve su primer título de Primera. ¿Vos con quién hinchabas? Contalo en los comentarios.",
+   "sub": "Banfield esperó hasta 2009 su primer título de Primera. ¿Vos con quién hinchabas? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "izquierda",
+    "titulo": [
+     "RACING O",
+     "*BANFIELD*"
+    ],
+    "cta": "¿Con quién hinchabas? Contalo abajo",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#6cb4e4",
+     "color": "#ffffff",
+     "estilo": "rayas",
+     "nombre": "RACING",
+     "numero": 51
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Racing tricampeón… y dicen que Evita quería a Banfield #shorts",
+  "descripcion": "5 de diciembre de 1951: Racing le ganó 1-0 a Banfield el desempate en la cancha de San Lorenzo, con gol de Mario Boyé, y fue el primer tricampeón del profesionalismo (1949, 1950 y 1951). Hoy se cumplen 75 años. Lo de Evita se cuenta como anécdota.",
+  "hashtags": [
+   "Racing",
+   "Banfield",
+   "futbolargentino",
+   "Boyé",
+   "historiasdelfutbol"
+  ],
+  "categoria_youtube": 17
+ }
+}
