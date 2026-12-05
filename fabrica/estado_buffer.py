@@ -21,7 +21,7 @@ if ef:
     sub = [f["name"] for f in (et or {}).get("fields") or [] if "SCALAR" in (f["type"]["kind"], (f["type"].get("ofType") or {}).get("kind")) or "ENUM" in (f["type"]["kind"], (f["type"].get("ofType") or {}).get("kind"))]
     if sub:
         simples.append("error { %s }" % " ".join(sub))
-for pid in sys.argv[1:]:
+for pid in [p for a in sys.argv[1:] for p in a.replace(",", " ").split()]:
     for q in ('query($id: PostId!) { post(input: {id: $id}) { %s } }', 'query($id: String!) { post(input: {id: $id}) { %s } }'):
         try:
             r = gql(q % " ".join(simples), {"id": pid})["post"]; r.pop("text", None)
