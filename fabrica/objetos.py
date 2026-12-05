@@ -221,6 +221,7 @@ def gallina(banda="#D81E2A", uid="g"):
 
 
 def billetes(valor="1000", uid="m"):
+    valor = str(valor)
     """Pila de billetes de papel, abiertos en abanico."""
     def billete(rot, dx, dy, fondo):
         return (f'<g transform="translate({200 + dx},{130 + dy}) rotate({rot})">'
