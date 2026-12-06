@@ -1,0 +1,275 @@
+{
+ "titulo": "Papá Noel existió: era un obispo y hoy es su día",
+ "paleta": "banda",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Sinterklaas": "Sínterclas",
+   "Santa Claus": "Santa Clos"
+  }
+ },
+ "fuentes": [
+  "https://www.britannica.com/biography/Saint-Nicholas",
+  "https://www.nationalgeographicla.com/historia/2023/12/quien-fue-san-nicolas-y-por-que-inspiro-la-creacion-de-papa-noel",
+  "https://www.lanacion.com.ar/estados-unidos/dia-de-san-nicolas-la-historia-detras-del-santo-que-inspiro-la-leyenda-de-santa-claus-y-la-tradicion-nid06122025/",
+  "https://www.vaticannews.va/en/saints/12/06/saint-nicholas-of-bari--bishop-of-myra.print.html",
+  "https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus_by_Thomas_Nast.jpg",
+  "https://www.metmuseum.org/art/collection/search/435668",
+  "https://www.stnicholascenter.org/who-is-st-nicholas/origin-of-santa",
+  "https://www.battlefields.org/learn/head-tilting-history/man-behind-merry-old-santa-claus"
+ ],
+ "lineas": [
+  {
+   "say": "Papá Noel existió. Y no era del Polo Norte.",
+   "emocion": 0.85,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "destello": false,
+    "kicker": "6 de diciembre",
+    "palabras": [
+     {
+      "texto": "PAPÁ NOEL",
+      "en": "Papá"
+     },
+     {
+      "texto": "*EXISTIÓ*",
+      "en": "existió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoy, seis de diciembre, es el día de San Nicolás, el santo que lo inspiró.",
+   "sub": "Hoy, 6 de diciembre, es el día de San Nicolás, el santo que lo inspiró.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "su día",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 6,
+     "mes": "DICIEMBRE",
+     "en": "seis"
+    },
+    "palabras": [
+     {
+      "texto": "SAN *NICOLÁS*",
+      "en": "Nicolás"
+     }
+    ]
+   }
+  },
+  {
+   "say": "De su vida se sabe muy poco: que fue obispo de Mira, en lo que hoy es Turquía, en el siglo cuarto.",
+   "sub": "De su vida se sabe muy poco: que fue obispo de Mira, en lo que hoy es Turquía, en el siglo IV.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "obispo de Mira",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ic%C3%B4ne_de_Saint-Nicolas%2C_galerie_Tretiakov.-_Moscou%2C.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Ic%C3%B4ne_de_Saint-Nicolas,_galerie_Tretiakov.-_Moscou,.jpg",
+     "credito": "Pierre André Leclercq / Wikimedia Commons (ícono de la Galería Tretiakov)",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Ícono de San Nicolás"
+    },
+    "palabras": [
+     {
+      "texto": "*OBISPO*",
+      "en": "obispo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La leyenda cuenta que un vecino pobre no tenía la dote para casar a sus tres hijas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "la leyenda",
+    "palabras": [
+     {
+      "texto": "TRES HIJAS",
+      "en": "tres"
+     },
+     {
+      "texto": "SIN *DOTE*",
+      "en": "dote"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y que Nicolás, de noche y sin que nadie lo viera, les tiró oro por la ventana.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "dicen que…",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Saint_Nicholas_Providing_Dowries_MET_DT273088.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Saint_Nicholas_Providing_Dowries_MET_DT273088.jpg",
+     "credito": "Bicci di Lorenzo, c. 1433-1435 / The Metropolitan Museum of Art",
+     "licencia": "dominio público (CC0)",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Bicci di Lorenzo, c. 1433"
+    },
+    "lupa": {
+     "x": 0.3,
+     "y": 0.27,
+     "z": 0.25,
+     "en": "ventana"
+    },
+    "palabras": [
+     {
+      "texto": "*ORO*",
+      "en": "oro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil ochenta y siete, unos marineros italianos llevaron sus restos a Bari. Por eso es San Nicolás de Bari.",
+   "sub": "En 1087, unos marineros italianos llevaron sus restos a Bari. Por eso es San Nicolás de Bari.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "de Mira a Bari, 1087",
+    "desde": {
+     "nombre": "Mira",
+     "lat": 36.25,
+     "lon": 29.98
+    },
+    "hasta": {
+     "nombre": "Bari",
+     "lat": 41.13,
+     "lon": 16.87
+    },
+    "resaltar": [
+     "Italia"
+    ],
+    "vehiculo": "barco",
+    "ruta_en": "marineros",
+    "palabras": [
+     {
+      "texto": "*BARI*",
+      "en": "Bari"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En Holanda lo siguieron festejando como Sinterklaas. En Nueva York, de pasado holandés, se volvió Santa Claus.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "izquierda",
+    "etiqueta": "el mismo santo",
+    "items": [
+     {
+      "texto": "San Nicolás",
+      "en": "festejando"
+     },
+     {
+      "texto": "Sinterklaas",
+      "en": "Sinterklaas"
+     },
+     {
+      "texto": "Santa Claus",
+      "en": "Santa"
+     }
+    ],
+    "remate": "el mismo nombre"
+   }
+  },
+  {
+   "say": "Y en mil ochocientos ochenta y uno, el dibujante Thomas Nast lo publicó así, en una revista de Nueva York.",
+   "sub": "Y en 1881, el dibujante Thomas Nast lo publicó así, en una revista de Nueva York.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "Thomas Nast, 1881",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Merry_Old_Santa_Claus_by_Thomas_Nast.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Merry_Old_Santa_Claus_by_Thomas_Nast.jpg",
+     "credito": "Thomas Nast / Harper's Weekly (1881)",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Merry Old Santa Claus, 1881"
+    },
+    "palabras": [
+     {
+      "texto": "*SANTA CLAUS*",
+      "en": "Nast"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que Papá Noel tiene más de mil seiscientos años. ¿Vos sabías de dónde venía? Contalo en los comentarios.",
+   "sub": "Así que Papá Noel tiene más de 1600 años. ¿Vos sabías de dónde venía? Contalo en los comentarios.",
+   "emocion": 0.7,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "titulo": [
+     "MÁS DE",
+     "*1600 AÑOS*"
+    ],
+    "cta": "¿Lo sabías? Contalo abajo",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Mira",
+     "lugar": "hoy Demre, Turquía",
+     "colores": [
+      "#C8102E",
+      "#F4EFE6"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Papá Noel existió: era un obispo y hoy es su día 🎅 #shorts",
+  "descripcion": "El 6 de diciembre es el día de San Nicolás, el santo que inspiró a Papá Noel. De su vida se sabe muy poco: fue obispo de Mira (hoy Demre, Turquía) en el siglo IV. La leyenda cuenta que ayudó en secreto a un vecino que no tenía la dote para casar a sus tres hijas, tirándoles oro de noche. En 1087, marineros italianos se llevaron sus restos a Bari; por eso se lo conoce como San Nicolás de Bari. En Holanda su fiesta siguió viva como Sinterklaas, y en Nueva York, la antigua Nueva Ámsterdam holandesa, el nombre se volvió Santa Claus (cómo llegó la tradición ahí todavía lo discuten los historiadores). En 1881 el dibujante Thomas Nast lo publicó en Harper's Weekly con la imagen que hoy conocemos. Imágenes: Bicci di Lorenzo (The Met, CC0), Thomas Nast (dominio público) e ícono de la Galería Tretiakov (foto de Pierre André Leclercq, Wikimedia Commons).",
+  "hashtags": [
+   "PapaNoel",
+   "SanNicolas",
+   "Navidad",
+   "historia",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": 27
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "titulo": "Rosario Central, el club que fundaron los del tren",
+ "paleta": "bombonera",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Colin Calder": "Cólin Cálder",
+   "Calder": "Cálder"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Rosario_Central",
+  "https://en.wikipedia.org/wiki/Colin_Calder",
+  "https://www.lacapital.com.ar/ovacion/clubes-rosario-raices-britanicas-n2594969.html",
+  "https://www.laizquierdadiario.com/Rosario-Central-un-hallazgo-emocionante",
+  "https://billiken.lat/historia/por-que-a-los-hinchas-de-rosario-central-se-los-llama-canallas/",
+  "https://www.thescotsfootballhistoriansgroup.org/baincalder"
+ ],
+ "lineas": [
+  {
+   "say": "A Rosario Central lo fundaron los del tren.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Rosario Central",
+    "palabras": [
+     {
+      "texto": "LO FUNDARON",
+      "en": "fundaron"
+     },
+     {
+      "texto": "LOS DEL",
+      "en": "los"
+     },
+     {
+      "texto": "*TREN*",
+      "en": "tren"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue en Nochebuena de mil ochocientos ochenta y nueve, en un café de Rosario.",
+   "sub": "Fue en Nochebuena de 1889, en un café de Rosario.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "zoom",
+    "kicker": "Rosario, Santa Fe",
+    "palabras": [
+     {
+      "texto": "24 DE DICIEMBRE",
+      "en": "Nochebuena"
+     },
+     {
+      "texto": "DE *1889*",
+      "en": "ochocientos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Eran empleados del Ferrocarril Central Argentino, una empresa de capitales ingleses.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Estación Rosario Central",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Tren_en_estacion_rosario_central_1905.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Tren_en_estacion_rosario_central_1905.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Estación Rosario Central, c. 1905"
+    },
+    "palabras": [
+     {
+      "texto": "*FERROVIARIOS*",
+      "en": "empleados"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El primer presidente fue un escocés, Colin Calder. Consiguió un terreno para jugar.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "el primer presidente",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Colin_Calder.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Colin_Calder.png",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Colin Calder"
+    },
+    "palabras": [
+     {
+      "texto": "UN *ESCOCÉS*",
+      "en": "escocés"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Le pusieron un nombre en inglés. Y solo podían ser socios los ferroviarios.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "socios: solo ferroviarios",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "CARAC",
+     "nombre": "Central Argentine Railway Athletic Club",
+     "campos": {
+      "FUNDADO": "1889",
+      "SOCIOS": "FERROVIARIOS"
+     },
+     "talon": "SOCIO"
+    },
+    "palabras": [
+     {
+      "texto": "EN *INGLÉS*",
+      "en": "inglés"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La primera sede fue un vagón de tren en desuso. Los días de partido, era el vestuario.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "la primera sede",
+    "objeto": {
+     "tipo": "pelota",
+     "en": "partido"
+    },
+    "palabras": [
+     {
+      "texto": "UN *VAGÓN*",
+      "en": "vagón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos tres lo abrieron a todos, y el nombre pasó al castellano: Rosario Central.",
+   "sub": "En 1903 lo abrieron a todos, y el nombre pasó al castellano: Rosario Central.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "1903",
+    "palabras": [
+     {
+      "texto": "RAILWAY",
+      "en": "abrieron",
+      "tachar_en": "castellano"
+     },
+     {
+      "texto": "ATHLETIC CLUB",
+      "en": "todos",
+      "tachar_en": "castellano"
+     },
+     {
+      "texto": "*ROSARIO CENTRAL*",
+      "en": "Rosario"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Llegaron los criollos y los trabajadores de los barrios. El club se hizo de la ciudad.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Central en 1910",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/RC_1910.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:RC_1910.JPG",
+     "credito": "Diario La Capital (1910) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Rosario Central, 1910"
+    },
+    "palabras": [
+     {
+      "texto": "DE LA *CIUDAD*",
+      "en": "ciudad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y dicen que son canallas porque no quisieron jugar un partido a beneficio de un hospital de leprosos.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "dicen que…",
+    "palabras": [
+     {
+      "texto": "*CANALLAS*",
+      "en": "canallas"
+     },
+     {
+      "texto": "UN PARTIDO",
+      "en": "partido"
+     },
+     {
+      "texto": "QUE NO JUGARON",
+      "en": "beneficio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Más de ciento treinta años después, sigue siendo el club del tren. ¿Sos canalla? Contalo en los comentarios.",
+   "sub": "Más de 130 años después, sigue siendo el club del tren. ¿Sos canalla? Contalo en los comentarios.",
+   "emocion": 0.7,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "titulo": [
+     "EL CLUB",
+     "DEL *TREN*"
+    ],
+    "cta": "¿Sos canalla? Contalo abajo",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Arroyito",
+     "lugar": "Rosario, Santa Fe",
+     "colores": [
+      "#1D4E9E",
+      "#F2C230"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Rosario Central lo fundaron los del tren 🚂 #shorts",
+  "descripcion": "En Nochebuena de 1889, empleados del Ferrocarril Central Argentino, una empresa de capitales ingleses, se reunieron en un café de lo que hoy es la avenida Alberdi, en Rosario, y fundaron el Central Argentine Railway Athletic Club. El primer presidente fue el escocés Colin Calder, que consiguió que la empresa cediera un terreno para jugar. La primera sede fue un vagón en desuso que, los días de partido, hacía de vestuario. Al principio solo podían ser socios los ferroviarios; en 1903 se abrió a todos y el nombre pasó al castellano: Club Atlético Rosario Central. El apodo de «canallas», según la versión más difundida, viene de un partido a beneficio de un hospital de leprosos que Central no quiso jugar en los años 20 (es una leyenda, hay otras versiones). Fotos: Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "RosarioCentral",
+   "futbolargentino",
+   "Rosario",
+   "historiasdelfutbol",
+   "canallas",
+   "shorts"
+  ],
+  "categoria_youtube": 17
+ }
+}
