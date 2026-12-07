@@ -1,0 +1,317 @@
+{
+ "titulo": "Alberto Castillo, el ginecólogo que cantaba tangos con nombre falso",
+ "paleta": "diario",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://todotango.com/english/artists/biography/143/Alberto-Castillo",
+  "https://www.lanacion.com.ar/espectaculos/fallecio-el-cantante-de-tangos-alberto-castillo-nid416205/",
+  "https://www.pagina12.com.ar/diario/cultura/7-8089-2002-07-24.html",
+  "https://buenosaires.gob.ar/gcaba_historico/noticias/alberto-castillo-por-100"
+ ],
+ "lineas": [
+  {
+   "say": "El cantor de los cien barrios era ginecólogo.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Alberto Castillo",
+    "palabras": [
+     {
+      "texto": "EL CANTOR",
+      "en": "cantor"
+     },
+     {
+      "texto": "DE LOS",
+      "en": "de los"
+     },
+     {
+      "texto": "CIEN BARRIOS",
+      "en": "cien barrios"
+     },
+     {
+      "texto": "*GINECÓLOGO*",
+      "en": "ginecólogo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un día como hoy, en mil novecientos catorce, nace en Floresta Alberto Salvador De Lucca.",
+   "sub": "Un día como hoy, en 1914, nace en Floresta Alberto Salvador De Lucca.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "estilo": "maquina",
+    "kicker": "Buenos Aires",
+    "palabras": [
+     {
+      "texto": "FLORESTA",
+      "en": "Floresta"
+     },
+     {
+      "texto": "7/12/1914",
+      "en": "día como hoy"
+     },
+     {
+      "texto": "*DE LUCCA*",
+      "en": "De Lucca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A los quince años ya cantaba tangos. Pero con nombre falso: Alberto Dual.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "a los 15 años",
+    "palabras": [
+     {
+      "texto": "DE LUCCA",
+      "en": "nombre",
+      "tachar_en": "falso"
+     },
+     {
+      "texto": "*ALBERTO*",
+      "en": "Alberto"
+     },
+     {
+      "texto": "*DUAL*",
+      "en": "Dual"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo hacía a escondidas: su familia quería que estudiara medicina.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "tango a escondidas",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Alberto Dual"
+    },
+    "palabras": [
+     {
+      "texto": "A ESCONDIDAS",
+      "en": "escondidas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos cuarenta y uno grabó con Ricardo Tanturi. Ya se llamaba Alberto Castillo.",
+   "sub": "En 1941 grabó con Ricardo Tanturi. Ya se llamaba Alberto Castillo.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "con Ricardo Tanturi",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": "8",
+     "mes": "ENE",
+     "anio": "1941"
+    },
+    "palabras": [
+     {
+      "texto": "*CASTILLO*",
+      "en": "Castillo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y mientras cantaba, se recibió de médico ginecólogo. Atendía en la casa de sus padres.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "el doctor De Lucca",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Alberto_Castillo_by_Annemarie_Heinrich%2C_Radiolandia_1949.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Alberto_Castillo_by_Annemarie_Heinrich,_Radiolandia_1949.jpg",
+     "credito": "Annemarie Heinrich / Radiolandia, 1949",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Tapa de Radiolandia, 1949"
+    },
+    "palabras": [
+     {
+      "texto": "*DOCTOR*",
+      "en": "ginecólogo"
+     }
+    ],
+    "marca": {
+     "forma": "circulo",
+     "x": 0.12,
+     "y": 0.12,
+     "w": 0.62,
+     "h": 0.55,
+     "texto": "el doctor",
+     "en": "médico"
+    }
+   }
+  },
+  {
+   "say": "Se corrió la voz de que el cantor era médico… y el consultorio se llenó de pacientes.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "izquierda",
+    "kicker": "se corrió la voz",
+    "partes": [
+     {
+      "palabra": "CANTOR",
+      "objeto": {
+       "tipo": "vinilo",
+       "titulo": "Castillo"
+      }
+     },
+     {
+      "palabra": "*MÉDICO*",
+      "objeto": {
+       "tipo": "planilla",
+       "volanta": "Consultorio",
+       "titulo": "Turnos",
+       "filas": [
+        [
+         1,
+         "Sra. de…"
+        ],
+        [
+         2,
+         "Sra. de…"
+        ],
+        [
+         3,
+         "Sra. de…"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos cuarenta y cuatro cantó en el teatro Alvear… y la policía tuvo que cortar Corrientes.",
+   "sub": "En 1944 cantó en el teatro Alvear… y la policía tuvo que cortar Corrientes.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "rasgado",
+    "etiqueta": "Av. Corrientes",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Buenos_Aires_-_Avenida_Corrientes_-_Teatro_Presidente_Alvear.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Avenida_Corrientes_-_Teatro_Presidente_Alvear.jpg",
+     "credito": "Barcex (es.wikipedia) / Wikimedia Commons",
+     "licencia": "CC BY-SA 3.0",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "El teatro Alvear, sobre Corrientes (hoy)"
+    },
+    "palabras": [
+     {
+      "texto": "*CORRIENTES*",
+      "en": "Corrientes"
+     }
+    ],
+    "sello": "CORTADA",
+    "destello": false
+   }
+  },
+  {
+   "say": "Dejó la medicina por el tango. Y en mil novecientos noventa y tres grabó con Los Auténticos Decadentes.",
+   "sub": "Dejó la medicina por el tango. Y en 1993 grabó con Los Auténticos Decadentes.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "la vida de Castillo",
+    "items": [
+     {
+      "texto": "Cantor a escondidas",
+      "en": "dejó"
+     },
+     {
+      "texto": "Médico ginecólogo",
+      "en": "medicina"
+     },
+     {
+      "texto": "Ídolo del tango",
+      "en": "tango"
+     },
+     {
+      "texto": "1993: con los Decadentes",
+      "en": "Decadentes"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos lo viste cantar? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "titulo": [
+     {
+      "texto": "¿LO VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*CANTAR?*",
+      "en": "cantar"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Alberto Castillo",
+     "lugar": "Floresta, Buenos Aires",
+     "colores": [
+      "#5B3A29",
+      "#C8A165"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El cantor de tangos que era ginecólogo #shorts",
+  "descripcion": "Alberto Castillo, «el cantor de los cien barrios porteños», nació como Alberto Salvador De Lucca el 7 de diciembre de 1914 en Floresta. Debutó a los 15 años como «Alberto Dual», con seudónimo para que su familia no se enterara, y mientras cantaba se recibió de médico ginecólogo y atendía en la casa de sus padres. En 1941 empezó a grabar con Ricardo Tanturi ya como Alberto Castillo, y en 1944, en el teatro Alvear, la policía tuvo que cortar la calle Corrientes. Dejó la medicina por el tango y en 1993 grabó con Los Auténticos Decadentes. Murió en 2002. ¿Vos lo viste cantar? Fotos: Annemarie Heinrich / Radiolandia 1949 (dominio público); Barcex / Wikimedia Commons (CC BY-SA 3.0).",
+  "hashtags": [
+   "albertocastillo",
+   "tango",
+   "buenosaires",
+   "floresta",
+   "historiasreales",
+   "shorts"
+  ],
+  "categoria_youtube": "10"
+ }
+}

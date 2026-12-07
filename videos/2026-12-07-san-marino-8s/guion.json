@@ -1,0 +1,274 @@
+{
+ "titulo": "San Marino le hizo un gol a Inglaterra a los 8 segundos",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Stuart Pearce": "Estiúart Pírs",
+   "Seaman": "Síman",
+   "Ian Wright": "Ían Ráit",
+   "Graham Taylor": "Gréjam Téilor"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Davide_Gualtieri",
+  "https://www.thefa.com/news/2014/sep/21/england-san-marino-davide-gualtieri",
+  "https://www.11v11.com/matches/san-marino-v-england-17-november-1993-244714/",
+  "https://bleacherreport.com/articles/2221911-remembering-englands-1993-world-cup-qualifier-with-san-marino",
+  "https://fourfourtwo.com/news/davide-gualtieri-reveals-how-he-was-voted-man-of-the-year-all-because-of-a-record-breaking-goal-against-england"
+ ],
+ "lineas": [
+  {
+   "say": "A los ocho segundos, San Marino ganaba.",
+   "sub": "A los 8 segundos, San Marino ganaba.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "San Marino vs. Inglaterra",
+    "palabras": [
+     {
+      "texto": "8 SEGUNDOS",
+      "en": "ocho segundos"
+     },
+     {
+      "texto": "SAN MARINO",
+      "en": "San Marino"
+     },
+     {
+      "texto": "*GANABA*",
+      "en": "ganaba"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diecisiete de noviembre de mil novecientos noventa y tres. Eliminatorias para el Mundial de Estados Unidos.",
+   "sub": "17 de noviembre de 1993. Eliminatorias para el Mundial de Estados Unidos.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Eliminatorias USA 94",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": "17",
+     "mes": "NOV",
+     "anio": "1993"
+    },
+    "palabras": [
+     {
+      "texto": "*USA 94*",
+      "en": "Estados Unidos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se jugó en Bolonia, Italia. Y Inglaterra llegaba casi afuera.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Bolonia, Italia",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bologna%2C_Stadio_Renato_Dall%27Ara.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bologna,_Stadio_Renato_Dall%27Ara.jpg",
+     "credito": "Palickap / Wikimedia Commons",
+     "licencia": "CC BY-SA 4.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Estadio Renato Dall'Ara, Bolonia"
+    },
+    "palabras": [
+     {
+      "texto": "BOLONIA",
+      "en": "Bolonia"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Necesitaba ganar por siete goles… y que Polonia le ganara a Holanda.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "Inglaterra necesitaba",
+    "items": [
+     {
+      "texto": "Ganar por 7 goles",
+      "en": "siete goles"
+     },
+     {
+      "texto": "Que Polonia le gane a Holanda",
+      "en": "Polonia"
+     }
+    ],
+    "numerada": true
+   }
+  },
+  {
+   "say": "Pero Stuart Pearce le dio un pase atrás corto a su arquero. Davide Gualtieri llegó primero y la empujó al gol.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "corte",
+    "etiqueta": "el pase atrás",
+    "corrida_en": "llegó",
+    "remate_en": "empujó",
+    "sentido": "derecha",
+    "rivales": 1,
+    "arquero": "parado",
+    "resultado": "gol",
+    "arquero_color": "#2E7D32",
+    "rival_color": "#FFFFFF",
+    "sello": "¡GOL!",
+    "destello": true
+   }
+  },
+  {
+   "say": "Ocho segundos y tres décimas. El gol más rápido de la historia de los Mundiales y sus Eliminatorias.",
+   "sub": "8,3 segundos. El gol más rápido de la historia de los Mundiales y sus Eliminatorias.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "numero": 8.3,
+    "decimales": 1,
+    "sufijo": " s",
+    "etiqueta": "el gol más rápido",
+    "palabra": "SEGUNDOS",
+    "en": "Ocho segundos",
+    "destello": false
+   }
+  },
+  {
+   "say": "Inglaterra reaccionó y ganó siete a uno. Ian Wright hizo cuatro.",
+   "sub": "Inglaterra reaccionó y ganó 7 a 1. Ian Wright hizo cuatro.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Bolonia, 17/11/1993",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "San Marino",
+       1
+      ],
+      [
+       "Inglaterra",
+       7
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*4 DE WRIGHT*",
+      "en": "cuatro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero no alcanzó: Holanda le ganó tres a uno a Polonia, e Inglaterra se quedó sin Mundial.",
+   "sub": "Pero no alcanzó: Holanda le ganó 3 a 1 a Polonia, e Inglaterra se quedó sin Mundial.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "Holanda 3 – Polonia 1",
+    "palabras": [
+     {
+      "texto": "INGLATERRA",
+      "en": "Inglaterra"
+     },
+     {
+      "texto": "AL MUNDIAL",
+      "en": "sin",
+      "tachar_en": "Mundial"
+     },
+     {
+      "texto": "*AFUERA*",
+      "en": "Mundial"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A la semana renunció el técnico, Graham Taylor.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "noviembre de 1993",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Selección inglesa",
+     "titular": "RENUNCIÓ GRAHAM TAYLOR"
+    },
+    "palabras": [
+     {
+      "texto": "RENUNCIÓ",
+      "en": "renunció"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El récord de Gualtieri duró casi veintitrés años. ¿Te acordabas de ese gol? Contalo en los comentarios.",
+   "sub": "El récord de Gualtieri duró casi 23 años. ¿Te acordabas de ese gol? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "titulo": [
+     {
+      "texto": "¿TE ACORDABAS",
+      "en": "acordabas"
+     },
+     {
+      "texto": "*DE ESE GOL?*",
+      "en": "gol"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "San Marino le ganaba a Inglaterra a los 8 segundos #shorts",
+  "descripcion": "El 17 de noviembre de 1993, en Bolonia, por las Eliminatorias para el Mundial 94, Davide Gualtieri aprovechó un pase atrás corto de Stuart Pearce y le hizo un gol a Inglaterra a los 8,3 segundos: el más rápido de la historia de los Mundiales y sus Eliminatorias, hasta que Benteke lo superó en 2016. Inglaterra ganó 7 a 1 (cuatro de Ian Wright), pero necesitaba ganar por siete y que Polonia le ganara a Holanda: Holanda ganó 3 a 1 e Inglaterra se quedó sin Mundial. Una semana después renunció Graham Taylor. ¿Te acordabas de ese gol? Foto: Palickap / Wikimedia Commons (CC BY-SA 4.0).",
+  "hashtags": [
+   "sanmarino",
+   "inglaterra",
+   "eliminatorias",
+   "mundial94",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}
