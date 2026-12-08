@@ -1,0 +1,274 @@
+{
+ "titulo": "Rockefeller le pagó un mural a Diego Rivera y lo hizo pedazos",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Rockefeller": "Rókefeler",
+   "Lincoln": "Línkoln"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Man_at_the_Crossroads",
+  "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-rivera",
+  "https://www.britannica.com/biography/Diego-Rivera",
+  "https://www.ebsco.com/research-starters/arts-and-entertainment/riveras-rockefeller-center-mural-destroyed"
+ ],
+ "lineas": [
+  {
+   "say": "Pagaron un mural y lo hicieron pedazos.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Nueva York, 1933",
+    "palabras": [
+     {
+      "texto": "PAGARON",
+      "en": "Pagaron"
+     },
+     {
+      "texto": "UN MURAL",
+      "en": "mural"
+     },
+     {
+      "texto": "*Y LO ROMPIERON*",
+      "en": "pedazos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diego Rivera, el gran muralista mexicano, nació un día como hoy, hace ciento cuarenta años.",
+   "sub": "Diego Rivera, el gran muralista mexicano, nació un día como hoy, hace 140 años.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "8 de diciembre de 1886",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Diego_Rivera_1932.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Diego_Rivera_1932.jpg",
+     "credito": "Carl Van Vechten / Biblioteca del Congreso (EE.UU.)",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Diego Rivera, 1932"
+    },
+    "palabras": [
+     {
+      "texto": "DIEGO",
+      "en": "Diego"
+     },
+     {
+      "texto": "*RIVERA*",
+      "en": "Rivera"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos treinta y tres, pintaba el hall del rascacielos de los Rockefeller, en Nueva York.",
+   "sub": "En 1933, pintaba el hall del rascacielos de los Rockefeller, en Nueva York.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "el edificio RCA",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Rockefeller_Center%2C_December_1933.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Rockefeller_Center,_December_1933.jpg",
+     "credito": "Samuel H. Gottscho / Biblioteca del Congreso (EE.UU.)",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Rockefeller Center, diciembre de 1933"
+    },
+    "palabras": [
+     {
+      "texto": "NUEVA YORK",
+      "en": "Nueva York"
+     }
+    ],
+    "marca": {
+     "forma": "flecha",
+     "x": 0.38,
+     "y": 0.1,
+     "w": 0.22,
+     "h": 0.55,
+     "texto": "el edificio RCA",
+     "en": "rascacielos"
+    }
+   }
+  },
+  {
+   "say": "El tema: el hombre en la encrucijada, eligiendo un futuro mejor.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "el encargo",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Rockefeller Center",
+     "titular": "EL HOMBRE EN LA ENCRUCIJADA"
+    },
+    "palabras": [
+     {
+      "texto": "*UN FUTURO*",
+      "en": "futuro"
+     },
+     {
+      "texto": "MEJOR",
+      "en": "mejor"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero en el mural, Rivera pintó la cara de Lenin. Nelson Rockefeller le escribió:",
+   "emocion": 0.75,
+   "pausa": 1.0,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "en pleno Rockefeller Center",
+    "palabras": [
+     {
+      "texto": "LA CARA",
+      "en": "cara"
+     },
+     {
+      "texto": "DE *LENIN*",
+      "en": "Lenin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "«Me temo que debemos pedirle que ponga la cara de algún hombre desconocido donde ahora está la de Lenin».",
+   "emocion": 0.6,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "derecha",
+    "texto": "Me temo que debemos pedirle que ponga la cara de *algún hombre desconocido* donde ahora está la de Lenin.",
+    "autor": "Nelson Rockefeller, mayo de 1933"
+   }
+  },
+  {
+   "say": "Rivera dijo que no. Ofreció sumar a Lincoln, pero a Lenin no lo sacaba.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "zoom",
+    "kicker": "la respuesta de Rivera",
+    "partes": [
+     {
+      "palabra": "LINCOLN",
+      "objeto": {
+       "tipo": "billetes",
+       "valor": "5"
+      }
+     },
+     {
+      "palabra": "*LENIN*",
+      "objeto": {
+       "tipo": "postal",
+       "texto": "No lo saco",
+       "lugar": "Nueva York",
+       "colores": [
+        "#C62828",
+        "#FFFFFF"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo frenaron, le pagaron los veintiún mil dólares del contrato y taparon la pared.",
+   "sub": "Lo frenaron, le pagaron los 21.000 dólares del contrato y taparon la pared.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 21000,
+    "prefijo": "US$ ",
+    "etiqueta": "pagado completo",
+    "palabra": "DÓLARES",
+    "en": "veintiún mil"
+   }
+  },
+  {
+   "say": "Y en febrero de mil novecientos treinta y cuatro, lo arrancaron de la pared a martillazos.",
+   "sub": "Y en febrero de 1934, lo arrancaron de la pared a martillazos.",
+   "emocion": 0.88,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "febrero de 1934",
+    "palabras": [
+     {
+      "texto": "EL MURAL",
+      "en": "febrero",
+      "tachar_en": "martillazos"
+     },
+     {
+      "texto": "*DESTRUIDO*",
+      "en": "martillazos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Rivera lo volvió a pintar en México, con Lenin. ¿Quién tenía razón? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿QUIÉN TENÍA",
+      "en": "Quién"
+     },
+     {
+      "texto": "*RAZÓN?*",
+      "en": "razón"
+     }
+    ],
+    "cta": "Contalo en los comentarios."
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Rockefeller le pagó un mural a Diego Rivera… y lo hizo pedazos #shorts",
+  "descripcion": "Diego Rivera nació el 8 de diciembre de 1886 en Guanajuato. En 1933 pintaba 'El hombre en la encrucijada' en el hall del edificio RCA del Rockefeller Center, en Nueva York. Cuando apareció la cara de Lenin, Nelson Rockefeller le escribió: 'Me temo que debemos pedirle que ponga la cara de algún hombre desconocido donde ahora está la de Lenin'. Rivera se negó (ofreció sumar a Lincoln), lo frenaron pagándole los 21.000 dólares del contrato y en febrero de 1934 el mural fue destruido. Rivera lo volvió a pintar en el Palacio de Bellas Artes de México como 'El hombre controlador del universo'. ¿Quién tenía razón? Fotos: Carl Van Vechten y Samuel H. Gottscho / Biblioteca del Congreso de EE.UU. (dominio público).",
+  "hashtags": [
+   "diegorivera",
+   "mexico",
+   "arte",
+   "historia",
+   "nuevayork",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}

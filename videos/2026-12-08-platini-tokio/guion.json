@@ -1,0 +1,302 @@
+{
+ "titulo": "El gol más lindo de Platini no valió: Argentinos Juniors en la final del mundo",
+ "paleta": "banda",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Platini": "Platiní",
+   "Laudrup": "Láudrup",
+   "Juventus": "Yuventus"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/1985_Intercontinental_Cup",
+  "https://www.goal.com/it/notizie/goal-piu-bello-esultanza-iconica-platini-ingiustizia-coppa-intercontinentale/blt01e648fad795b444",
+  "https://trivela.com.br/mundial-de-clubes/o-golaco-anulado-do-ulsan-lembra-outro-lance-famoso-dos-mundiais-a-obra-prima-de-platini-em-1985-que-nao-valeu/",
+  "https://www.juventus.com/en/news/articles/8-december-1985-juve-s-first-intercontinental-cup-crown",
+  "https://espndeportes.espn.com/futbol/nota/_/id/16060932/argentinos-juniors-vs-juventus-copa-intercontinental-final-1985",
+  "https://en.wikipedia.org/wiki/1985_Copa_Libertadores"
+ ],
+ "lineas": [
+  {
+   "say": "El gol más lindo de Platini no valió.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Tokio, 1985",
+    "palabras": [
+     {
+      "texto": "EL GOLAZO",
+      "en": "gol"
+     },
+     {
+      "texto": "DE PLATINI",
+      "en": "Platini"
+     },
+     {
+      "texto": "*NO VALIÓ*",
+      "en": "valió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Argentinos Juniors, campeón de América, viajó a Tokio a jugar la final del mundo.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "la final del mundo",
+    "desde": {
+     "nombre": "Buenos Aires",
+     "lat": -34.6,
+     "lon": -58.38
+    },
+    "hasta": {
+     "nombre": "Tokio",
+     "lat": 35.68,
+     "lon": 139.69
+    },
+    "resaltar": [
+     "Japón"
+    ],
+    "vehiculo": "avion",
+    "ruta_en": "viajó",
+    "palabras": [
+     {
+      "texto": "*TOKIO*",
+      "en": "Tokio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue un día como hoy, en mil novecientos ochenta y cinco. Enfrente estaba la Juventus.",
+   "sub": "Fue un día como hoy, en 1985. Enfrente estaba la Juventus.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "Copa Intercontinental",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": "8",
+     "mes": "DIC",
+     "anio": "1985"
+    },
+    "objeto2": {
+     "tipo": "camiseta",
+     "base": "#FFFFFF",
+     "color": "#111111",
+     "estilo": "rayas",
+     "en": "Juventus"
+    },
+    "palabras": [
+     {
+      "texto": "JUVENTUS",
+      "en": "Juventus"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y en la Juventus jugaba Platini, el crack francés, dos veces Balón de Oro.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "el 10 de la Juve",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Intercontinental_1985_03.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Intercontinental_1985_03.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Platini en Tokio, 8/12/1985"
+    },
+    "palabras": [
+     {
+      "texto": "*2 BALONES*",
+      "en": "dos veces"
+     }
+    ],
+    "lupa": {
+     "x": 0.58,
+     "y": 0.16,
+     "z": 0.25,
+     "en": "Platini"
+    }
+   }
+  },
+  {
+   "say": "Argentinos le jugó de igual a igual. Ereros hizo el primero y Platini empató de penal.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "segundo tiempo",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Argentinos",
+       1
+      ],
+      [
+       "Juventus",
+       1
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "1 A 1",
+      "en": "empató"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Minuto sesenta y nueve. Platini la paró de pecho, hizo un sombrero y la clavó de volea.",
+   "sub": "Minuto 69. Platini la paró de pecho, hizo un sombrero y la clavó de volea.",
+   "emocion": 0.8,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "corte",
+    "etiqueta": "minuto 69",
+    "corrida_en": "sombrero",
+    "remate_en": "clavó",
+    "sentido": "derecha",
+    "rivales": 1,
+    "arquero": "parado",
+    "resultado": "gol",
+    "arquero_color": "#FFD400",
+    "rival_color": "#D32F2F",
+    "sello": "¡GOLAZO!",
+    "destello": false
+   }
+  },
+  {
+   "say": "Pero el árbitro lo anuló. Todavía se discute por qué.",
+   "emocion": 0.9,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "zoom",
+    "kicker": "el árbitro Volker Roth",
+    "palabras": [
+     {
+      "texto": "GOL",
+      "en": "árbitro"
+     },
+     {
+      "texto": "*ANULADO*",
+      "en": "anuló"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Platini se quedó acostado en el pasto, con la cabeza apoyada en la mano.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "rasgado",
+    "etiqueta": "la foto que quedó",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "MIN 69 · ANULADO"
+    },
+    "palabras": [
+     {
+      "texto": "ACOSTADO",
+      "en": "acostado"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Argentinos volvió a ponerse arriba, Laudrup empató, y en los penales ganó la Juventus, cuatro a dos.",
+   "sub": "Argentinos volvió a ponerse arriba, Laudrup empató, y en los penales ganó la Juventus, 4 a 2.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "2 a 2 y penales",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Argentinos",
+       2
+      ],
+      [
+       "Juventus",
+       2
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*PENALES 2-4*",
+      "en": "penales"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Argentinos perdió de pie. ¿Vos viste esa final? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿VOS VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*ESA FINAL?*",
+      "en": "final"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El golazo de Platini que no valió contra Argentinos Juniors #shorts",
+  "descripcion": "El 8 de diciembre de 1985, en Tokio, Argentinos Juniors —campeón de la Libertadores— jugó la Copa Intercontinental contra la Juventus. Ereros abrió el marcador y Platini empató de penal. Al minuto 69, Platini la paró de pecho, hizo un sombrero y la clavó de volea, pero el árbitro alemán Volker Roth anuló el gol, y Platini se quedó acostado en el pasto con la cabeza en la mano. Castro volvió a poner arriba a Argentinos, Laudrup empató 2 a 2 y la Juventus ganó 4 a 2 por penales. ¿Vos viste esa final? Foto: autor desconocido / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "argentinosjuniors",
+   "platini",
+   "juventus",
+   "intercontinental",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}
