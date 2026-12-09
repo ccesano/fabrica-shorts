@@ -1,0 +1,283 @@
+{
+ "titulo": "Kirk Douglas y el guionista prohibido de Espartaco",
+ "paleta": "neon",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ninguno",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Trumbo": "Trúmbo",
+   "Kirk Douglas": "Kerk Dáglas",
+   "Douglas": "Dáglas",
+   "Otto Preminger": "Oto Préminyer",
+   "Preminger": "Préminyer",
+   "Kennedy": "Kénedi",
+   "Robert Rich": "Róbert Rich"
+  }
+ },
+ "fuentes": [
+  "https://www.nbcnews.com/news/us-news/kirk-douglas-helped-end-hollywood-blacklist-he-wasn-t-alone-n1131256",
+  "https://en.wikipedia.org/wiki/Dalton_Trumbo",
+  "https://en.wikipedia.org/wiki/Spartacus_(film)",
+  "https://en.wikipedia.org/wiki/Kirk_Douglas",
+  "https://www.britannica.com/biography/Kirk-Douglas",
+  "https://blog.rarenewspapers.com/popcorn-principle-jfks-quiet-stand-for-artistic-courage/",
+  "https://bunkhistory.org/resources/how-stanley-kubricks-spartacus-broke-the-hollywood-blacklists"
+ ],
+ "lineas": [
+  {
+   "say": "Su nombre estaba prohibido en Hollywood.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Hollywood, 1947",
+    "palabras": [
+     {
+      "texto": "SU NOMBRE",
+      "en": "nombre"
+     },
+     {
+      "texto": "ESTABA",
+      "en": "estaba"
+     },
+     {
+      "texto": "*PROHIBIDO*",
+      "en": "prohibido"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos cuarenta y siete, el guionista Dalton Trumbo se negó a declarar ante el Congreso.",
+   "sub": "En 1947, el guionista Dalton Trumbo se negó a declarar ante el Congreso.",
+   "emocion": 0.5,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "uno de los Diez de Hollywood",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "WASHINGTON, 1947",
+     "titular": "Diez de Hollywood, acusados de desacato"
+    },
+    "palabras": [
+     {
+      "texto": "*TRUMBO*",
+      "en": "Trumbo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Buscaban comunistas en el cine. Fue preso casi un año y los estudios lo pusieron en una lista negra.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "la lista negra",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dalton_Trumbo_prison_1950.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Dalton_Trumbo_prison_1950.jpg",
+     "credito": "Federal Bureau of Prisons / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Dalton Trumbo, preso, 1950"
+    },
+    "palabras": [
+     {
+      "texto": "*PRESO*",
+      "en": "preso"
+     }
+    ],
+    "lupa": {
+     "x": 0.78,
+     "y": 0.72,
+     "z": 0.3,
+     "en": "preso"
+    }
+   }
+  },
+  {
+   "say": "Siguió escribiendo con nombres falsos. Ganó dos Óscar que no pudo recibir con su nombre.",
+   "sub": "Siguió escribiendo con nombres falsos. Ganó 2 Óscar que no pudo recibir con su nombre.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 2,
+    "etiqueta": "con nombres ajenos",
+    "palabra": "ÓSCAR",
+    "en": "dos"
+   }
+  },
+  {
+   "say": "Uno de esos premios fue para Robert Rich: un seudónimo. El autor era él.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "Óscar de 1957",
+    "palabras": [
+     {
+      "texto": "ROBERT RICH",
+      "en": "Robert Rich",
+      "tachar_en": "seudónimo"
+     },
+     {
+      "texto": "*TRUMBO*",
+      "en": "autor"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kirk Douglas, el hijo de un trapero, contrató a Trumbo para escribir Espartaco.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Kirk Douglas",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Kirk_douglas_photo_signed.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Kirk_douglas_photo_signed.JPG",
+     "credito": "Foto publicitaria / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Kirk Douglas, c. 1955"
+    },
+    "palabras": [
+     {
+      "texto": "*ESPARTACO*",
+      "en": "Espartaco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Otto Preminger ya había anunciado que Trumbo escribía su película Éxodo.",
+   "emocion": 0.5,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "enero de 1960",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "THE NEW YORK TIMES",
+     "titular": "Un cineasta contrata a un guionista de la lista negra"
+    },
+    "palabras": [
+     {
+      "texto": "*ÉXODO*",
+      "en": "Éxodo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y Douglas insistió: en Espartaco, el nombre de Dalton Trumbo tenía que salir en pantalla. Salió.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "octubre de 1960",
+    "palabras": [
+     {
+      "texto": "GUION:",
+      "en": "pantalla"
+     },
+     {
+      "texto": "*DALTON TRUMBO*",
+      "en": "Salió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hubo pedidos de boicot. Igual, el presidente Kennedy fue a verla. La lista negra empezó a caer.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "febrero de 1961",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Spartacus_-_1960_-_poster.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Spartacus_-_1960_-_poster.png",
+     "credito": "Reynold Brown / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Afiche de Espartaco, 1960"
+    },
+    "palabras": [
+     {
+      "texto": "*KENNEDY*",
+      "en": "Kennedy"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kirk Douglas hoy cumpliría ciento diez años. ¿Viste Espartaco? Contalo en los comentarios.",
+   "sub": "Kirk Douglas hoy cumpliría 110 años. ¿Viste Espartaco? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿VISTE",
+      "en": "Viste"
+     },
+     {
+      "texto": "*ESPARTACO?*",
+      "en": "Espartaco"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "ESPARTACO",
+     "nombre": "Cine",
+     "campos": {
+      "AÑO": "1960"
+     },
+     "talon": "ENTRADA"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El guionista que Hollywood había prohibido 🎬 Kirk Douglas #shorts",
+  "descripcion": "Kirk Douglas nació un 9 de diciembre de 1916. En 1947, el guionista Dalton Trumbo se negó a declarar ante el Congreso de Estados Unidos, fue preso y quedó en la lista negra de Hollywood. Siguió escribiendo con nombres falsos y ganó dos Óscar que no pudo recibir con su nombre. En 1960, Otto Preminger anunció que Trumbo escribía Éxodo, y Kirk Douglas insistió en que su nombre saliera en los créditos de Espartaco. Fue el principio del fin de la lista negra.",
+  "hashtags": [
+   "KirkDouglas",
+   "Espartaco",
+   "Hollywood",
+   "cine",
+   "historia",
+   "cineclasico"
+  ],
+  "categoria_youtube": 24
+ }
+}

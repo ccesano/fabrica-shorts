@@ -1,0 +1,288 @@
+{
+ "titulo": "La cábala más rara de Italia 90: Goycochea y los penales",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Goycochea": "Goicochea",
+   "Goyco": "Goico",
+   "Donadoni": "Donadóni"
+  }
+ },
+ "fuentes": [
+  "https://espndeportes.espn.com/futbol/mundial/nota/_/id/7103438/sergio-goycochea-goyco-penales-mundial-italia-90",
+  "https://caras.perfil.com/noticias/celebridades/cual-era-la-cabala-de-sergio-goycochea-en-la-seleccion.phtml",
+  "https://inside.fifa.com/en/news/behind-the-world-cup-record-sergio-goycochea-2863542",
+  "https://inside.fifa.com/es/news/dia-que-napoles-fue-argentina-2278034",
+  "https://espndeportes.espn.com/futbol/mundial/nota/_/id/7798307/murio-maradona-el-dia-de-su-segunda-mano-de-dios-en-el-mundial-90",
+  "https://www.airedesantafe.com.ar/deportes/el-dia-que-sergio-goycochea-diego-maradona-la-epopeya-la-seleccion-argentina-yugoslavia-italia-1990-n392602"
+ ],
+ "lineas": [
+  {
+   "say": "La cábala más rara de un Mundial.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Italia 90",
+    "palabras": [
+     {
+      "texto": "LA CÁBALA",
+      "en": "cábala"
+     },
+     {
+      "texto": "MÁS *RARA*",
+      "en": "rara"
+     },
+     {
+      "texto": "DE UN MUNDIAL",
+      "en": "Mundial"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Italia, mil novecientos noventa. Sergio Goycochea era el arquero suplente de la Selección.",
+   "sub": "Italia, 1990. Sergio Goycochea era el arquero suplente de la Selección.",
+   "emocion": 0.45,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "el arquero suplente",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#1F1F1F",
+     "color": "#3A7D44",
+     "estilo": "lisa",
+     "nombre": "GOYCOCHEA"
+    },
+    "palabras": [
+     {
+      "texto": "*SUPLENTE*",
+      "en": "suplente"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el segundo partido, el titular, Nery Pumpido, chocó con un compañero y se quebró la pierna.",
+   "emocion": 0.6,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "contra la Unión Soviética",
+    "palabras": [
+     {
+      "texto": "SUPLENTE",
+      "en": "Pumpido",
+      "tachar_en": "quebró"
+     },
+     {
+      "texto": "*TITULAR*",
+      "en": "pierna"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Goyco entró al arco y no salió más.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "Sergio Goycochea",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sergio_Goycochea.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Sergio_Goycochea.jpg",
+     "credito": "Tecnópolis Argentina / Wikimedia Commons",
+     "licencia": "CC BY 2.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Sergio Goycochea, 2011"
+    },
+    "palabras": [
+     {
+      "texto": "*GOYCO*",
+      "en": "Goyco"
+     }
+    ],
+    "marca": {
+     "forma": "circulo",
+     "x": 0.3,
+     "y": 0.04,
+     "w": 0.4,
+     "h": 0.32,
+     "texto": "el suplente",
+     "en": "entró"
+    }
+   }
+  },
+  {
+   "say": "Treinta de junio, Florencia. Cuartos de final contra Yugoslavia. Cero a cero, y a los penales.",
+   "sub": "30 de junio, Florencia. Cuartos de final contra Yugoslavia. 0 a 0, y a los penales.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Estadio Artemio Franchi",
+    "palabras": [
+     {
+      "texto": "30 DE JUNIO",
+      "en": "Treinta"
+     },
+     {
+      "texto": "FLORENCIA",
+      "en": "Florencia"
+     },
+     {
+      "texto": "*PENALES*",
+      "en": "penales"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y justo antes de la tanda, al arquero le dieron ganas de ir al baño.",
+   "emocion": 0.5,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "antes de la tanda",
+    "objeto": {
+     "tipo": "reloj",
+     "minuto": 120
+    },
+    "palabras": [
+     {
+      "texto": "*URGENTE*",
+      "en": "baño"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Como no podía ir al vestuario, le pedí a mis compañeros que me cubran y oriné en el campo de juego.",
+   "emocion": 0.6,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "zoom",
+    "autor": "Sergio Goycochea",
+    "texto": "Como no podía ir al vestuario, le pedí a mis compañeros que me cubran y *oriné en el campo de juego*."
+   }
+  },
+  {
+   "say": "Atajó dos penales y Argentina pasó. Contra Italia, en Nápoles, lo volvió a hacer. Por cábala.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "izquierda",
+    "kicker": "cuartos y semifinal",
+    "partes": [
+     {
+      "palabra": "YUGOSLAVIA",
+      "objeto": {
+       "tipo": "marcador",
+       "filas": [
+        [
+         "ARG",
+         3
+        ],
+        [
+         "YUG",
+         2
+        ]
+       ]
+      }
+     },
+     {
+      "palabra": "ITALIA",
+      "objeto": {
+       "tipo": "marcador",
+       "filas": [
+        [
+         "ARG",
+         4
+        ],
+        [
+         "ITA",
+         3
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Le atajó a Donadoni y a Serena, y Argentina se metió en la final. Cuatro penales en tandas: un récord que nadie superó.",
+   "sub": "Le atajó a Donadoni y a Serena, y Argentina se metió en la final. 4 penales en tandas: un récord que nadie superó.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 4,
+    "etiqueta": "penales atajados en tandas",
+    "palabra": "RÉCORD",
+    "en": "Cuatro",
+    "destello": true
+   }
+  },
+  {
+   "say": "Años después contó que ya no podría: la FIFA controla mucho más. ¿Vos tenías una cábala? Contala en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "rasgado",
+    "titulo": [
+     {
+      "texto": "¿Y VOS",
+      "en": "Vos"
+     },
+     {
+      "texto": "*QUÉ CÁBALA*",
+      "en": "cábala"
+     },
+     {
+      "texto": "TENÍAS?",
+      "en": "tenías"
+     }
+    ],
+    "cta": "Contala en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "La cábala más rara de Italia 90 🧤 Goycochea #shorts",
+  "descripcion": "En Italia 90, Sergio Goycochea entró por la lesión de Nery Pumpido y terminó siendo el héroe de los penales. Antes de la tanda contra Yugoslavia, en Florencia, no podía ir al vestuario: sus compañeros lo cubrieron y orinó en la cancha. Atajó dos penales. Contra Italia, en Nápoles, repitió la cábala y atajó otros dos. Cuatro penales atajados en tandas en un solo Mundial: un récord que después igualaron, pero nadie superó. La cábala la contó él mismo.",
+  "hashtags": [
+   "Goycochea",
+   "Italia90",
+   "SeleccionArgentina",
+   "Mundial",
+   "futbol",
+   "historiasdefutbol"
+  ],
+  "categoria_youtube": 17
+ }
+}
