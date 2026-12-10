@@ -1,0 +1,267 @@
+{
+ "titulo": "Leloir: inventó la salsa golf y ganó un Nobel",
+ "paleta": "diario",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Leloir": "Leloár",
+   "kétchup": "kéchup"
+  }
+ },
+ "fuentes": [
+  "https://www.nobelprize.org/nobel_prizes/chemistry/laureates/1970/leloir-facts.html",
+  "https://en.wikipedia.org/wiki/Luis_Federico_Leloir",
+  "https://www.infobae.com/sociedad/2023/10/27/luis-federico-leloir-de-la-ayuda-del-conicet-al-premio-nobel-de-quimica-a-la-receta-secreta-de-la-salsa-golf/",
+  "https://www.infobae.com/sociedad/2022/10/27/luis-federico-leloir-el-argentino-que-investigaba-en-una-silla-de-paja-y-gano-el-nobel-de-quimica/",
+  "https://www.inforegion.com.ar/2020/09/06/leloir-por-prepotencia-de-humildad/",
+  "https://viapais.com.ar/argentina/2096856-luis-federico-leloir-una-vida-llena-de-logros-misterios-y-humildad-detras-del-nobel-argentino/",
+  "https://www.conicet.gov.ar/hace-50-anos-luis-federico-leloir-recibia-el-nobel-de-quimica/",
+  "https://www.casarosada.gob.ar/international/latest-news/50744-54-years-after-federico-leloir-was-awarded-the-nobel-prize-in-chemistry",
+  "https://commons.wikimedia.org/wiki/File:Leloir_festejando.jpg",
+  "https://billiken.lat/interesante/salsa-golf-sabias-que-es-un-invento-argentino/",
+  "https://prensamercosur.org/2026/09/28/la-salsa-golf-el-invento-de-un-futuro-premio-nobel/"
+ ],
+ "lineas": [
+  {
+   "say": "Inventó la salsa golf y ganó un Nobel.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "una historia argentina",
+    "palabras": [
+     {
+      "texto": "INVENTÓ LA",
+      "en": "Inventó"
+     },
+     {
+      "texto": "*SALSA GOLF*",
+      "en": "salsa"
+     },
+     {
+      "texto": "Y GANÓ",
+      "en": "ganó"
+     },
+     {
+      "texto": "UN *NOBEL*",
+      "en": "Nobel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mar del Plata, años veinte. Cuentan que Luis Federico Leloir estaba de vacaciones en el Golf Club.",
+   "sub": "Mar del Plata, años 20. Cuentan que Luis Federico Leloir estaba de vacaciones en el Golf Club.",
+   "emocion": 0.45,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Mar del Plata, años 20",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Saludos desde",
+     "lugar": "Mar del Plata",
+     "colores": [
+      "#2E6F95",
+      "#F2C14E"
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*LELOIR*",
+      "en": "Leloir"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mezcló mayonesa con kétchup y le puso el nombre del club: salsa golf.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "salsa golf",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Papas_fritas_con_salsa_golf.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Papas_fritas_con_salsa_golf.jpg",
+     "credito": "Horacio Cambeiro / Wikimedia Commons",
+     "licencia": "CC BY-SA 4.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Papas fritas con salsa golf"
+    },
+    "palabras": [
+     {
+      "texto": "*SALSA GOLF*",
+      "en": "salsa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pudo hacerse millonario, pero nunca la patentó.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "nunca la patentó",
+    "palabras": [
+     {
+      "texto": "MILLONARIO",
+      "en": "millonario",
+      "tachar_en": "patentó"
+     },
+     {
+      "texto": "*NUNCA*",
+      "en": "nunca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo suyo era la ciencia. Investigaba sentado en una vieja silla de paja, atada con alambre.",
+   "emocion": 0.5,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "su silla de trabajo",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Su laboratorio",
+     "titular": "Una silla atada con alambre"
+    },
+    "palabras": [
+     {
+      "texto": "*ALAMBRE*",
+      "en": "alambre"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hasta que en mil novecientos setenta ganó el Premio Nobel de Química.",
+   "sub": "Hasta que en 1970 ganó el Premio Nobel de Química.",
+   "emocion": 0.88,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "zoom",
+    "kicker": "por su trabajo con los azúcares",
+    "palabras": [
+     {
+      "texto": "1970",
+      "en": "setenta"
+     },
+     {
+      "texto": "PREMIO",
+      "en": "Premio"
+     },
+     {
+      "texto": "*NOBEL*",
+      "en": "Nobel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el laboratorio lo festejaron con champán, servido en probetas.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "el festejo",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Leloir_festejando.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Leloir_festejando.jpg",
+     "credito": "Autor desconocido, 1970 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Leloir y su equipo, 1970"
+    },
+    "palabras": [
+     {
+      "texto": "*PROBETAS*",
+      "en": "probetas"
+     }
+    ],
+    "marca": {
+     "forma": "circulo",
+     "x": 0.02,
+     "y": 0.1,
+     "w": 0.26,
+     "h": 0.38,
+     "texto": "Leloir",
+     "en": "laboratorio"
+    }
+   }
+  },
+  {
+   "say": "Y un diez de diciembre, como hoy, recibió el premio en Estocolmo, de manos del rey de Suecia.",
+   "sub": "Y un 10 de diciembre, como hoy, recibió el premio en Estocolmo, de manos del rey de Suecia.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Estocolmo, 10/12/1970",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Leloir_con_Rey.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Leloir_con_Rey.JPG",
+     "credito": "Autor desconocido, 1970 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Leloir y el rey de Suecia"
+    },
+    "palabras": [
+     {
+      "texto": "*ESTOCOLMO*",
+      "en": "Estocolmo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La próxima vez que comas salsa golf, acordate de él. ¿Lo sabías? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "rasgado",
+    "titulo": [
+     "UN NOBEL",
+     "EN LA *SALSA*"
+    ],
+    "cta": "¿Lo sabías? Contalo en los comentarios"
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El Nobel argentino que inventó la salsa golf #shorts",
+  "descripcion": "Cuentan que Luis Federico Leloir inventó la salsa golf en los años 20, de vacaciones en el Golf Club de Mar del Plata, y nunca la patentó. Investigaba en una vieja silla de paja atada con alambre. En 1970 ganó el Premio Nobel de Química por descubrir los nucleótidos de azúcar y su papel en la formación de los hidratos de carbono, y el 10 de diciembre de ese año lo recibió en Estocolmo de manos del rey de Suecia.",
+  "hashtags": [
+   "historia",
+   "argentina",
+   "leloir",
+   "nobel",
+   "salsagolf"
+  ],
+  "categoria_youtube": 27
+ }
+}

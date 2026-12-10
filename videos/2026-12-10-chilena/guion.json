@@ -1,0 +1,257 @@
+{
+ "titulo": "Por qué se llama «chilena»: el vasco Ramón Unzaga",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Ram%C3%B3n_Unzaga",
+  "https://redgol.cl/chile/era-vasco-bombero-y-dejo-el-nombre-de-chile-para-siempre-en-el-futbol",
+  "https://www.eluniverso.com/deportes/columnistas-deportes/chalaca-o-chilena-una-joya-sudamericana-nota/",
+  "https://www.deia.eus/bilbao/2025/02/21/ramon-unzaga-futbolista-bilbao-invento-9305877.html",
+  "https://en.wikipedia.org/wiki/1916_South_American_Championship",
+  "https://commons.wikimedia.org/wiki/File:Estadio_geba_1916.jpg",
+  "https://rsssf.org/tables/16safull.html"
+ ],
+ "lineas": [
+  {
+   "say": "La chilena la inventó un vasco.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "una historia de 1914",
+    "palabras": [
+     {
+      "texto": "LA *CHILENA*",
+      "en": "chilena"
+     },
+     {
+      "texto": "LA INVENTÓ",
+      "en": "inventó"
+     },
+     {
+      "texto": "UN *VASCO*",
+      "en": "vasco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se la atribuyen a Ramón Unzaga, que nació en Bilbao y de chico se fue con su familia a Talcahuano, Chile.",
+   "emocion": 0.45,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "de Bilbao a Chile",
+    "desde": {
+     "nombre": "Bilbao",
+     "lat": 43.26,
+     "lon": -2.93
+    },
+    "hasta": {
+     "nombre": "Talcahuano",
+     "lat": -36.72,
+     "lon": -73.12
+    },
+    "resaltar": [
+     "Chile"
+    ],
+    "vehiculo": "barco",
+    "ruta_en": "fue",
+    "palabras": [
+     {
+      "texto": "UNZAGA",
+      "en": "Unzaga"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Talcahuano, mil novecientos catorce. Estadio El Morro.",
+   "sub": "Talcahuano, 1914. Estadio El Morro.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Chile",
+    "palabras": [
+     {
+      "texto": "TALCAHUANO",
+      "en": "Talcahuano"
+     },
+     {
+      "texto": "1914",
+      "en": "catorce"
+     },
+     {
+      "texto": "EL *MORRO*",
+      "en": "Morro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ramón saltó de espaldas y le pegó a la pelota por arriba de su cabeza.",
+   "emocion": 0.8,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "Ramón Unzaga",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ram%C3%B3n_Unzaga_Asla_-_With_medals.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Unzaga_Asla_-_With_medals.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Ramón Unzaga, con sus medallas"
+    },
+    "palabras": [
+     {
+      "texto": "*DE ESPALDAS*",
+      "en": "espaldas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En Chile la llamaron «la chorera», por su equipo. Pero el nombre que quedó fue otro.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "en Chile",
+    "palabras": [
+     {
+      "texto": "LA CHORERA",
+      "en": "chorera",
+      "tachar_en": "otro"
+     },
+     {
+      "texto": "*¿Y ENTONCES?*",
+      "en": "otro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil novecientos dieciséis la repitió con Chile en el primer Sudamericano, en Buenos Aires.",
+   "sub": "En 1916 la repitió con Chile en el primer Sudamericano, en Buenos Aires.",
+   "emocion": 0.55,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Sudamericano 1916",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Estadio_geba_1916.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_geba_1916.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Cancha de Gimnasia y Esgrima, Buenos Aires, 1916"
+    },
+    "palabras": [
+     {
+      "texto": "BUENOS AIRES",
+      "en": "Buenos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y los diarios argentinos la bautizaron para siempre: la chilena.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "kicker": "así la llamó la prensa argentina",
+    "palabras": [
+     {
+      "texto": "LA",
+      "en": "la chilena"
+     },
+     {
+      "texto": "*CHILENA*",
+      "en": "chilena"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En Perú le dicen «chalaca» y aseguran que nació antes, en el puerto del Callao.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "arriba",
+    "kicker": "la otra versión",
+    "partes": [
+     {
+      "palabra": "CHILENA",
+      "objeto": {
+       "tipo": "pelota"
+      }
+     },
+     {
+      "palabra": "*CHALACA*",
+      "objeto": {
+       "tipo": "postal",
+       "texto": "Callao",
+       "lugar": "Perú",
+       "colores": [
+        "#D91023",
+        "#FFFFFF"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y vos, ¿cómo le decís: chilena o chalaca? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "rasgado",
+    "titulo": [
+     "¿CHILENA",
+     "O *CHALACA*?"
+    ],
+    "cta": "Contalo en los comentarios",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "¿Por qué se llama «chilena»? La inventó un vasco #shorts",
+  "descripcion": "A Ramón Unzaga, nacido en Bilbao y emigrado de chico a Talcahuano, Chile, se le atribuye la chilena: en 1914, en el estadio El Morro, le pegó a la pelota de espaldas y por arriba de la cabeza. En Chile la llamaron «la chorera», por su equipo; cuando la repitió con la selección chilena en el Sudamericano de 1916 en Buenos Aires, la prensa argentina la bautizó «la chilena». En Perú le dicen «chalaca» y aseguran que nació antes, en el Callao. ¿Vos cómo le decís?",
+  "hashtags": [
+   "futbol",
+   "chilena",
+   "historiasdelfutbol",
+   "copaamerica",
+   "chile"
+  ],
+  "categoria_youtube": 17
+ }
+}
