@@ -1,0 +1,310 @@
+{
+ "titulo": "La Palomita de Poy: el gol que se festeja todos los años",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.elgrafico.com.ar/articulo/1102/3977/la-palomita-de-poy",
+  "https://www.perfil.com/noticias/deportes/la-palomita-de-poy-el-vuelo-eterno-que-definio-la-identidad-de-rosario-central-en-el-monumental-a35.phtml",
+  "https://en.wikipedia.org/wiki/Aldo_Poy",
+  "https://elgrafico.com.ar/articulo/primera-division/47663/la-palomita-de-poy-cumple-medio-siglo-la-increible-propuesta-de-un-hincha-de-rosario-central",
+  "https://www.lance.com.br/futebol-internacional/anos-torcida-rosario-central-comemora-mesmo-gol.html",
+  "https://www.infobae.com/2006/12/20/292379-el-gol-mas-festejado-la-historia/",
+  "https://www.canal26.com/deportes/2026/12/07/confirmado-por-la-liga-profesional-river-y-rosario-central-jugaran-la-final-del-torneo-clausura-el-sabado-12-de-diciembre-a-las-19/",
+  "https://442.perfil.com/noticias/futbol/el-gol-de-palomita-de-poy-se-sigue-festejando-despues-de-medio-siglo.phtml"
+ ],
+ "lineas": [
+  {
+   "say": "Este gol se festeja todos los años.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Rosario Central",
+    "palabras": [
+     {
+      "texto": "ESTE GOL",
+      "en": "gol"
+     },
+     {
+      "texto": "SE FESTEJA",
+      "en": "festeja"
+     },
+     {
+      "texto": "*TODOS LOS AÑOS*",
+      "en": "años"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diecinueve de diciembre de mil novecientos setenta y uno.",
+   "sub": "19 de diciembre de 1971.",
+   "emocion": 0.5,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "hace 55 años",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 19,
+     "mes": "DICIEMBRE",
+     "anio": 1971
+    },
+    "palabras": [
+     {
+      "texto": "*1971*",
+      "en": "setenta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Central y Newell's, el clásico rosarino, en la semifinal del Nacional. Y en la cancha de River.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "semifinal del Nacional",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "CENTRAL",
+       0
+      ],
+      [
+       "NEWELL'S",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "EN *RIVER*",
+      "en": "River"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Segundo tiempo. Centro del uruguayo Jorge González desde la derecha.",
+   "emocion": 0.65,
+   "pausa": 0.3,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "minuto 9 del segundo tiempo",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Rosario_central_1971_centro_de_j_gonzalez_uru_palomita_poy.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Rosario_central_1971_centro_de_j_gonzalez_uru_palomita_poy.jpg",
+     "credito": "Autor desconocido, 1971 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Central - Newell's, 19/12/1971"
+    },
+    "palabras": [
+     {
+      "texto": "CENTRO DE",
+      "en": "Centro"
+     },
+     {
+      "texto": "*GONZÁLEZ*",
+      "en": "González"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Aldo Poy se tiró de palomita, casi a ras del piso, y la metió de cabeza.",
+   "emocion": 0.88,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "arriba",
+    "etiqueta": "la palomita",
+    "corrida_en": "tiró",
+    "remate_en": "cabeza",
+    "sentido": "derecha",
+    "rivales": 1,
+    "arquero": "parado",
+    "resultado": "gol",
+    "arquero_color": "#9E9E9E",
+    "rival_color": "#D32F2F",
+    "sello": "¡GOL!",
+    "destello": true
+   }
+  },
+  {
+   "say": "Central ganó uno a cero. Y en la final le ganó a San Lorenzo: su primer título.",
+   "sub": "Central ganó 1 a 0. Y en la final le ganó a San Lorenzo: su primer título.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Nacional 1971",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "CENTRAL",
+       1
+      ],
+      [
+       "NEWELL'S",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "PRIMER",
+      "en": "primer"
+     },
+     {
+      "texto": "*TÍTULO*",
+      "en": "título"
+     }
+    ],
+    "sello": "CAMPEÓN",
+    "sello_en": "título"
+   }
+  },
+  {
+   "say": "¿Se terminó ahí? Para los hinchas canallas, nunca.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "para los canallas",
+    "palabras": [
+     {
+      "texto": "SE TERMINÓ",
+      "en": "terminó",
+      "tachar_en": "nunca"
+     },
+     {
+      "texto": "*NUNCA*",
+      "en": "nunca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cada diecinueve de diciembre lo vuelven a jugar. Y muchas veces, el propio Poy se tiró de palomita otra vez.",
+   "sub": "Cada 19 de diciembre lo vuelven a jugar. Y muchas veces, el propio Poy se tiró de palomita otra vez.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "cada 19 de diciembre",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Poy-1970.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Poy-1970.jpg",
+     "credito": "Autor desconocido, 1970 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Aldo Poy, 1970"
+    },
+    "palabras": [
+     {
+      "texto": "POY",
+      "en": "Poy"
+     },
+     {
+      "texto": "*OTRA VEZ*",
+      "en": "otra"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo hicieron en Rosario, Ushuaia, Montevideo, Santiago de Chile, La Habana y Barcelona.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "izquierda",
+    "etiqueta": "la palomita viajó a…",
+    "items": [
+     {
+      "texto": "Rosario",
+      "en": "Rosario"
+     },
+     {
+      "texto": "Ushuaia",
+      "en": "Ushuaia"
+     },
+     {
+      "texto": "Montevideo",
+      "en": "Montevideo"
+     },
+     {
+      "texto": "Santiago de Chile",
+      "en": "Santiago"
+     },
+     {
+      "texto": "La Habana",
+      "en": "Habana"
+     },
+     {
+      "texto": "Barcelona",
+      "en": "Barcelona"
+     }
+    ],
+    "remate": "y muchos lugares más"
+   }
+  },
+  {
+   "say": "Y mañana Central juega la final con River. ¿Vos festejaste la palomita? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿VOS FESTEJASTE",
+      "en": "festejaste"
+     },
+     {
+      "texto": "*LA PALOMITA?*",
+      "en": "palomita"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El gol de 1971 que Central festeja todos los años #shorts",
+  "descripcion": "El 19 de diciembre de 1971, en la cancha de River, Rosario Central le ganó 1 a 0 a Newell's en la semifinal del Campeonato Nacional con una palomita de Aldo Poy, a los 9 minutos del segundo tiempo, tras un centro del uruguayo Jorge González. Central ganó después la final contra San Lorenzo y logró su primer título. Desde entonces, cada 19 de diciembre los hinchas de la OCAL recrean la jugada, muchas veces con el propio Poy: lo hicieron en Rosario, Ushuaia, Montevideo, Santiago de Chile, La Habana y Barcelona, entre otros lugares. Y este sábado 12 de diciembre Central juega la final del Clausura contra River. ¿Vos festejaste la palomita? Fotos: autor desconocido / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "rosariocentral",
+   "palomitadepoy",
+   "aldopoy",
+   "clasicorosarino",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "titulo": "¿Dónde nació Gardel? Francia o Uruguay",
+ "paleta": "banda",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Gardes": "Gardés",
+   "Toulouse": "Tulús"
+  }
+ },
+ "fuentes": [
+  "https://www.argentina.gob.ar/node/486595",
+  "https://www.canal26.com/historia/2026/10/15/a-mas-de-90-anos-de-su-muerte-uruguay-declaro-el-11-de-diciembre-como-el-dia-del-natalicio-de-carlos-gardel-asegura-que-nacio-en-tacuarembo/",
+  "https://www.canal26.com/historia/2026/10/16/en-1920-carlos-gardel-se-declaro-uruguayo-para-conseguir-documentos-pese-a-haber-nacido-en-francia-dijo-ser-de-tacuarembo-y-se-agrego-tres-anos/",
+  "https://prensamercosur.org/2026/10/14/uruguay-declara-el-11-de-diciembre-como-el-dia-del-natalicio-de-carlos-gardel/",
+  "https://www.lanacion.com.ar/opinion/gardel-y-tacuarembo-un-nacimiento-inventado-nid11012026/",
+  "https://www.elobservador.com.uy/cultura-y-espectaculos/carlos-gardel-uruguayo-que-dice-el-acta-nacimiento-que-pretende-cerar-el-debate-argentina-n6030561",
+  "https://www.infobae.com/cultura/2026/10/30/polemica-medida-uruguay-establecio-el-11-de-diciembre-como-el-dia-del-natalicio-de-carlos-gardel/"
+ ],
+ "lineas": [
+  {
+   "say": "¿Dónde nació Carlos Gardel?",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "hoy cumple años",
+    "palabras": [
+     {
+      "texto": "¿DÓNDE",
+      "en": "Dónde"
+     },
+     {
+      "texto": "NACIÓ",
+      "en": "nació"
+     },
+     {
+      "texto": "*GARDEL?*",
+      "en": "Gardel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoy es el Día Nacional del Tango, por el nacimiento de Gardel y de Julio De Caro.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Día Nacional del Tango",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 11,
+     "mes": "DICIEMBRE",
+     "anio": 2026
+    },
+    "palabras": [
+     {
+      "texto": "*TANGO*",
+      "en": "Tango"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La versión más aceptada: nació en Toulouse, Francia, en mil ochocientos noventa, y creció en Buenos Aires.",
+   "sub": "La versión más aceptada: nació en Toulouse, Francia, en 1890, y creció en Buenos Aires.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "izquierda",
+    "etiqueta": "la versión más aceptada",
+    "desde": {
+     "nombre": "Toulouse",
+     "lat": 43.6,
+     "lon": 1.44
+    },
+    "hasta": {
+     "nombre": "Buenos Aires",
+     "lat": -34.6,
+     "lon": -58.38
+    },
+    "resaltar": [
+     "Francia"
+    ],
+    "vehiculo": "barco",
+    "ruta_en": "creció",
+    "palabras": [
+     {
+      "texto": "*FRANCIA*",
+      "en": "Toulouse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ocho de octubre de mil novecientos veinte. Consulado de Uruguay en Buenos Aires.",
+   "sub": "8 de octubre de 1920. Consulado de Uruguay en Buenos Aires.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "rasgado",
+    "kicker": "un papel",
+    "palabras": [
+     {
+      "texto": "8 DE OCTUBRE",
+      "en": "Ocho"
+     },
+     {
+      "texto": "DE *1920*",
+      "en": "veinte"
+     },
+     {
+      "texto": "CONSULADO",
+      "en": "Consulado"
+     },
+     {
+      "texto": "DE URUGUAY",
+      "en": "Uruguay"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Gardel va con dos testigos y declara que nació en Tacuarembó, Uruguay, en mil ochocientos ochenta y siete.",
+   "sub": "Gardel va con dos testigos y declara que nació en Tacuarembó, Uruguay, en 1887.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "lo que declaró",
+    "objeto": {
+     "tipo": "planilla",
+     "volanta": "Consulado de Uruguay · 1920",
+     "titulo": "Carlos Gardel",
+     "filas": [
+      [
+       "Nació en",
+       "Tacuarembó"
+      ],
+      [
+       "Fecha",
+       "11/12/1887"
+      ],
+      [
+       "Testigos",
+       "dos"
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*URUGUAY*",
+      "en": "Tacuarembó"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tres años más grande que en la versión francesa.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 3,
+    "prefijo": "+",
+    "etiqueta": "años de edad",
+    "palabra": "1887 y no 1890",
+    "en": "Tres"
+   }
+  },
+  {
+   "say": "Y en mil novecientos veintitrés se hizo ciudadano argentino.",
+   "sub": "Y en 1923 se hizo ciudadano argentino.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "1923",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Carlos_Gardel_en_Par%C3%ADs%2C_a%C3%B1o_1923.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Carlos_Gardel_en_Par%C3%ADs,_a%C3%B1o_1923.jpg",
+     "credito": "Fotógrafo no identificado, 1923 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Carlos Gardel, años veinte"
+    },
+    "palabras": [
+     {
+      "texto": "*ARGENTINO*",
+      "en": "argentino"
+     }
+    ],
+    "lupa": {
+     "x": 0.45,
+     "y": 0.2,
+     "z": 0.25,
+     "en": "ciudadano"
+    }
+   }
+  },
+  {
+   "say": "Aquel papel del consulado apareció en dos mil veinticinco, en un archivo de la Cancillería uruguaya.",
+   "sub": "Aquel papel del consulado apareció en 2025, en un archivo de la Cancillería uruguaya.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Cancillería uruguaya, 2025",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Archivo diplomático",
+     "titular": "Aparece el registro consular de Gardel"
+    },
+    "palabras": [
+     {
+      "texto": "*2025*",
+      "en": "veinticinco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y en octubre, Uruguay aprobó una ley: cada once de diciembre es el Día del Natalicio de Gardel.",
+   "sub": "Y en octubre, Uruguay aprobó una ley: cada 11 de diciembre es el Día del Natalicio de Gardel.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "Uruguay, octubre de 2026",
+    "palabras": [
+     {
+      "texto": "DÍA DEL",
+      "en": "Día"
+     },
+     {
+      "texto": "*NATALICIO*",
+      "en": "Natalicio"
+     },
+     {
+      "texto": "DE GARDEL",
+      "en": "Gardel"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Francés o uruguayo? ¿Vos qué decís? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿FRANCÉS O",
+      "en": "Francés"
+     },
+     {
+      "texto": "*URUGUAYO?*",
+      "en": "uruguayo"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Gardel"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "¿Dónde nació Gardel? Francia o Uruguay #shorts",
+  "descripcion": "Cada 11 de diciembre es el Día Nacional del Tango en la Argentina, por el nacimiento de Carlos Gardel y de Julio De Caro. Pero dónde nació Gardel se discute hace décadas. La versión más aceptada por los historiadores dice que nació en Toulouse, Francia, el 11 de diciembre de 1890 como Charles Romuald Gardès, hijo de Berthe Gardès, y que creció en Buenos Aires. La uruguaya se apoya en un registro del 8 de octubre de 1920 en el consulado de Uruguay en Buenos Aires, donde Gardel, con dos testigos, declaró haber nacido en Tacuarembó el 11 de diciembre de 1887. Ese registro apareció en 2025 en el Archivo Histórico Diplomático de la Cancillería uruguaya, y en octubre de 2026 Uruguay aprobó una ley que declara el 11 de diciembre Día del Natalicio de Carlos Gardel. En 1923 Gardel se hizo ciudadano argentino. ¿Vos qué decís: francés o uruguayo? Foto: Carlos Gardel, fotógrafo no identificado / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "gardel",
+   "tango",
+   "diadeltango",
+   "tacuarembo",
+   "historia",
+   "shorts"
+  ],
+  "categoria_youtube": "24"
+ }
+}
