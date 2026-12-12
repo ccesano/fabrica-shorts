@@ -1,0 +1,284 @@
+{
+ "titulo": "El jugador número 12 existió: Toto Caffarena",
+ "paleta": "bombonera",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Caffarena": "Cafarena"
+  }
+ },
+ "fuentes": [
+  "https://www.elgrafico.com.ar/articulo/1038/47392/por-que-a-la-hinchada-de-boca-le-dicen-la-12",
+  "https://www.tiempoar.com.ar/ta_article/boca-es-mundial-a-100-anos-de-la-gira-y-el-jugador-n-12/amp/",
+  "https://www.diariouno.com.ar/ovacion/jugador-n-12-gira-1925-14082014_ByMOqjyo8H",
+  "https://espndeportes.espn.com/futbol/argentina/nota/_/id/16074212/dia-del-hincha-de-boca-12-de-diciembre",
+  "https://en.wikipedia.org/wiki/1925_Boca_Juniors_tour_to_Europe"
+ ],
+ "lineas": [
+  {
+   "say": "El jugador número doce existió.",
+   "sub": "El jugador número 12 existió.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Boca Juniors",
+    "palabras": [
+     {
+      "texto": "EL JUGADOR",
+      "en": "jugador"
+     },
+     {
+      "texto": "*NÚMERO 12*",
+      "en": "doce"
+     },
+     {
+      "texto": "EXISTIÓ",
+      "en": "existió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cuatro de febrero de mil novecientos veinticinco. Boca sale en barco a jugar a Europa.",
+   "sub": "4 de febrero de 1925. Boca sale en barco a jugar a Europa.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "rasgado",
+    "etiqueta": "la gran gira",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 4,
+     "mes": "FEBRERO",
+     "anio": 1925
+    },
+    "palabras": [
+     {
+      "texto": "*EUROPA*",
+      "en": "Europa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Primera parada: España. Lo esperan cinco meses de gira.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "rumbo a Vigo",
+    "desde": {
+     "nombre": "Buenos Aires",
+     "lat": -34.6,
+     "lon": -58.38
+    },
+    "hasta": {
+     "nombre": "Vigo",
+     "lat": 42.24,
+     "lon": -8.72
+    },
+    "resaltar": [
+     "España"
+    ],
+    "vehiculo": "barco",
+    "ruta_en": "España",
+    "palabras": [
+     {
+      "texto": "*5 MESES*",
+      "en": "cinco meses"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con el plantel viaja un hincha de veintidós años: Victoriano Caffarena.",
+   "sub": "Con el plantel viaja un hincha de 22 años: Victoriano Caffarena.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "enero de 1925",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Boca_Juniors_1925.jpeg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Boca_Juniors_1925.jpeg",
+     "credito": "Autor desconocido (El Gráfico), 1925 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Boca Juniors a Europa, 1925"
+    },
+    "palabras": [
+     {
+      "texto": "UN *HINCHA*",
+      "en": "hincha"
+     }
+    ]
+   }
+  },
+  {
+   "say": "No jugaba. Era masajista, utilero y ayudante. Y se pagó el viaje.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "derecha",
+    "etiqueta": "Toto Caffarena",
+    "items": [
+     {
+      "texto": "Masajista",
+      "en": "masajista"
+     },
+     {
+      "texto": "Utilero",
+      "en": "utilero"
+     },
+     {
+      "texto": "Ayudante",
+      "en": "ayudante"
+     }
+    ],
+    "remate": "y se pagó el viaje"
+   }
+  },
+  {
+   "say": "Boca jugó diecinueve partidos en España, Alemania y Francia. Ganó quince.",
+   "sub": "Boca jugó 19 partidos en España, Alemania y Francia. Ganó 15.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 15,
+    "etiqueta": "partidos ganados",
+    "palabra": "de 19",
+    "en": "Ganó"
+   }
+  },
+  {
+   "say": "Y los jugadores lo bautizaron: el jugador número doce.",
+   "sub": "Y los jugadores lo bautizaron: el jugador número 12.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "impacto",
+    "destello": false,
+    "palabras": [
+     {
+      "texto": "EL JUGADOR",
+      "en": "el jugador"
+     },
+     {
+      "texto": "*N° 12*",
+      "en": "número doce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con los años, el apodo pasó a toda la hinchada: la doce.",
+   "sub": "Con los años, el apodo pasó a toda la hinchada: la 12.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "la hinchada",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Hinchada_de_Boca_desplegando_sus_telones.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Hinchada_de_Boca_desplegando_sus_telones.JPG",
+     "credito": "Gonzaloges / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "La Bombonera, 2009"
+    },
+    "palabras": [
+     {
+      "texto": "*LA 12*",
+      "en": "la doce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y desde dos mil doce, cada doce de diciembre es el Día del Hincha de Boca. Como hoy.",
+   "sub": "Y desde 2012, cada 12 de diciembre es el Día del Hincha de Boca. Como hoy.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Día del Hincha",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 12,
+     "mes": "DICIEMBRE",
+     "anio": 2026
+    },
+    "palabras": [
+     {
+      "texto": "*HOY*",
+      "en": "hoy"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos sos de la doce? Contalo en los comentarios.",
+   "sub": "¿Vos sos de la 12? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿VOS SOS",
+      "en": "vos"
+     },
+     {
+      "texto": "*DE LA 12?*",
+      "en": "doce"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#0B3D91",
+     "color": "#F5C400",
+     "estilo": "banda",
+     "numero": "12"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El jugador número 12 existió (y se pagó el viaje) #shorts",
+  "descripcion": "El 4 de febrero de 1925 Boca Juniors partió rumbo a Europa para una gira de cinco meses: jugó 19 partidos en España, Alemania y Francia y ganó 15. Con el plantel viajó Victoriano «Toto» Caffarena, un hincha y socio de 22 años que no jugaba: fue masajista, utilero y ayudante, y se pagó el viaje. Los jugadores lo bautizaron «el jugador número 12», y con los años el apodo pasó a toda la hinchada. Desde 2012, cada 12 de diciembre es el Día del Hincha de Boca. ¿Vos sos de la 12? Fotos: autor desconocido (El Gráfico), 1925 / Wikimedia Commons (dominio público); Gonzaloges / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "boca",
+   "bocajuniors",
+   "la12",
+   "diadelhinchadeboca",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

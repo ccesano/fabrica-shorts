@@ -1,0 +1,259 @@
+{
+ "titulo": "«Solo un loco pudo pintarlo»: la frase escondida en El grito",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Munch": "Munc"
+  }
+ },
+ "fuentes": [
+  "https://nasjonalmuseet.no/en/stories/explore-the-collection/munch-malet-av-gal-mann-engelsk",
+  "https://cnnespanol.cnn.com/2021/02/22/mensaje-oculto-scream-edvard-munch-obra-grito",
+  "https://www.xataka.com/magnet/misteriosa-frase-se-ha-escondido-grito-munch-durante-anos-al-fin-sabemos-que",
+  "https://www.cbsnews.com/news/the-scream-hidden-message-edvard-munch-painted-by-a-madman",
+  "https://www.theartnewspaper.com/2021/02/22/munch-vandalised-own-scream-painting-declaring-himself-a-madman-new-research-finds"
+ ],
+ "lineas": [
+  {
+   "say": "Hay un insulto escondido en El grito.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Edvard Munch",
+    "palabras": [
+     {
+      "texto": "UN *INSULTO*",
+      "en": "insulto"
+     },
+     {
+      "texto": "ESCONDIDO",
+      "en": "escondido"
+     },
+     {
+      "texto": "EN EL GRITO",
+      "en": "grito"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su autor, Edvard Munch, nació un doce de diciembre, hace ciento sesenta y tres años.",
+   "sub": "Su autor, Edvard Munch, nació un 12 de diciembre, hace 163 años.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "Noruega",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 12,
+     "mes": "DICIEMBRE",
+     "anio": 1863
+    },
+    "palabras": [
+     {
+      "texto": "*MUNCH*",
+      "en": "Munch"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En El grito, de mil ochocientos noventa y tres, arriba a la izquierda, hay una frase escrita a lápiz.",
+   "sub": "En El grito, de 1893, arriba a la izquierda, hay una frase escrita a lápiz.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "El grito, 1893",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+     "credito": "Edvard Munch, 1893 / Museo Nacional de Noruega / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Museo Nacional, Oslo"
+    },
+    "lupa": {
+     "x": 0.16,
+     "y": 0.1,
+     "z": 0.25,
+     "en": "frase"
+    },
+    "palabras": [
+     {
+      "texto": "*A LÁPIZ*",
+      "en": "lápiz"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dice: solo pudo haber sido pintado por un loco.",
+   "emocion": 0.75,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "corte",
+    "texto": "Solo pudo haber sido pintado por un *loco*.",
+    "autor": "escrito a lápiz en El grito"
+   }
+  },
+  {
+   "say": "En mil novecientos cuatro, un crítico creyó que la había escrito alguien del público. Pero no.",
+   "sub": "En 1904, un crítico creyó que la había escrito alguien del público. Pero no.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "Copenhague, 1904",
+    "palabras": [
+     {
+      "texto": "ALGUIEN",
+      "en": "alguien"
+     },
+     {
+      "texto": "*DEL PÚBLICO*",
+      "en": "público",
+      "tachar_en": "pero no"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En dos mil veintiuno, el Museo Nacional de Noruega la estudió con una cámara infrarroja.",
+   "sub": "En 2021, el Museo Nacional de Noruega la estudió con una cámara infrarroja.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Oslo, 2021",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Museo Nacional de Noruega",
+     "titular": "Infrarrojo sobre El grito"
+    },
+    "palabras": [
+     {
+      "texto": "*INFRARROJO*",
+      "en": "infrarroja"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La compararon con sus cartas y sus notas. La letra era del propio Munch.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "destello": true,
+    "palabras": [
+     {
+      "texto": "LA LETRA ERA",
+      "en": "la letra"
+     },
+     {
+      "texto": "DE *MUNCH*",
+      "en": "propio Munch"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Por qué? En un debate en la actual Oslo, un estudiante de medicina puso en duda que Munch estuviera sano.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "Sociedad de Estudiantes",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Kristiania",
+     "lugar": "hoy Oslo",
+     "colores": [
+      "#E8743B",
+      "#2E4A7D"
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*¿SANO?*",
+      "en": "sano"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A Munch le dolió. Y según el museo, escribió la frase poco después.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "según el museo",
+    "palabras": [
+     {
+      "texto": "LE *DOLIÓ*",
+      "en": "dolió"
+     },
+     {
+      "texto": "Y LO ESCRIBIÓ",
+      "en": "escribió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos qué pensás: lo escribió en broma o en serio? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "rasgado",
+    "titulo": [
+     {
+      "texto": "¿EN BROMA",
+      "en": "broma"
+     },
+     {
+      "texto": "O *EN SERIO?*",
+      "en": "serio"
+     }
+    ],
+    "cta": "Contalo en los comentarios."
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "La frase escondida en El grito la escribió Munch #shorts",
+  "descripcion": "Edvard Munch nació el 12 de diciembre de 1863. En su cuadro más famoso, El grito (1893), arriba a la izquierda, hay una frase escrita a lápiz: «Solo pudo haber sido pintado por un loco». En 1904, cuando el cuadro se expuso en Copenhague, un crítico danés creyó que la había escrito alguien del público. En 2021, el Museo Nacional de Noruega la estudió con fotografía infrarroja y la comparó con cartas y notas de Munch: la letra era suya. Según el museo, la habría escrito poco después de la exposición de 1895 en Kristiania (hoy Oslo), cuando en un debate de la Sociedad de Estudiantes un estudiante de medicina, Johan Scharffenberg, puso en duda su salud mental. ¿Vos qué pensás: en broma o en serio? Imagen: Edvard Munch, El grito (1893), Museo Nacional de Noruega / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "munch",
+   "elgrito",
+   "arte",
+   "historiadelarte",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
