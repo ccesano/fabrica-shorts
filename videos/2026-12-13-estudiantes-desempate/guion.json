@@ -1,0 +1,290 @@
+{
+ "titulo": "Boca tenía el título en la mano y Estudiantes se lo ganó en un desempate",
+ "paleta": "banda",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/2006_Torneo_Apertura_Final",
+  "https://www.laprensa.hn/deportes/estudiantes-rugio-como-leon-y-gano-el-apertura-2006-al-batir-a-boca-ODLP669236",
+  "https://www.lavozdesanjusto.com.ar/el-pincha-campeon-ante-boca-52569",
+  "https://www.pagina12.com.ar/diario/suplementos/libero/10-3215-2006-12-11.html",
+  "https://www.worldfootball.net/player_summary/juan-sebastian-veron/arg-primera-division-2006-2007-apertura-finale/estudiantes/3/"
+ ],
+ "lineas": [
+  {
+   "say": "Boca tenía el campeonato en la mano.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Apertura 2006",
+    "palabras": [
+     {
+      "texto": "BOCA",
+      "en": "Boca"
+     },
+     {
+      "texto": "CAMPEÓN",
+      "en": "campeonato",
+      "tachar_en": "mano"
+     },
+     {
+      "texto": "*EN LA MANO*",
+      "en": "mano"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Apertura dos mil seis. A dos fechas del final, Boca le saca cuatro puntos a Estudiantes.",
+   "sub": "Apertura 2006. A dos fechas del final, Boca le saca 4 puntos a Estudiantes.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "a dos fechas del final",
+    "objeto": {
+     "tipo": "planilla",
+     "volanta": "Torneo Apertura 2006",
+     "titulo": "Posiciones",
+     "filas": [
+      [
+       "1",
+       "Boca Juniors · 44"
+      ],
+      [
+       "2",
+       "Estudiantes · 40"
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*+4*",
+      "en": "cuatro puntos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y pierde los dos partidos: con Belgrano y con Lanús.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "derecha",
+    "etiqueta": "las dos últimas fechas",
+    "items": [
+     {
+      "texto": "Belgrano 1 · Boca 0",
+      "en": "Belgrano"
+     },
+     {
+      "texto": "Lanús 2 · Boca 1",
+      "en": "Lanús"
+     }
+    ],
+    "remate": "cero puntos"
+   }
+  },
+  {
+   "say": "Estudiantes, que había ganado diez partidos seguidos, lo alcanza: cuarenta y cuatro puntos cada uno.",
+   "sub": "Estudiantes, que había ganado 10 partidos seguidos, lo alcanza: 44 puntos cada uno.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 44,
+    "etiqueta": "puntos cada uno",
+    "palabra": "EMPATE",
+    "en": "cuarenta"
+   }
+  },
+  {
+   "say": "Hay desempate. Trece de diciembre, en la cancha de Vélez.",
+   "sub": "Hay desempate. 13 de diciembre, en la cancha de Vélez.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "maquina",
+    "kicker": "desempate",
+    "palabras": [
+     {
+      "texto": "13 DE DICIEMBRE",
+      "en": "Trece"
+     },
+     {
+      "texto": "*CANCHA DE VÉLEZ*",
+      "en": "Vélez"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el primer tiempo, Palermo pone el uno a cero para Boca.",
+   "sub": "En el primer tiempo, Palermo pone el 1 a 0 para Boca.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "primer tiempo",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Boca",
+       1
+      ],
+      [
+       "Estudiantes",
+       0
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*PALERMO*",
+      "en": "Palermo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero en el segundo, José Sosa empata con un tiro libre.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "segundo tiempo",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Jose_Ernesto_Sosa.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Jose_Ernesto_Sosa.jpg",
+     "credito": "Nhosko / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "José Sosa"
+    },
+    "palabras": [
+     {
+      "texto": "*1 A 1*",
+      "en": "empata"
+     },
+     {
+      "texto": "TIRO LIBRE",
+      "en": "tiro libre"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y a nueve minutos del final, Mariano Pavone hace el dos a uno.",
+   "sub": "Y a 9 minutos del final, Mariano Pavone hace el 2 a 1.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "corte",
+    "etiqueta": "a 9 del final",
+    "corrida_en": "Pavone",
+    "remate_en": "dos a uno",
+    "sentido": "derecha",
+    "rivales": 2,
+    "arquero": "parado",
+    "resultado": "gol",
+    "arquero_color": "#F5C400",
+    "rival_color": "#0B3D91",
+    "palabras": [
+     {
+      "texto": "*2 A 1*",
+      "en": "dos a uno"
+     }
+    ],
+    "destello": true
+   }
+  },
+  {
+   "say": "Estudiantes campeón, después de veintitrés años. Con Verón en la cancha y Simeone en el banco.",
+   "sub": "Estudiantes campeón, después de 23 años. Con Verón en la cancha y Simeone en el banco.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "destello": false,
+    "etiqueta": "el campeón",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Estudiantes_Campe%C3%B3n_2006.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estudiantes_Campe%C3%B3n_2006.jpg",
+     "credito": "Carlos A. Cermele / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Estudiantes, 13 de diciembre de 2006"
+    },
+    "palabras": [
+     {
+      "texto": "*23 AÑOS*",
+      "en": "veintitrés"
+     }
+    ],
+    "sello": "CAMPEÓN",
+    "sello_en": "campeón"
+   }
+  },
+  {
+   "say": "¿Vos viste ese partido? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "titulo": [
+     {
+      "texto": "¿VOS VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*ESE PARTIDO?*",
+      "en": "partido"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#FFFFFF",
+     "color": "#D7261E",
+     "estilo": "rayas",
+     "numero": "11"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Boca necesitaba un punto… y Estudiantes le ganó el campeonato #shorts",
+  "descripcion": "Apertura 2006: a dos fechas del final, Boca le sacaba 4 puntos a Estudiantes. Perdió con Belgrano y con Lanús, y Estudiantes —que había ganado 10 partidos seguidos— lo alcanzó en 44. El 13 de diciembre de 2006 jugaron el desempate en la cancha de Vélez: Palermo puso el 1-0, José Sosa empató de tiro libre y Mariano Pavone hizo el 2-1 a nueve minutos del final. Estudiantes, con Verón en la cancha y Simeone de técnico, volvió a ser campeón después de 23 años. ¿Vos viste ese partido? Fotos: Nhosko / Wikimedia Commons (dominio público); Carlos A. Cermele / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "estudiantes",
+   "boca",
+   "apertura2006",
+   "pincha",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "titulo": "Dicen que buscaban agua y salió petróleo: el pozo de Comodoro",
+ "paleta": "diario",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ninguno",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Beghin": "Beguín",
+   "Fuchs": "Fuks",
+   "Hermitte": "Ermíte"
+  }
+ },
+ "fuentes": [
+  "https://mase.lmneuquen.com/historia/el-mito-del-azar-el-hallazgo-petroleo-n671444",
+  "https://mase.lmneuquen.com/petroleo/el-telegrama-que-informo-el-descubrimiento-del-petroleo-n976275",
+  "https://www.canal26.com/historia/2025/12/13/buscaban-agua-y-encontraron-petroleo-como-fue-el-hallazgo-del-oro-negro-que-cambio-a-la-patagonia-y-a-la-argentina-para-siempre/",
+  "https://www.casarosada.gob.ar/international/latest-news/50833-national-petroleum-day-117-years-after-its-discovery",
+  "https://billiken.lat/interesante/por-que-el-dia-nacional-del-petroleo-se-celebra-cada-13-de-diciembre/",
+  "https://www.bcra.gob.ar/centenario-del-descubrimiento-del-petroleo-argentino/",
+  "https://en.wikipedia.org/wiki/Enrique_Hermitte"
+ ],
+ "lineas": [
+  {
+   "say": "Dicen que buscaban agua y salió petróleo.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Comodoro Rivadavia",
+    "palabras": [
+     {
+      "texto": "BUSCABAN *AGUA*",
+      "en": "agua"
+     },
+     {
+      "texto": "Y SALIÓ",
+      "en": "salió"
+     },
+     {
+      "texto": "*PETRÓLEO*",
+      "en": "petróleo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Comodoro Rivadavia, mil novecientos siete. Un pueblo nuevo de la Patagonia, con poca agua para tomar.",
+   "sub": "Comodoro Rivadavia, 1907. Un pueblo nuevo de la Patagonia, con poca agua para tomar.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "Chubut, 1907",
+    "desde": {
+     "nombre": "Buenos Aires",
+     "lat": -34.6,
+     "lon": -58.38
+    },
+    "hasta": {
+     "nombre": "Comodoro Rivadavia",
+     "lat": -45.86,
+     "lon": -67.48
+    },
+    "vehiculo": "barco",
+    "ruta_en": "Patagonia",
+    "palabras": [
+     {
+      "texto": "*1907*",
+      "en": "siete"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El Estado manda una perforadora a buscar agua bajo tierra.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "la perforación",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Comodoro_Rivadavia_-_Primer_pozo_de_petr%C3%B3leo.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Comodoro_Rivadavia_-_Primer_pozo_de_petr%C3%B3leo.jpg",
+     "credito": "Archivo General de la Nación Argentina",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Comodoro Rivadavia, 1907"
+    },
+    "palabras": [
+     {
+      "texto": "*AGUA*",
+      "en": "agua"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El trece de diciembre, a quinientos treinta y nueve metros, aparece petróleo.",
+   "sub": "El 13 de diciembre, a 539 metros, aparece petróleo.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 539,
+    "etiqueta": "metros de profundidad",
+    "palabra": "PETRÓLEO",
+    "en": "quinientos"
+   }
+  },
+  {
+   "say": "Los perforadores José Fuchs y Humberto Beghin avisan a Buenos Aires: es kerosene de la mejor calidad.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "el aviso",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Carta_de_comunicaci%C3%B3n_del_descubrimiento_de_petr%C3%B3leo_en_Comodoro_Rivadavia.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Carta_de_comunicaci%C3%B3n_del_descubrimiento_de_petr%C3%B3leo_en_Comodoro_Rivadavia.JPG",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "El aviso de Beghin y Fuchs, 1907"
+    },
+    "marca": {
+     "forma": "subrayado",
+     "x": 0.09,
+     "y": 0.69,
+     "w": 0.75,
+     "h": 0.05,
+     "en": "mejor calidad"
+    },
+    "palabras": [
+     {
+      "texto": "*LA MEJOR*",
+      "en": "mejor"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Al día siguiente, el presidente Figueroa Alcorta declara la zona reserva del Estado.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "14 de diciembre de 1907",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Decreto presidencial",
+     "titular": "Reserva del Estado"
+    },
+    "palabras": [
+     {
+      "texto": "*RESERVA*",
+      "en": "reserva"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Fue pura suerte? Hay historiadores que dicen que no.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "palabras": [
+     {
+      "texto": "¿PURA SUERTE?",
+      "en": "suerte"
+     },
+     {
+      "texto": "*NO*",
+      "en": "dicen que no"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El director de Minas, Enrique Hermitte, escribió que el hallazgo no fue una mera casualidad.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Enrique Hermitte",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Enrique_Hermitte.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Enrique_Hermitte.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": true,
+     "epigrafe": "Enrique Hermitte"
+    },
+    "palabras": [
+     {
+      "texto": "NO FUE",
+      "en": "no fue"
+     },
+     {
+      "texto": "*CASUALIDAD*",
+      "en": "casualidad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Además de agua, la misión tenía que buscar carbón y petróleo.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "zoom",
+    "etiqueta": "la misión",
+    "items": [
+     {
+      "texto": "Agua",
+      "en": "agua"
+     },
+     {
+      "texto": "Carbón",
+      "en": "carbón"
+     },
+     {
+      "texto": "Petróleo",
+      "en": "petróleo"
+     }
+    ],
+    "remate": "y encontraron petróleo"
+   }
+  },
+  {
+   "say": "Por eso, cada trece de diciembre es el Día Nacional del Petróleo. ¿Vos conocés Comodoro? Contalo en los comentarios.",
+   "sub": "Por eso, cada 13 de diciembre es el Día Nacional del Petróleo. ¿Vos conocés Comodoro? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿CONOCÉS",
+      "en": "conocés"
+     },
+     {
+      "texto": "*COMODORO?*",
+      "en": "Comodoro?"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 13,
+     "mes": "DICIEMBRE",
+     "anio": 1907
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Dicen que buscaban agua y salió petróleo #shorts",
+  "descripcion": "El 13 de diciembre de 1907, en Comodoro Rivadavia, una perforación del Estado llegó a 539 metros y encontró petróleo. Los perforadores José Fuchs y Humberto Beghin avisaron a Buenos Aires que era «kerosén de la mejor calidad», y al día siguiente el presidente Figueroa Alcorta declaró la zona reserva del Estado. La historia popular dice que buscaban agua y salió petróleo por casualidad; pero el director de Minas, Enrique Hermitte, escribió que no fue una mera casualidad: la misión también buscaba carbón y petróleo. Por eso cada 13 de diciembre es el Día Nacional del Petróleo. Fotos: Archivo General de la Nación Argentina (dominio público); autor desconocido / Wikimedia Commons (dominio público).",
+  "hashtags": [
+   "comodororivadavia",
+   "petroleo",
+   "diadelpetroleo",
+   "historiaargentina",
+   "patagonia",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
