@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/fabrica-shorts/fabrica-shorts/fabrica/buscar_imagenes.py", line 117, in <module>
+    res = buscar(c)
+          ^^^^^^^^^
+  File "/home/runner/work/fabrica-shorts/fabrica-shorts/fabrica/buscar_imagenes.py", line 66, in buscar
+    titulos += [x["title"] for x in d["query"]["search"]]
+                                    ~^^^^^^^^^
+KeyError: 'query'
