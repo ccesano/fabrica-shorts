@@ -63,9 +63,15 @@ def buscar(c):
     titulos = list(c.get("archivos", []))
     for q in c.get("busquedas", []):
         d = api(action="query", list="search", srsearch=q, srnamespace=6, srlimit=maxn)
+        if "query" not in d:
+            print("⚠ búsqueda sin respuesta:", q, str(d)[:300], flush=True)
+            continue
         titulos += [x["title"] for x in d["query"]["search"]]
     for cat in c.get("categorias", []):
         d = api(action="query", list="categorymembers", cmtitle="Category:" + cat, cmtype="file", cmlimit=maxn * 3)
+        if "query" not in d:
+            print("⚠ categoría sin respuesta:", cat, str(d)[:300], flush=True)
+            continue
         titulos += [x["title"] for x in d["query"]["categorymembers"]]
     if c.get("solo_archivos"):
         titulos = list(c.get("archivos", []))
