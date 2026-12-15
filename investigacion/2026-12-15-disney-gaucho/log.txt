@@ -1,8 +1,7 @@
-Traceback (most recent call last):
-  File "/home/runner/work/fabrica-shorts/fabrica-shorts/fabrica/buscar_imagenes.py", line 117, in <module>
-    res = buscar(c)
-          ^^^^^^^^^
-  File "/home/runner/work/fabrica-shorts/fabrica-shorts/fabrica/buscar_imagenes.py", line 66, in buscar
-    titulos += [x["title"] for x in d["query"]["search"]]
-                                    ~^^^^^^^^^
-KeyError: 'query'
+⚠ búsqueda sin respuesta: Walt Disney 1941 South America {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Saludos Amigos 1942 {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: El Gaucho Goofy {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Florencio Molina Campos {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Walt Disney El Grupo {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Alvear Palace Hotel Buenos Aires {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+41 imágenes (41 con licencia libre)

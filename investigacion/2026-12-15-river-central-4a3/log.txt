@@ -1,8 +1,7 @@
-Traceback (most recent call last):
-  File "/home/runner/work/fabrica-shorts/fabrica-shorts/fabrica/buscar_imagenes.py", line 117, in <module>
-    res = buscar(c)
-          ^^^^^^^^^
-  File "/home/runner/work/fabrica-shorts/fabrica-shorts/fabrica/buscar_imagenes.py", line 66, in buscar
-    titulos += [x["title"] for x in d["query"]["search"]]
-                                    ~^^^^^^^^^
-KeyError: 'query'
+⚠ búsqueda sin respuesta: Lucas Alario River {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Marco Ruben Rosario Central {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Iván Alonso River {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Estadio Mario Alberto Kempes {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: River Plate Copa Argentina 2016 {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+⚠ búsqueda sin respuesta: Eduardo Coudet Rosario Central {'error': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', 'docref': 'See https://commons.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-a
+11 imágenes (11 con licencia libre)
