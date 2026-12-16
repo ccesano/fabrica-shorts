@@ -1,0 +1,310 @@
+{
+ "titulo": "San Lorenzo estuvo 14 años sin cancha: hace 33 años abrió el Nuevo Gasómetro",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.efemeridesfutboleras.com.ar/2013_12_16_archive.html",
+  "https://www.elgrafico.com.ar/articulo/1088/35595/1993-un-suenio-de-cemento-y-corazon",
+  "https://www.todojujuy.com/deportes/efemerides-28-anos-la-inauguracion-del-estadio-san-lorenzo-n213101",
+  "https://billiken.lat/para-tus-tareas/1er-ciclo-efemerides/efemerides-tres-cosas-que-pasaron-en-argentina-un-16-de-diciembre/",
+  "https://en.wikipedia.org/wiki/Estadio_Pedro_Bidegain",
+  "https://en.wikipedia.org/wiki/Estadio_Gas%C3%B3metro",
+  "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/34152/la-muerte-del-gasometro",
+  "https://www.izquierdadiario.es/A-35-anos-de-la-expropiacion-del-viejo-gasometro-el-descenso-y-el-fenomeno-San-Lorenzo",
+  "https://442.perfil.com/noticias/futbol/2012-11-06-167091-el-ciclon-a-30-anos-del-ascenso.phtml"
+ ],
+ "lineas": [
+  {
+   "say": "San Lorenzo estuvo catorce años sin cancha.",
+   "sub": "San Lorenzo estuvo 14 años sin cancha.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "1979 – 1993",
+    "palabras": [
+     {
+      "texto": "14 AÑOS",
+      "en": "catorce"
+     },
+     {
+      "texto": "*SIN CANCHA*",
+      "en": "sin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El dos de diciembre de mil novecientos setenta y nueve se despidió del Viejo Gasómetro, en Boedo.",
+   "sub": "El 2 de diciembre de 1979 se despidió del Viejo Gasómetro, en Boedo.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Viejo Gasómetro, Boedo",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 2,
+     "mes": 12,
+     "anio": 1979
+    },
+    "palabras": [
+     {
+      "texto": "*ADIÓS*",
+      "en": "despidió"
+     },
+     {
+      "texto": "GASÓMETRO",
+      "en": "Gasómetro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cero a cero con Boca. El club debía un millón de dólares y, en plena dictadura, perdió su cancha.",
+   "sub": "0 a 0 con Boca. El club debía un millón de dólares y, en plena dictadura, perdió su cancha.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "la despedida",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "SAN LORENZO",
+       0
+      ],
+      [
+       "BOCA",
+       0
+      ]
+     ]
+    },
+    "objeto2": {
+     "tipo": "billetes",
+     "en": "millón"
+    },
+    "palabras": [
+     {
+      "texto": "*DEUDAS*",
+      "en": "debía"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En ese terreno, después, hicieron un supermercado.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "zoom",
+    "kicker": "Avenida La Plata",
+    "partes": [
+     {
+      "palabra": {
+       "texto": "CANCHA",
+       "en": "terreno"
+      },
+      "objeto": {
+       "tipo": "pelota"
+      }
+     },
+     {
+      "palabra": {
+       "texto": "*SÚPER*",
+       "en": "supermercado"
+      },
+      "objeto": {
+       "tipo": "billetes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sin casa, jugó de prestado. Y en mil novecientos ochenta y uno fue el primer grande que se fue a la B.",
+   "sub": "Sin casa, jugó de prestado. Y en 1981 fue el primer grande que se fue a la B.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "impacto",
+    "kicker": "1981",
+    "palabras": [
+     {
+      "texto": "PRIMER GRANDE",
+      "en": "primer"
+     },
+     {
+      "texto": "A LA *B*",
+      "en": "B"
+     }
+    ],
+    "destello": false
+   }
+  },
+  {
+   "say": "Pero la gente no se fue: en la B de mil novecientos ochenta y dos vendió más de un millón seiscientas mil entradas.",
+   "sub": "Pero la gente no se fue: en la B de 1982 vendió más de 1.600.000 entradas.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "rasgado",
+    "numero": 1690053,
+    "etiqueta": "entradas vendidas en la B, 1982",
+    "palabra": "y volvió a Primera",
+    "en": "millón"
+   }
+  },
+  {
+   "say": "Y el club se puso a levantar su propio estadio, en el Bajo Flores.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "el Nuevo Gasómetro",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Nuevo_Gas%C3%B3metro.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Nuevo_Gas%C3%B3metro.jpg",
+     "credito": "yonolatengo / Wikimedia Commons",
+     "licencia": "CC BY 2.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Estadio Pedro Bidegain (foto de 2008)"
+    },
+    "lupa": {
+     "x": 0.55,
+     "y": 0.35,
+     "z": 0.25,
+     "en": "estadio"
+    },
+    "palabras": [
+     {
+      "texto": "*BAJO FLORES*",
+      "en": "Bajo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo abrió un dieciséis de diciembre de mil novecientos noventa y tres, ante unas cuarenta mil personas.",
+   "sub": "Lo abrió un 16 de diciembre de 1993, ante unas 40.000 personas.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "un día como hoy, hace 33 años",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 16,
+     "mes": 12,
+     "anio": 1993
+    },
+    "palabras": [
+     {
+      "texto": "*40.000*",
+      "en": "cuarenta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dos a uno a la Universidad Católica de Chile. El primer gol de la cancha fue de Claudio Biaggio.",
+   "sub": "2 a 1 a la Universidad Católica de Chile. El primer gol de la cancha fue de Claudio Biaggio.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "la noche de la inauguración",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "SAN LORENZO",
+       2
+      ],
+      [
+       "U. CATÓLICA",
+       1
+      ]
+     ],
+     "en": "dos a uno"
+    },
+    "objeto2": {
+     "tipo": "camiseta",
+     "base": "#1B3A8C",
+     "color": "#D7261E",
+     "estilo": "rayas",
+     "nombre": "BIAGGIO",
+     "en": "Biaggio"
+    },
+    "palabras": [
+     {
+      "texto": "*BIAGGIO*",
+      "en": "Biaggio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos estuviste esa noche en el Bajo Flores? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "titulo": [
+     {
+      "texto": "¿ESTUVISTE",
+      "en": "estuviste"
+     },
+     {
+      "texto": "*ESA NOCHE?*",
+      "en": "noche"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "NUEVO GASÓMETRO",
+     "nombre": "San Lorenzo – U. Católica",
+     "campos": {
+      "fecha": "16/12/1993"
+     },
+     "talon": "inauguración"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "San Lorenzo estuvo 14 años sin cancha #shorts",
+  "descripcion": "El 2 de diciembre de 1979 San Lorenzo jugó su último partido en el Viejo Gasómetro de Boedo (0-0 con Boca). Con el club endeudado y en plena dictadura, perdió la cancha, y en el terreno se hizo un supermercado. Sin estadio, jugó de prestado y en 1981 fue el primer grande en descender. Pero su gente no lo dejó: en la B de 1982 vendió más de 1.600.000 entradas y volvió a Primera. El 16 de diciembre de 1993, hace 33 años, abrió el Nuevo Gasómetro en el Bajo Flores, ante unas 40.000 personas: 2-1 a la Universidad Católica de Chile, con el primer gol de Claudio Biaggio. ¿Vos estuviste esa noche? Foto del estadio: yonolatengo (CC BY 2.0) / Wikimedia Commons.",
+  "hashtags": [
+   "sanlorenzo",
+   "nuevogasometro",
+   "boedo",
+   "cuervos",
+   "historiasdelfutbol",
+   "futbolargentino",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

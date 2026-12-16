@@ -1,0 +1,296 @@
+{
+ "titulo": "Beethoven compuso la Novena Sinfonía estando sordo",
+ "paleta": "diario",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.history.com/this-day-in-history/May-7/beethoven-ninth-symphony-debuts-vienna",
+  "https://time.com/4152023/beethoven-birthday/",
+  "https://www.prensalibre.com/?p=7516906",
+  "https://www.eldebate.com/cultura/20250819/cuando-beethoven-dirigio-sordo-estreno-novena-sinfonia_323034.html",
+  "https://www.gaceta.unam.mx/a-200-anos-del-estreno-de-la-novena-de-beethoven/",
+  "https://Www.Wikipedia.org/wiki/Beethoven"
+ ],
+ "lineas": [
+  {
+   "say": "Compuso la Novena Sinfonía estando sordo.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Viena, 1824",
+    "palabras": [
+     {
+      "texto": "LA NOVENA",
+      "en": "Novena"
+     },
+     {
+      "texto": "*SORDO*",
+      "en": "sordo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ludwig van Beethoven nació en Bonn, Alemania. Se cree que un día como hoy, de mil setecientos setenta.",
+   "sub": "Ludwig van Beethoven nació en Bonn, Alemania. Se cree que un día como hoy, de 1770.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "maquina",
+    "kicker": "Ludwig van Beethoven",
+    "palabras": [
+     {
+      "texto": "BONN",
+      "en": "Bonn"
+     },
+     {
+      "texto": "*16-12-1770*",
+      "en": "hoy"
+     }
+    ]
+   }
+  },
+  {
+   "say": "De joven se fue a vivir a Viena. Y antes de los treinta años empezó a quedarse sordo.",
+   "sub": "De joven se fue a vivir a Viena. Y antes de los 30 años empezó a quedarse sordo.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Beethoven, por Stieler",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+     "credito": "Joseph Karl Stieler (1820) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Retrato de Joseph Karl Stieler, 1820"
+    },
+    "palabras": [
+     {
+      "texto": "*SORDO*",
+      "en": "sordo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Les escribió a sus hermanos una carta desesperada. Nunca la mandó: la encontraron cuando él murió.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Heiligenstadt, 1802",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "A mis hermanos…",
+     "lugar": "Heiligenstadt",
+     "colores": [
+      "#E8DCC0",
+      "#7A2E1E"
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*NUNCA*",
+      "en": "Nunca"
+     },
+     {
+      "texto": "LA MANDÓ",
+      "en": "mandó"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con los años no oía ni a la gente: le escribían en cuadernos para hablarle. Y así compuso la Novena.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "sin oír nada",
+    "items": [
+     {
+      "texto": "No oía a la gente",
+      "en": "oía"
+     },
+     {
+      "texto": "Le hablaban por escrito",
+      "en": "escribían"
+     },
+     {
+      "texto": "Y compuso la Novena",
+      "en": "compuso"
+     }
+    ],
+    "remate": {
+     "texto": "*SINFONÍA Nº 9*",
+     "en": "Novena"
+    }
+   }
+  },
+  {
+   "say": "Siete de mayo de mil ochocientos veinticuatro, Viena. En el estreno, él estaba de espaldas al público.",
+   "sub": "7 de mayo de 1824, Viena. En el estreno, él estaba de espaldas al público.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Teatro de la Puerta de Carintia",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/K%C3%A4rntnertortheater_1830.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:K%C3%A4rntnertortheater_1830.jpg",
+     "credito": "Autor desconocido (1830) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "El teatro Kärntnertor de Viena, 1830"
+    },
+    "palabras": [
+     {
+      "texto": "*7-5-1824*",
+      "en": "Siete"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cuentan que, al terminar, Beethoven no escuchó nada.",
+   "emocion": 0.88,
+   "pausa": 1.0,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "impacto",
+    "destello": false,
+    "palabras": [
+     {
+      "texto": "NO ESCUCHÓ",
+      "en": "escuchó"
+     },
+     {
+      "texto": "*NADA*",
+      "en": "nada"
+     }
+    ],
+    "kicker": "cuentan que"
+   }
+  },
+  {
+   "say": "Una de las cantantes, Caroline Unger, lo dio vuelta hacia el público.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "la cantante Caroline Unger",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Karoline_Unger.-Sabathier_Litho.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Karoline_Unger.-Sabathier_Litho.JPG",
+     "credito": "Josef Kriehuber (1839) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Caroline Unger, litografía de 1839"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.5,
+     "y": 0.22,
+     "w": 0.4,
+     "h": 0.25,
+     "texto": "ella",
+     "en": "Unger"
+    },
+    "palabras": [
+     {
+      "texto": "*UNGER*",
+      "en": "Unger"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y recién ahí vio al teatro entero aplaudiendo, con sombreros y pañuelos en el aire.",
+   "emocion": 0.82,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "destello": true,
+    "etiqueta": "la ovación que no oyó",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "SINFONÍA Nº 9",
+     "nombre": "L. van Beethoven",
+     "campos": {
+      "fecha": "7/5/1824",
+      "lugar": "Viena"
+     },
+     "talon": "estreno"
+    },
+    "palabras": [
+     {
+      "texto": "*OVACIÓN*",
+      "en": "aplaudiendo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Qué música te emociona cada vez que la escuchás? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿QUÉ MÚSICA",
+      "en": "música"
+     },
+     {
+      "texto": "TE *EMOCIONA?*",
+      "en": "emociona"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Novena"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Beethoven compuso la Novena estando sordo #shorts",
+  "descripcion": "Se cree que Ludwig van Beethoven nació en Bonn un 16 de diciembre de 1770 (lo bautizaron el 17). Se mudó a Viena y antes de los 30 años empezó a perder el oído. En 1802 les escribió a sus hermanos una carta desesperada, el Testamento de Heiligenstadt, que nunca mandó. Ya sin oír, compuso la Novena Sinfonía. En el estreno, el 7 de mayo de 1824 en Viena, estaba en el escenario de espaldas al público; cuentan que no oyó los aplausos y que la cantante Caroline Unger lo dio vuelta para que viera la ovación. ¿Qué música te emociona siempre? Imágenes: retrato de Joseph Karl Stieler (1820), teatro Kärntnertor (1830) y litografía de Caroline Unger por Josef Kriehuber (1839), dominio público / Wikimedia Commons.",
+  "hashtags": [
+   "beethoven",
+   "novenasinfonia",
+   "musicaclasica",
+   "historia",
+   "historiasreales",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
