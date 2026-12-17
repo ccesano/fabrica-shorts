@@ -1,0 +1,266 @@
+{
+  "titulo": "El Papa Francisco fue patovica: Bergoglio hubiera cumplido 90 años",
+  "paleta": "neon",
+  "musica": {
+    "animo": "nostalgico"
+  },
+  "ambiente": "ciudad",
+  "subtitulos": true,
+  "voz": {
+    "pronunciar": {
+      "Bergoglio": "Bergólio"
+    }
+  },
+  "fuentes": [
+    "https://www.lanacion.com.ar/el-mundo/el-papa-francisco-revelo-que-fue-patovica-nid1644312",
+    "https://cooperativa.cl/noticias/mundo/vaticano/papa-francisco/el-papa-francisco-fue-guardia-de-una-discoteca-en-su-juven/2013-12-04/073738.html",
+    "https://www.laprensa.hn/mundo/el-papa-francisco-revela-que-de-joven-fue-portero-de-discoteca-CBLP429487",
+    "https://caras.perfil.com/noticias/celebridades/trabajos-tuvo-papa-francisco-antes-entrar-seminario.phtml",
+    "https://www.elcomercio.com/deportes/futbol/papa-francisco-historia-futbolera-san-lorenzo/",
+    "https://www.vatican.va/content/francesco/es/biography/documents/papa-francesco-biografia-bergoglio.pdf",
+    "https://chequeado.com/el-explicador/de-flores-al-vaticano-los-rincones-portenos-que-marcaron-a-jorge-bergoglio-antes-de-convertirse-en-el-papa-francisco/",
+    "https://www.infobae.com/2013/12/16/1531143-papa-francisco-devoto-del-san-lorenzo-campeon-argentino/"
+  ],
+  "lineas": [
+    {
+      "say": "El Papa fue patovica de un boliche.",
+      "emocion": 0.7,
+      "pausa": 0.5,
+      "musica": "golpe",
+      "escena": {
+        "tipo": "golpe",
+        "kicker": "antes de ser cura",
+        "palabras": [
+          {
+            "texto": "EL PAPA",
+            "en": "Papa"
+          },
+          {
+            "texto": "FUE *PATOVICA*",
+            "en": "patovica"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Jorge Bergoglio nació un día como hoy, de mil novecientos treinta y seis, en Flores. Cumpliría noventa años.",
+      "sub": "Jorge Bergoglio nació un día como hoy, de 1936, en Flores. Cumpliría 90 años.",
+      "emocion": 0.5,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "collage",
+        "transicion": "izquierda",
+        "etiqueta": "Flores, Buenos Aires",
+        "objeto": {
+          "tipo": "calendario",
+          "dia": 17,
+          "mes": 12,
+          "anio": 1936
+        },
+        "palabras": [
+          {
+            "texto": "*90 AÑOS*",
+            "en": "noventa"
+          }
+        ]
+      }
+    },
+    {
+      "say": "De chico fue a un colegio salesiano. Después se recibió de técnico químico.",
+      "emocion": 0.5,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "foto",
+        "transicion": "rasgado",
+        "etiqueta": "él está entre los alumnos",
+        "foto": {
+          "tipo": "foto",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Jorge_Mario_Bergoglio_attended_a_salesian_school_between_1948_and_1949.jpg",
+          "pagina": "https://commons.wikimedia.org/wiki/File:Jorge_Mario_Bergoglio_attended_a_salesian_school_between_1948_and_1949.jpg",
+          "credito": "Colegio Salesiano de Ramos Mejía / Wikimedia Commons",
+          "licencia": "dominio público",
+          "tratamiento": "sepia",
+          "recorte": false,
+          "profundidad": false,
+          "epigrafe": "Colegio salesiano de Ramos Mejía, 1949"
+        },
+        "palabras": [
+          {
+            "texto": "*QUÍMICO*",
+            "en": "químico"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Antes de ser cura tuvo varios trabajos. Hizo experimentos en un laboratorio, limpió pisos… y uno más.",
+      "emocion": 0.55,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "lista",
+        "transicion": "derecha",
+        "etiqueta": "sus trabajos de joven",
+        "items": [
+          {
+            "texto": "Laboratorio químico",
+            "en": "laboratorio"
+          },
+          {
+            "texto": "Limpiar pisos",
+            "en": "pisos"
+          }
+        ],
+        "remate": {
+          "texto": "*Y UNO MÁS…*",
+          "en": "más"
+        }
+      }
+    },
+    {
+      "say": "Fue patovica: el que cuida la puerta de un boliche.",
+      "emocion": 0.8,
+      "pausa": 0.6,
+      "musica": "golpe",
+      "escena": {
+        "tipo": "collage",
+        "transicion": "zoom",
+        "etiqueta": "la puerta del boliche",
+        "objeto": {
+          "tipo": "entrada",
+          "titulo": "BOLICHE",
+          "talon": "puerta"
+        },
+        "palabras": [
+          {
+            "texto": "*PATOVICA*",
+            "en": "patovica"
+          }
+        ]
+      }
+    },
+    {
+      "say": "En marzo de dos mil trece lo eligieron Papa: el primero de Latinoamérica.",
+      "sub": "En marzo de 2013 lo eligieron Papa: el primero de Latinoamérica.",
+      "emocion": 0.6,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "mapa",
+        "transicion": "arriba",
+        "etiqueta": "de Buenos Aires a Roma",
+        "desde": {
+          "nombre": "Buenos Aires",
+          "lat": -34.6,
+          "lon": -58.38
+        },
+        "hasta": {
+          "nombre": "Roma",
+          "lat": 41.9,
+          "lon": 12.5
+        },
+        "vehiculo": "avion",
+        "ruta_en": "eligieron",
+        "resaltar": [
+          "Argentina"
+        ],
+        "palabras": [
+          {
+            "texto": "*EL PRIMERO*",
+            "en": "primero"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Y en diciembre de ese año, en una parroquia de Roma, lo contó él mismo.",
+      "emocion": 0.65,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "foto",
+        "transicion": "izquierda",
+        "etiqueta": "lo contó él mismo",
+        "foto": {
+          "tipo": "foto",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Jorge_Mario_Bergoglio.jpg",
+          "pagina": "https://commons.wikimedia.org/wiki/File:Jorge_Mario_Bergoglio.jpg",
+          "credito": "Sandra Hernandez / Gobierno de la Ciudad de Buenos Aires / Wikimedia Commons",
+          "licencia": "CC BY 2.0",
+          "tratamiento": "color",
+          "recorte": false,
+          "epigrafe": "Bergoglio en 2012, como arzobispo de Buenos Aires"
+        },
+        "lupa": {
+          "x": 0.6,
+          "y": 0.42,
+          "z": 0.25,
+          "en": "él mismo"
+        },
+        "palabras": [
+          {
+            "texto": "*ROMA, 2013*",
+            "en": "Roma"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Ah, y era hincha de San Lorenzo. Socio del club, con carnet y todo.",
+      "emocion": 0.6,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "collage",
+        "transicion": "derecha",
+        "etiqueta": "hincha y socio",
+        "objeto": {
+          "tipo": "camiseta",
+          "base": "#1B3A8C",
+          "color": "#D7261E",
+          "estilo": "rayas"
+        },
+        "palabras": [
+          {
+            "texto": "*CUERVO*",
+            "en": "San Lorenzo"
+          }
+        ]
+      }
+    },
+    {
+      "say": "¿Y vos, de qué trabajaste de joven? Contalo en los comentarios.",
+      "emocion": 0.6,
+      "pausa": 0.6,
+      "escena": {
+        "tipo": "cierre",
+        "transicion": "zoom",
+        "objeto": {
+          "tipo": "recorte",
+          "volanta": "Roma, 2013",
+          "titular": "El Papa que fue patovica"
+        },
+        "titulo": [
+          {
+            "texto": "¿DE QUÉ",
+            "en": "qué"
+          },
+          {
+            "texto": "*TRABAJASTE?*",
+            "en": "trabajaste"
+          }
+        ],
+        "cta": "Contalo en los comentarios."
+      }
+    }
+  ],
+  "publicar": {
+    "titulo": "El Papa Francisco fue patovica de un boliche #shorts",
+    "descripcion": "Jorge Mario Bergoglio nació el 17 de diciembre de 1936 en Flores: hoy cumpliría 90 años. Fue a un colegio salesiano, se recibió de técnico químico y antes de ser cura tuvo varios trabajos: hizo experimentos en un laboratorio químico, limpió pisos y fue patovica de un boliche. En marzo de 2013 lo eligieron Papa, el primero latinoamericano, y en diciembre de ese año, de visita en una parroquia de Roma, contó él mismo lo del boliche. Además, era hincha y socio de San Lorenzo. ¿Y vos, de qué trabajaste de joven? Fotos: Colegio Salesiano de Ramos Mejía (dominio público) y Sandra Hernandez / GCBA (CC BY 2.0), vía Wikimedia Commons.",
+    "hashtags": [
+      "papafrancisco",
+      "bergoglio",
+      "flores",
+      "historiasreales",
+      "curiosidades",
+      "shorts"
+    ],
+    "categoria_youtube": "24"
+  }
+}

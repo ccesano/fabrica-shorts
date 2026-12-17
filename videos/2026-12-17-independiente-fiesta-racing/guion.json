@@ -1,0 +1,300 @@
+{
+  "titulo": "Independiente le hizo una fiesta a Racing, campeón del mundo, y después le ganó 4 a 0",
+  "paleta": "atardecer",
+  "musica": {
+    "animo": "alegre"
+  },
+  "ambiente": "cancha",
+  "textura": "pelicula",
+  "subtitulos": true,
+  "voz": {
+    "pronunciar": {
+      "Celtic": "Céltic",
+      "Savoy": "Sabói"
+    }
+  },
+  "fuentes": [
+    "https://www.lanacion.com.ar/deportes/futbol/el-dia-que-independiente-le-armo-la-fiesta-al-racing-campeon-y-terminaron-celebrando-juntos-nid2088977/",
+    "https://www.racingdealma.com.ar/racing-e-independiente-rivales-no-enemigos/",
+    "https://uncanio.com.ar/picado/aplausos-para-el-campeon3/",
+    "https://www.wikiwand.com/en/articles/1967_Argentine_Primera_Divisi%C3%B3n",
+    "https://Www.Wikipedia.org/wiki/1967_Intercontinental_Cup",
+    "https://www.tiempoar.com.ar/ta_article/un-festejo-celeste-y-blanco-por-racing-pero-tambien-por-el-futbol-argentino/",
+    "https://rsssf.org/tablesa/arg-champdet-1960-1969.html"
+  ],
+  "lineas": [
+    {
+      "say": "Le hizo una fiesta y después le metió cuatro.",
+      "emocion": 0.7,
+      "pausa": 0.5,
+      "musica": "golpe",
+      "escena": {
+        "tipo": "golpe",
+        "kicker": "Avellaneda, 1967",
+        "palabras": [
+          {
+            "texto": "LE HIZO",
+            "en": "hizo"
+          },
+          {
+            "texto": "UNA *FIESTA*",
+            "en": "fiesta"
+          },
+          {
+            "texto": "Y LE METIÓ *4*",
+            "en": "cuatro"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Un día como hoy, de mil novecientos sesenta y siete. Independiente contra Racing, en Avellaneda.",
+      "sub": "Un día como hoy, de 1967. Independiente contra Racing, en Avellaneda.",
+      "emocion": 0.5,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "foto",
+        "transicion": "izquierda",
+        "etiqueta": "las dos canchas, a pocas cuadras",
+        "foto": {
+          "tipo": "foto",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Avellaneda_Futbol_-_aerial_%28cropped%29.jpg",
+          "pagina": "https://commons.wikimedia.org/wiki/File:Avellaneda_Futbol_-_aerial_(cropped).jpg",
+          "credito": "Roger Schultz / Wikimedia Commons",
+          "licencia": "CC BY 2.0",
+          "tratamiento": "sepia",
+          "recorte": false,
+          "profundidad": false,
+          "epigrafe": "Las canchas de Independiente y Racing (foto de 2009)"
+        },
+        "marca": {
+          "forma": "circulo",
+          "x": 0.13,
+          "y": 0.36,
+          "w": 0.24,
+          "h": 0.46,
+          "texto": "acá",
+          "en": "Independiente"
+        },
+        "palabras": [
+          {
+            "texto": "*17-12-1967*",
+            "en": "hoy"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Racing venía de ganarle al Celtic: era campeón del mundo. Independiente podía salir campeón del Nacional.",
+      "emocion": 0.55,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "foto",
+        "transicion": "derecha",
+        "etiqueta": "el Racing campeón del mundo",
+        "foto": {
+          "tipo": "foto",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Racing_Club_1967.png",
+          "pagina": "https://commons.wikimedia.org/wiki/File:Racing_Club_1967.png",
+          "credito": "Autor desconocido / Wikimedia Commons",
+          "licencia": "dominio público",
+          "tratamiento": "sepia",
+          "recorte": false,
+          "epigrafe": "El plantel de Racing campeón intercontinental, 1967"
+        },
+        "palabras": [
+          {
+            "texto": "*CAMPEÓN*",
+            "en": "campeón del mundo"
+          },
+          {
+            "texto": "DEL MUNDO",
+            "en": "mundo"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Antes del partido, un helicóptero bajó en el medio de la cancha.",
+      "emocion": 0.65,
+      "pausa": 0.5,
+      "musica": "subida",
+      "escena": {
+        "tipo": "golpe",
+        "transicion": "zoom",
+        "kicker": "antes del partido",
+        "palabras": [
+          {
+            "texto": "HELICÓPTERO",
+            "en": "helicóptero"
+          },
+          {
+            "texto": "EN LA *CANCHA*",
+            "en": "cancha"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Bajaron dos chicos: uno con la camiseta de Racing y otro con la de Independiente.",
+      "emocion": 0.6,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "dupla",
+        "transicion": "arriba",
+        "kicker": "dos chicos",
+        "partes": [
+          {
+            "palabra": {
+              "texto": "RACING",
+              "en": "Racing"
+            },
+            "objeto": {
+              "tipo": "camiseta",
+              "base": "#FFFFFF",
+              "color": "#6CACE4",
+              "estilo": "rayas"
+            }
+          },
+          {
+            "palabra": {
+              "texto": "*ROJO*",
+              "en": "Independiente"
+            },
+            "objeto": {
+              "tipo": "camiseta",
+              "base": "#C8102E",
+              "color": "#C8102E",
+              "estilo": "lisa"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "say": "Traían las copas que había ganado Racing. Y dieron la vuelta olímpica, con aplausos de las dos hinchadas.",
+      "emocion": 0.7,
+      "pausa": 0.5,
+      "escena": {
+        "tipo": "lista",
+        "transicion": "izquierda",
+        "etiqueta": "las copas de Racing",
+        "items": [
+          {
+            "texto": "Copa Libertadores",
+            "en": "copas"
+          },
+          {
+            "texto": "Copa Intercontinental",
+            "en": "Racing"
+          }
+        ],
+        "remate": {
+          "texto": "*VUELTA OLÍMPICA*",
+          "en": "olímpica"
+        }
+      }
+    },
+    {
+      "say": "Pero en el segundo tiempo, la fiesta se terminó.",
+      "emocion": 0.75,
+      "pausa": 0.5,
+      "musica": "silencio",
+      "escena": {
+        "tipo": "golpe",
+        "transicion": "corte",
+        "kicker": "segundo tiempo",
+        "palabras": [
+          {
+            "texto": "LA",
+            "en": "la fiesta"
+          },
+          {
+            "texto": "*FIESTA*",
+            "en": "fiesta",
+            "tachar_en": "terminó"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Le hizo cuatro: dos de Artime, uno de Tarabini y uno de Savoy. E Independiente salió campeón.",
+      "emocion": 0.88,
+      "pausa": 1.0,
+      "musica": "golpe",
+      "escena": {
+        "tipo": "collage",
+        "transicion": "derecha",
+        "etiqueta": "17-12-1967",
+        "destello": true,
+        "objeto": {
+          "tipo": "marcador",
+          "filas": [
+            [
+              "INDEPENDIENTE",
+              4
+            ],
+            [
+              "RACING",
+              0
+            ]
+          ],
+          "en": "cuatro"
+        },
+        "palabras": [
+          {
+            "texto": "*CAMPEÓN*",
+            "en": "campeón"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Esa noche, Racing le mandó un canasto de flores. La tarjeta decía: Salud, campeones, les desea Racing Club.",
+      "emocion": 0.7,
+      "pausa": 1.2,
+      "escena": {
+        "tipo": "cita",
+        "transicion": "arriba",
+        "texto": "*Salud, campeones*, les desea Racing Club",
+        "autor": "La tarjeta de Racing, esa noche"
+      }
+    },
+    {
+      "say": "¿Te imaginás algo así hoy? Contalo en los comentarios.",
+      "emocion": 0.6,
+      "pausa": 0.6,
+      "escena": {
+        "tipo": "cierre",
+        "transicion": "zoom",
+        "objeto": {
+          "tipo": "pelota"
+        },
+        "titulo": [
+          {
+            "texto": "¿TE IMAGINÁS",
+            "en": "imaginás"
+          },
+          {
+            "texto": "*ALGO ASÍ HOY?*",
+            "en": "hoy"
+          }
+        ],
+        "cta": "Contalo en los comentarios."
+      }
+    }
+  ],
+  "publicar": {
+    "titulo": "Le hizo una fiesta al campeón del mundo y le ganó 4 a 0 #shorts",
+    "descripcion": "Un 17 de diciembre de 1967, en la última fecha del primer Torneo Nacional, Independiente recibió en Avellaneda a Racing, que venía de ganarle al Celtic la Copa Intercontinental. Antes del partido, un helicóptero bajó en el medio de la cancha y dos chicos, uno con la camiseta de Racing y otro con la de Independiente, dieron la vuelta olímpica con las copas de la Academia, con aplausos de las dos hinchadas. En el segundo tiempo, Independiente ganó 4 a 0 (Artime 2, Tarabini y Savoy) y salió campeón. Esa noche, Racing le mandó un canasto de flores a la sede de Independiente: «Salud campeones, les desea Racing Club». ¿Te imaginás algo así hoy? Fotos: Roger Schultz (CC BY 2.0) y autor desconocido (dominio público) / Wikimedia Commons.",
+    "hashtags": [
+      "independiente",
+      "racing",
+      "clasicodeavellaneda",
+      "futbolargentino",
+      "historiasdelfutbol",
+      "shorts"
+    ],
+    "categoria_youtube": "17"
+  }
+}
