@@ -1,0 +1,281 @@
+{
+ "titulo": "Montiel y el último penal",
+ "paleta": "bombonera",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.elgrafico.com.ar/articulo/seleccion-argentina/72370/gonzalo-montiel-y-el-recuerdo-de-cuando-la-tercera-estrella-se-bordo-en-los-corazones-argentinos",
+  "https://viapais.com.ar/deportes/gonzalo-montiel-conto-que-le-dijo-scaloni-cuando-lo-vio-llorando-antes-de-la-definicion-por-penales-con-francia/",
+  "https://www.goal.com/es-mx/noticias/el-resumen-de-argentina-vs-francia-por-la-final-del-mundial-qatar-2022-goles-videos-y-estadisticas/bltdb3b693b7b2e8c83",
+  "https://www.skysports.com/football/news/12098/12768573/argentina-3-3-france-4-2-on-pens-lionel-messi-leads-argentina-to-world-cup-glory-despite-kylian-mbappe-hat-trick",
+  "https://irishtimes.com/sport/soccer/2022/12/18/lionel-messi-gets-his-crowning-moment-as-argentina-win-epic-world-cup-final",
+  "https://africa.espn.com/football/match/_/gameId/633850"
+ ],
+ "lineas": [
+  {
+   "say": "Hizo el penal en contra y pateó el último.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Qatar 2022",
+    "palabras": [
+     {
+      "texto": "PENAL EN *CONTRA*",
+      "en": "contra"
+     },
+     {
+      "texto": "Y EL *ÚLTIMO*",
+      "en": "último"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dieciocho de diciembre de dos mil veintidós, hace cuatro años. Final del Mundial: Argentina contra Francia.",
+   "sub": "18 de diciembre de 2022, hace 4 años. Final del Mundial: Argentina contra Francia.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "maquina",
+    "kicker": "Estadio de Lusail",
+    "palabras": [
+     {
+      "texto": "*18-12-2022*",
+      "en": "Dieciocho"
+     },
+     {
+      "texto": "ARGENTINA",
+      "en": "Argentina"
+     },
+     {
+      "texto": "FRANCIA",
+      "en": "Francia"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el alargue, Messi puso el tres a dos.",
+   "sub": "En el alargue, Messi puso el 3 a 2.",
+   "emocion": 0.6,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Alargue",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "ARG",
+       3
+      ],
+      [
+       "FRA",
+       2
+      ]
+     ]
+    },
+    "objeto2": {
+     "tipo": "reloj",
+     "minuto": 108,
+     "en": "Messi"
+    },
+    "palabras": [
+     "*3 A 2*"
+    ]
+   }
+  },
+  {
+   "say": "A pocos minutos del final, un remate de Mbappé le pegó en el brazo a Gonzalo Montiel. Penal.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Gonzalo Montiel",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Gonzalo_Montiel_Argentina_v_Spain_19_July_2026-265.jpg",
+     "credito": "Bryan Berlin / Wikimedia Commons",
+     "licencia": "CC BY-SA 4.0",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Gonzalo Montiel, lateral de la Selección"
+    },
+    "palabras": [
+     {
+      "texto": "*PENAL*",
+      "en": "Penal"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mbappé lo metió. Tres a tres. La copa se escapaba.",
+   "sub": "Mbappé lo metió. 3 a 3. La copa se escapaba.",
+   "emocion": 0.75,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "palabras": [
+     {
+      "texto": "*3 A 3*",
+      "en": "Tres"
+     },
+     {
+      "texto": "CAMPEONES",
+      "en": "copa",
+      "tachar_en": "escapaba"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sentí que les estaba fallando a mis compañeros y a todo un país.",
+   "emocion": 0.7,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "arriba",
+    "texto": "Sentí que les estaba fallando a mis compañeros y a *todo un país*.",
+    "autor": "Gonzalo Montiel"
+   }
+  },
+  {
+   "say": "Llegaron los penales. Scaloni lo vio llorando y le preguntó si se animaba a patear. Dijo que sí.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "La tanda de penales",
+    "objeto": {
+     "tipo": "planilla",
+     "volanta": "Argentina",
+     "titulo": "Pateadores",
+     "filas": [
+      [
+       1,
+       "Messi"
+      ],
+      [
+       2,
+       "Dybala"
+      ],
+      [
+       3,
+       "Paredes"
+      ],
+      [
+       4,
+       "Montiel"
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "DIJO *SÍ*",
+      "en": "sí"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Le tocó el cuarto. Si lo metía, éramos campeones del mundo.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "El último penal",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Montiel_patea_el_penal_de_la_victoria.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Argentina_3-3_Francia_-_Copa_Mundial_2022_-_Montiel_patea_el_penal_de_la_victoria.jpg",
+     "credito": "Sebas / Wikimedia Commons",
+     "licencia": "CC BY 3.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Lusail, 18 de diciembre de 2022"
+    },
+    "lupa": {
+     "x": 0.57,
+     "y": 0.45,
+     "z": 0.3,
+     "en": "metía"
+    }
+   }
+  },
+  {
+   "say": "Vio que el arquero se movía y la cruzó al otro palo. Gol. Campeones del mundo.",
+   "emocion": 0.9,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "impacto",
+    "destello": false,
+    "palabras": [
+     {
+      "texto": "*CAMPEONES*",
+      "en": "Campeones"
+     },
+     {
+      "texto": "DEL MUNDO",
+      "en": "mundo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El que casi la pierde fue el que la ganó. ¿Dónde estabas vos en ese penal? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "LA *REVANCHA*",
+      "en": "ganó"
+     }
+    ],
+    "cta": "¿Dónde estabas? Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#FFFFFF",
+     "color": "#75AADB",
+     "estilo": "rayas",
+     "nombre": "MONTIEL",
+     "numero": 4
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Hizo el penal en contra y pateó el que nos dio el Mundial #shorts",
+  "descripcion": "18 de diciembre de 2022, final del Mundial de Qatar en Lusail. En el alargue, con Argentina 3 a 2 arriba, un remate de Mbappé le pegó en el brazo a Gonzalo Montiel: penal, y Mbappé puso el 3 a 3. En la tanda, Scaloni lo vio llorando y le preguntó si se animaba a patear. Montiel pateó el cuarto, cruzó a Lloris y Argentina ganó 4 a 2: campeona del mundo por tercera vez. ¿Dónde estabas vos en ese penal? Fotos: Bryan Berlin (CC BY-SA 4.0) y Sebas (CC BY 3.0), vía Wikimedia Commons.",
+  "hashtags": [
+   "montiel",
+   "seleccionargentina",
+   "qatar2022",
+   "mundial",
+   "futbolargentino",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

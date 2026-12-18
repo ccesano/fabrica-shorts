@@ -1,0 +1,258 @@
+{
+ "titulo": "Spielberg cumple 80: se recibió en la facultad con La lista de Schindler",
+ "paleta": "banda",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Spielberg": "Spílberg",
+   "Schindler": "Shíndler",
+   "Amblin": "Ámblin",
+   "Jurassic Park": "Yurásic Park",
+   "Long Beach": "Long Bich",
+   "Universal": "Iuniversal"
+  }
+ },
+ "fuentes": [
+  "https://www.slashfilm.com/1837937/steven-spielberg-movies-graduate-college-jurassic-park-schindlers-list",
+  "https://www.sensacine.com/noticias/cine/noticia-1000167850/",
+  "https://www.hellomagazine.com/film/20020516975783/spielberg/",
+  "https://www.voanews.com/a/a-13-a-2002-06-01-2-spielberg-66287507/541062.html",
+  "https://www.calstate.edu/impact-of-the-csu/alumni/made-in-the-csu/long-beach/Pages/spielberg.aspx",
+  "https://en.wikipedia.org/wiki/Steven_Spielberg"
+ ],
+ "lineas": [
+  {
+   "say": "Su trabajo final fue La lista de Schindler.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Steven Spielberg",
+    "palabras": [
+     {
+      "texto": "TRABAJO FINAL:",
+      "en": "trabajo"
+     },
+     {
+      "texto": "*LA LISTA DE*",
+      "en": "lista"
+     },
+     {
+      "texto": "*SCHINDLER*",
+      "en": "Schindler"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Steven Spielberg nació un día como hoy, en mil novecientos cuarenta y seis. Hoy cumple ochenta años.",
+   "sub": "Steven Spielberg nació un día como hoy, en 1946. Hoy cumple 80 años.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "maquina",
+    "kicker": "Cincinnati, Estados Unidos",
+    "palabras": [
+     {
+      "texto": "*18-12-1946*",
+      "en": "nació"
+     },
+     {
+      "texto": "80 AÑOS",
+      "en": "ochenta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "De joven estudiaba en una universidad de California, en Long Beach.",
+   "emocion": 0.5,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Cal State Long Beach",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "Long Beach",
+     "nombre": "S. Spielberg",
+     "campos": {
+      "Estado": "California"
+     },
+     "talon": "Alumno"
+    },
+    "palabras": [
+     "*ESTUDIANTE*"
+    ]
+   }
+  },
+  {
+   "say": "Hizo un corto, Amblin, y el estudio Universal lo contrató. Dejó la facultad sin recibirse.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "derecha",
+    "kicker": "Hollywood lo llama",
+    "palabras": [
+     {
+      "texto": "*UNIVERSAL*",
+      "en": "Universal"
+     },
+     {
+      "texto": "LA FACULTAD",
+      "en": "facultad",
+      "tachar_en": "recibirse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Después vinieron Tiburón, E.T., Jurassic Park… y dos Oscar como mejor director.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "zoom",
+    "etiqueta": "Lo que vino después",
+    "items": [
+     {
+      "texto": "Tiburón",
+      "en": "Tiburón"
+     },
+     {
+      "texto": "E.T.",
+      "en": "E.T."
+     },
+     {
+      "texto": "Jurassic Park",
+      "en": "Jurassic"
+     }
+    ],
+    "remate": "2 Oscar a mejor director"
+   }
+  },
+  {
+   "say": "En dos mil uno volvió a anotarse, con otro nombre para cuidar su privacidad. Estudiaba desde su casa.",
+   "sub": "En 2001 volvió a anotarse, con otro nombre para cuidar su privacidad. Estudiaba desde su casa.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "Alumno de incógnito",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Steven_Spielberg_by_Gage_Skidmore.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Steven_Spielberg_by_Gage_Skidmore.jpg",
+     "credito": "Gage Skidmore / Wikimedia Commons",
+     "licencia": "CC BY-SA 3.0",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Steven Spielberg en 2017"
+    },
+    "palabras": [
+     {
+      "texto": "*OTRO NOMBRE*",
+      "en": "nombre"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Para recibirse tenía que entregar una película. Presentó La lista de Schindler.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "El trabajo final",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "La lista de Schindler"
+    },
+    "palabras": [
+     {
+      "texto": "*SCHINDLER*",
+      "en": "Schindler"
+     }
+    ],
+    "sello": "APROBADO",
+    "sello_en": "Presentó"
+   }
+  },
+  {
+   "say": "En dos mil dos fue a su graduación con toga y birrete, como uno más.",
+   "sub": "En 2002 fue a su graduación con toga y birrete, como uno más.",
+   "emocion": 0.85,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "derecha",
+    "numero": 2002,
+    "etiqueta": "su graduación",
+    "palabra": "toga y birrete",
+    "en": "dos mil dos",
+    "destello": true
+   }
+  },
+  {
+   "say": "Hace muchos años que quería lograr esto, como agradecimiento a mis padres.",
+   "emocion": 0.7,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "zoom",
+    "texto": "Hace muchos años que quería lograr esto, como agradecimiento *a mis padres*.",
+    "autor": "Steven Spielberg, 2002"
+   }
+  },
+  {
+   "say": "Nunca es tarde para terminar lo que uno empezó. ¿Vos tenés algo pendiente? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "NUNCA ES",
+      "en": "Nunca"
+     },
+     {
+      "texto": "*TARDE*",
+      "en": "tarde"
+     }
+    ],
+    "cta": "¿Tenés algo pendiente? Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 18,
+     "mes": "diciembre",
+     "anio": 2026
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Spielberg se recibió presentando La lista de Schindler #shorts",
+  "descripcion": "Steven Spielberg nació el 18 de diciembre de 1946: hoy cumple 80 años. De joven estudiaba en la Universidad Estatal de California en Long Beach, pero después de su corto Amblin' el estudio Universal lo contrató y dejó la facultad sin recibirse. Ya con Tiburón, E.T., Jurassic Park y dos Oscar a mejor director, en 2001 volvió a anotarse con otro nombre, estudió desde su casa y presentó La lista de Schindler como trabajo final. Terminó la carrera y en mayo de 2002 fue a su graduación con toga y birrete; dijo que lo hacía como agradecimiento a sus padres. ¿Vos tenés algo pendiente? Foto: Gage Skidmore (CC BY-SA 3.0), vía Wikimedia Commons.",
+  "hashtags": [
+   "spielberg",
+   "cine",
+   "lalistadeschindler",
+   "historiasreales",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": "24"
+ }
+}
