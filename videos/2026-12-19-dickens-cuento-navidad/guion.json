@@ -1,0 +1,285 @@
+{
+ "titulo": "Dickens pagó de su bolsillo «Cuento de Navidad» porque estaba endeudado",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "lluvia",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Dickens": "Díkens",
+   "Scrooge": "Scrush",
+   "Chapman": "Chápman",
+   "Hall": "Jol"
+  }
+ },
+ "fuentes": [
+  "https://www.penguin.co.uk/articles/2020/november/charles-dickens-a-christmas-carol-story-of",
+  "https://www.smithsonianmag.com/smart-news/a-christmas-carol-marvelously-captured-the-holidays-victorian-spirit-and-inspired-new-traditions-for-centuries-to-come-180985649/",
+  "https://www.biography.com/authors-writers/charles-dickens-a-christmas-carol",
+  "https://www.historytoday.com/node/56226",
+  "https://blog.oup.com/2011/12/christmas-carol/",
+  "https://www.wpi.edu/news/2015dickens",
+  "https://www.baumanrarebooks.com/blog/story-behind-christmas-carol-charles-dickens/",
+  "https://dickens.ucsc.edu/?p=1986"
+ ],
+ "lineas": [
+  {
+   "say": "Escribió un clásico para pagar deudas.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Charles Dickens",
+    "palabras": [
+     {
+      "texto": "UN *CLÁSICO*",
+      "en": "clásico"
+     },
+     {
+      "texto": "PARA PAGAR",
+      "en": "pagar"
+     },
+     {
+      "texto": "DEUDAS",
+      "en": "deudas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Londres, mil ochocientos cuarenta y tres. Charles Dickens ya era famoso, pero estaba endeudado.",
+   "sub": "Londres, 1843. Charles Dickens ya era famoso, pero estaba endeudado.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Charles Dickens",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Charles_Dickens_by_Daniel_Maclise.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Daniel_Maclise.jpg",
+     "credito": "Daniel Maclise / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Charles Dickens, por Daniel Maclise (1839)"
+    },
+    "palabras": [
+     {
+      "texto": "*ENDEUDADO*",
+      "en": "endeudado"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su novela nueva vendía poco, venía en camino su quinto hijo y ayudaba a mantener a su padre.",
+   "sub": "Su novela nueva vendía poco, venía en camino su 5.º hijo y ayudaba a mantener a su padre.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "Sus problemas",
+    "items": [
+     {
+      "texto": "Una novela que no vendía",
+      "en": "novela"
+     },
+     {
+      "texto": "El quinto hijo en camino",
+      "en": "quinto"
+     },
+     {
+      "texto": "Su padre, a cargo",
+      "en": "padre"
+     }
+    ],
+    "remate": "Necesitaba un éxito"
+   }
+  },
+  {
+   "say": "En octubre empezó un cuento de Navidad. Lo terminó en unas seis semanas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "derecha",
+    "numero": 6,
+    "etiqueta": "lo escribió en",
+    "palabra": "SEMANAS",
+    "en": "seis"
+   }
+  },
+  {
+   "say": "Sus editores no quisieron pagar la edición. Así que la pagó él.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "primera edición",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg",
+     "credito": "John Leech (primera edición, Chapman & Hall) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "A Christmas Carol, 1843"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.54,
+     "y": 0.82,
+     "w": 0.38,
+     "h": 0.11,
+     "texto": "los editores",
+     "en": "editores"
+    },
+    "palabras": [
+     {
+      "texto": "LA PAGÓ *ÉL*",
+      "en": "pagó"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Salió el diecinueve de diciembre de mil ochocientos cuarenta y tres. Hoy hace ciento ochenta y tres años.",
+   "sub": "Salió el 19 de diciembre de 1843. Hoy hace 183 años.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "hace 183 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 19,
+     "mes": "DICIEMBRE",
+     "anio": 1843
+    },
+    "palabras": [
+     {
+      "texto": "*SALIÓ*",
+      "en": "Salió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Para Nochebuena ya se habían vendido los seis mil ejemplares.",
+   "sub": "Para Nochebuena ya se habían vendido los 6.000 ejemplares.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 6000,
+    "etiqueta": "agotado para Nochebuena",
+    "palabra": "EJEMPLARES",
+    "en": "seis mil"
+   }
+  },
+  {
+   "say": "Pero el libro le costó tanto que esperaba ganar mil libras… y ganó unas doscientas treinta.",
+   "sub": "Pero el libro le costó tanto que esperaba ganar 1.000 libras… y ganó unas 230.",
+   "emocion": 0.88,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "estilo": "impacto",
+    "destello": false,
+    "palabras": [
+     {
+      "texto": "ESPERABA £1.000",
+      "en": "esperaba"
+     },
+     {
+      "texto": "GANÓ *UNAS £230*",
+      "en": "doscientas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Igual, el libro nunca dejó de imprimirse. Es el de Scrooge y los fantasmas de la Navidad.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "el fantasma de Marley",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Marley%27s_Ghost-John_Leech%2C_1843.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Marley%27s_Ghost-John_Leech,_1843.jpg",
+     "credito": "John Leech / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Ilustración de John Leech, 1843"
+    },
+    "palabras": [
+     {
+      "texto": "*SCROOGE*",
+      "en": "Scrooge"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un clásico que nació de una deuda. ¿Vos lo leíste, o viste alguna de sus películas? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "titulo": [
+     {
+      "texto": "¿LO LEÍSTE",
+      "en": "leíste"
+     },
+     {
+      "texto": "*O LO VISTE?*",
+      "en": "viste"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Feliz Navidad",
+     "lugar": "Londres, 1843",
+     "colores": [
+      "#2A6F4E",
+      "#E9C46A"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Dickens escribió «Cuento de Navidad» para pagar deudas #shorts",
+  "descripcion": "En 1843 Charles Dickens ya era famoso pero estaba endeudado: su novela Martin Chuzzlewit vendía poco, esperaba su quinto hijo y ayudaba a mantener a su padre. En octubre empezó un cuento de Navidad y lo terminó en unas seis semanas. Sus editores no quisieron pagar la edición, así que la pagó él, con encuadernación de tela, cantos dorados y láminas coloreadas a mano de John Leech. Cuento de Navidad salió el 19 de diciembre de 1843 y para Nochebuena se habían vendido los 6.000 ejemplares de la primera edición. Pero los costos eran tan altos que, en lugar de las 1.000 libras que esperaba, ganó unas 230. El libro nunca dejó de imprimirse. ¿Vos lo leíste o viste alguna de sus películas? Imágenes: Daniel Maclise y John Leech (dominio público), vía Wikimedia Commons.",
+  "hashtags": [
+   "dickens",
+   "cuentodenavidad",
+   "scrooge",
+   "navidad",
+   "historiasreales",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
