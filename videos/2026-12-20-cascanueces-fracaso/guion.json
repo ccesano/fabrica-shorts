@@ -1,0 +1,275 @@
+{
+ "titulo": "El Cascanueces fue un fracaso en su estreno",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Mariinski": "Mariínski",
+   "Iolanta": "Iolánta"
+  }
+ },
+ "fuentes": [
+  "https://www.history.com/articles/nutcracker-ballet-origins-tchaikovsky-christmas",
+  "https://www.wikiwand.com/en/The_Nutcracker",
+  "https://www.mariinsky.ru/en/news1/2017/12/18_1",
+  "https://kmfa.org/pages/3346-the-nutcracker-a-celesta-passion-project",
+  "https://ebsco.com/research-starters/history/first-performance-tchaikovskys-nutcracker",
+  "https://www.mentalfloss.com/holidays/christmas/nutcracker-ballet-facts-history",
+  "https://en.tchaikovsky-research.net/pages/Letter_4820",
+  "https://gutenberg.org/cache/epub/45259/pg45259.txt"
+ ],
+ "lineas": [
+  {
+   "say": "El Cascanueces fue un fracaso.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "el ballet de la Navidad",
+    "palabras": [
+     {
+      "texto": "EL *CASCANUECES*",
+      "en": "Cascanueces"
+     },
+     {
+      "texto": "FUE UN FRACASO",
+      "en": "fracaso"
+     }
+    ]
+   }
+  },
+  {
+   "say": "San Petersburgo, dieciocho de diciembre de mil ochocientos noventa y dos.",
+   "sub": "San Petersburgo, 18 de diciembre de 1892.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Teatro Mariinski",
+    "palabras": [
+     {
+      "texto": "SAN PETERSBURGO",
+      "en": "San"
+     },
+     {
+      "texto": "*18-12-1892*",
+      "en": "dieciocho"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Esa noche, Chaikovski estrenaba dos obras: la ópera Iolanta y un ballet, El Cascanueces.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Piotr Chaikovski",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Tchaikovsky_by_Reutlinger.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger.jpg",
+     "credito": "Estudio Reutlinger, París / NYPL / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Chaikovski, 1888"
+    },
+    "palabras": [
+     {
+      "texto": "*DOS* ESTRENOS",
+      "en": "dos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un cuento de Navidad, con un árbol enorme y muchos chicos en el escenario.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "la puesta original",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Nutcracker_-1890.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Nutcracker_-1890.JPG",
+     "credito": "Fotógrafo del Teatro Imperial Mariinski / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "San Petersburgo, 1892",
+     "profundidad": false
+    },
+    "lupa": {
+     "x": 0.55,
+     "y": 0.3,
+     "z": 0.35,
+     "en": "árbol"
+    },
+    "palabras": [
+     {
+      "texto": "*NAVIDAD*",
+      "en": "Navidad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La crítica la destrozó: historia despareja, lejos del cuento y demasiados chicos.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "derecha",
+    "etiqueta": "lo que dijo la crítica",
+    "items": [
+     {
+      "texto": "Historia despareja",
+      "en": "despareja"
+     },
+     {
+      "texto": "Lejos del cuento",
+      "en": "lejos"
+     },
+     {
+      "texto": "Demasiados chicos",
+      "en": "demasiados"
+     }
+    ],
+    "remate": "No gustó"
+   }
+  },
+  {
+   "say": "Le escribió a su hermano: «Hace cuatro días que todos los diarios despedazan mis dos obras nuevas».",
+   "emocion": 0.6,
+   "pausa": 1.2,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "zoom",
+    "texto": "Hace cuatro días que todos los diarios *despedazan* mis dos obras nuevas.",
+    "autor": "Chaikovski, carta a su hermano"
+   }
+  },
+  {
+   "say": "Y eso que traía un secreto: la celesta, un instrumento que había descubierto en París.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "su secreto",
+    "palabras": [
+     {
+      "texto": "LA *CELESTA*",
+      "en": "celesta"
+     },
+     {
+      "texto": "DE PARÍS",
+      "en": "París"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Medio siglo después llegó entero a Estados Unidos, y ahí se volvió la tradición de cada Navidad.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "izquierda",
+    "etiqueta": "de Rusia a América",
+    "desde": {
+     "nombre": "San Petersburgo",
+     "lat": 59.93,
+     "lon": 30.36
+    },
+    "hasta": {
+     "nombre": "San Francisco",
+     "lat": 37.77,
+     "lon": -122.42
+    },
+    "resaltar": [
+     "Estados Unidos"
+    ],
+    "vehiculo": "barco",
+    "ruta_en": "llegó",
+    "palabras": [
+     {
+      "texto": "*TRADICIÓN*",
+      "en": "tradición"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoy les deja a las grandes compañías de ballet de allá cerca del cuarenta por ciento de lo que recaudan en entradas.",
+   "sub": "Hoy les deja a las grandes compañías de ballet de allá cerca del 40% de lo que recaudan en entradas.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "corte",
+    "numero": 40,
+    "sufijo": "%",
+    "etiqueta": "de lo recaudado en entradas",
+    "palabra": "EL FRACASO",
+    "en": "cuarenta",
+    "destello": false
+   }
+  },
+  {
+   "say": "El fracaso se volvió el ballet de la Navidad. ¿Vos lo viste alguna vez? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "EL CASCANUECES",
+     "nombre": "Teatro Mariinski",
+     "campos": {
+      "Fecha": "18-12-1892"
+     },
+     "talon": "Platea"
+    },
+    "titulo": [
+     {
+      "texto": "¿VOS LO",
+      "en": "Vos"
+     },
+     {
+      "texto": "*VISTE?*",
+      "en": "viste"
+     }
+    ]
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El Cascanueces fue un fracaso en su estreno #shorts",
+  "descripcion": "El 18 de diciembre de 1892, en el Teatro Mariinski de San Petersburgo, Chaikovski estrenó en la misma noche su ópera Iolanta y el ballet El Cascanueces. La crítica lo destrozó: la historia les pareció despareja, lejos del cuento original de Hoffmann y con demasiados chicos en escena. Chaikovski le escribió a su hermano que hacía cuatro días que todos los diarios despedazaban sus dos obras nuevas. La partitura traía una novedad, la celesta, un instrumento que había descubierto en París. Medio siglo después, en 1944, el Ballet de San Francisco hizo la primera versión completa en Estados Unidos, y desde la de Balanchine en 1954 se volvió la tradición de cada Navidad: hoy les deja a las grandes compañías estadounidenses cerca del 40% de lo que recaudan en entradas cada año. ¿Vos lo viste alguna vez? Imágenes: estudio Reutlinger (NYPL) y fotógrafo del Teatro Imperial Mariinski (dominio público), vía Wikimedia Commons.",
+  "hashtags": [
+   "cascanueces",
+   "chaikovski",
+   "ballet",
+   "navidad",
+   "historiasreales",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "titulo": "Estudiantes estuvo a un minuto de ser campeón del mundo",
+ "paleta": "banda",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Sabella": "Sabéla",
+   "Boselli": "Boséli",
+   "Alves": "Álves"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/2009_FIFA_Club_World_Cup_final",
+  "https://www.infobae.com/2009/12/20/490829-barcelona-vencio-estudiantes-y-gano-el-mundial-clubes/",
+  "https://www.aljazeera.com/sports/2009/12/19/messi-puts-barca-on-top-of-world",
+  "https://espndeportes.espn.com/futbol/reporte/_/juegoId/285375",
+  "https://gulfnews.com/sport/football/messi-helps-barcelona-create-history-in-abu-dhabi-1.555751",
+  "https://inside.fifa.com/es/news/primera-vez-1150594-x8892",
+  "https://www.uefa.com/uefachampionsleague/news/01e0-0e739798900a-e1e6996d2c7f-1000--dominant-barca-claim-world-crown/",
+  "https://www.diariodecuyo.com.ar/noticias/por-la-historia-994846.html"
+ ],
+ "lineas": [
+  {
+   "say": "Estuvo a un minuto de ser campeón del mundo.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Estudiantes de La Plata",
+    "palabras": [
+     {
+      "texto": "A UN *MINUTO*",
+      "en": "minuto"
+     },
+     {
+      "texto": "DE LA GLORIA",
+      "en": "campeón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diecinueve de diciembre de dos mil nueve. Abu Dabi, final del Mundial de Clubes.",
+   "sub": "19 de diciembre de 2009. Abu Dabi, final del Mundial de Clubes.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Final del Mundial de Clubes",
+    "palabras": [
+     {
+      "texto": "*19-12-2009*",
+      "en": "Diecinueve"
+     },
+     {
+      "texto": "ABU DABI",
+      "en": "Abu"
+     }
+    ]
+   }
+  },
+  {
+   "say": "De un lado, Estudiantes, campeón de América. Del otro, el Barcelona de Messi.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "izquierda",
+    "kicker": "la final",
+    "partes": [
+     {
+      "palabra": {
+       "texto": "ESTUDIANTES",
+       "en": "Estudiantes"
+      },
+      "objeto": {
+       "tipo": "camiseta",
+       "base": "#FFFFFF",
+       "color": "#D2232A",
+       "estilo": "rayas"
+      }
+     },
+     {
+      "palabra": {
+       "texto": "*BARCELONA*",
+       "en": "Barcelona"
+      },
+      "objeto": {
+       "tipo": "camiseta",
+       "base": "#A50044",
+       "color": "#004D98",
+       "estilo": "rayas",
+       "nombre": "MESSI",
+       "numero": 10
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "El Pincha tenía a Verón de capitán y a Sabella en el banco.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "Verón, en la final",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Veron_Corener.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Veron_Corener.JPG",
+     "credito": "Wael Mogherbi / Wikimedia Commons",
+     "licencia": "CC BY-SA 3.0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Abu Dabi, 2009"
+    },
+    "marca": {
+     "forma": "flecha",
+     "x": 0.43,
+     "y": 0.13,
+     "w": 0.18,
+     "h": 0.62,
+     "texto": "Verón",
+     "en": "Verón"
+    },
+    "palabras": [
+     {
+      "texto": "LA *BRUJITA*",
+      "en": "capitán"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A los treinta y siete minutos, Boselli, de cabeza: uno a cero.",
+   "sub": "A los 37 minutos, Boselli, de cabeza: 1 a 0.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "primer tiempo",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "ESTUDIANTES",
+       1
+      ],
+      [
+       "BARCELONA",
+       0
+      ]
+     ],
+     "en": "uno"
+    },
+    "objeto2": {
+     "tipo": "reloj",
+     "minuto": 37,
+     "en": "treinta"
+    },
+    "palabras": [
+     {
+      "texto": "*BOSELLI*",
+      "en": "Boselli"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y aguantó. Minuto ochenta, ochenta y cinco, ochenta y ocho…",
+   "sub": "Y aguantó. Minuto 80, 85, 88…",
+   "emocion": 0.7,
+   "pausa": 0.4,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "numero": 88,
+    "sufijo": "'",
+    "etiqueta": "y el Pincha aguantaba",
+    "palabra": "MINUTO",
+    "en": "Minuto"
+   }
+  },
+  {
+   "say": "Faltaba un minuto. Y Pedro, de cabeza, empató.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "minuto 89",
+    "palabras": [
+     {
+      "texto": "SE LE *ESCAPÓ*",
+      "en": "Faltaba"
+     },
+     {
+      "texto": "1 A 1",
+      "en": "empató"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el alargue, Dani Alves tiró el centro… y Messi la empujó con el pecho.",
+   "emocion": 0.9,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "kicker": "alargue",
+    "palabras": [
+     {
+      "texto": "CON EL",
+      "en": "empujó"
+     },
+     {
+      "texto": "*PECHO*",
+      "en": "pecho"
+     }
+    ],
+    "destello": false
+   }
+  },
+  {
+   "say": "Barcelona dos, Estudiantes uno. Fue el sexto título del Barcelona ese año.",
+   "sub": "Barcelona 2, Estudiantes 1. Fue el sexto título del Barcelona ese año.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "el festejo ajeno",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Barca_players_celebration.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barca_players_celebration.jpg",
+     "credito": "Wael Mogherbi / Wikimedia Commons",
+     "licencia": "CC BY-SA 3.0",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Abu Dabi, 19/12/2009"
+    },
+    "palabras": [
+     {
+      "texto": "*2 A 1*",
+      "en": "dos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Al Pincha le faltó un minuto. ¿Vos viste esa final? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "reloj",
+     "minuto": 89
+    },
+    "titulo": [
+     {
+      "texto": "¿VOS VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*ESA FINAL?*",
+      "en": "final"
+     }
+    ]
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Estudiantes estuvo a un minuto de ser campeón del mundo #shorts",
+  "descripcion": "19 de diciembre de 2009, Abu Dabi: final del Mundial de Clubes. Estudiantes de La Plata, campeón de la Copa Libertadores, con Juan Sebastián Verón de capitán y Alejandro Sabella como técnico, contra el Barcelona de Guardiola y Messi. Mauro Boselli hizo el 1 a 0 de cabeza a los 37 minutos y el Pincha lo sostuvo hasta el minuto 89, cuando Pedro empató de cabeza. En el alargue, tras un centro de Dani Alves, Messi la empujó con el pecho: Barcelona 2, Estudiantes 1, y el sexto título del Barcelona en 2009. ¿Vos viste esa final? Fotos: Wael Mogherbi (CC BY-SA 3.0), vía Wikimedia Commons.",
+  "hashtags": [
+   "estudiantes",
+   "estudiantesdelaplata",
+   "mundialdeclubes",
+   "veron",
+   "futbolargentino",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}
