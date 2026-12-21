@@ -1,0 +1,296 @@
+{
+ "titulo": "El básquet nació con dos canastos de duraznos",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Naismith": "Néismit",
+   "Springfield": "Spríngfild",
+   "Chase": "Chéis"
+  }
+ },
+ "fuentes": [
+  "https://www.history.com/this-day-in-history/december-21/basketball-invention-james-naismith",
+  "https://www.history.com/news/how-a-canadian-invented-basketball",
+  "https://www.fiba.basketball/en/news/basketballs-first-game-was-125-years-ago-today",
+  "https://www.massmoments.org/moment-details/first-game-of-basketball-played-in-springfield.html",
+  "https://basketballplayers.omeka.net/exhibits/show/william-r--chase/the-first-game",
+  "https://en.wikipedia.org/wiki/The_First_Team"
+ ],
+ "lineas": [
+  {
+   "say": "El básquet nació con canastos de duraznos.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "hace 135 años",
+    "palabras": [
+     {
+      "texto": "CANASTOS",
+      "en": "canastos"
+     },
+     {
+      "texto": "DE *DURAZNOS*",
+      "en": "duraznos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintiuno de diciembre de mil ochocientos noventa y uno. Springfield, Estados Unidos.",
+   "sub": "21 de diciembre de 1891. Springfield, Estados Unidos.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "un día como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 21,
+     "mes": "DICIEMBRE",
+     "anio": 1891,
+     "en": "Veintiuno"
+    },
+    "objeto2": {
+     "tipo": "postal",
+     "texto": "Springfield",
+     "lugar": "Massachusetts, EE.UU.",
+     "colores": [
+      "#1F5F8B",
+      "#F2D49B"
+     ],
+     "en": "Springfield"
+    },
+    "palabras": [
+     {
+      "texto": "*1891*",
+      "en": "noventa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En una escuela de la Asociación Cristiana de Jóvenes, los alumnos se aburrían, encerrados por el invierno.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "el problema",
+    "palabras": [
+     {
+      "texto": "ABURRIDOS",
+      "en": "aburrían"
+     },
+     {
+      "texto": "Y *ENCERRADOS*",
+      "en": "encerrados"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su profesor, un canadiense llamado James Naismith, tuvo que inventarles un juego bajo techo.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "el inventor",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dr._James_Naismith.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Dr._James_Naismith.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "James Naismith, con pelota y canasto"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.54,
+     "y": 0.22,
+     "w": 0.32,
+     "h": 0.28,
+     "texto": "el canasto",
+     "en": "juego"
+    },
+    "palabras": [
+     {
+      "texto": "*NAISMITH*",
+      "en": "Naismith"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pidió dos cajas para usar de arco. Le consiguieron dos canastos de duraznos.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "el arco",
+    "palabras": [
+     {
+      "texto": "DOS CAJAS",
+      "en": "cajas",
+      "tachar_en": "consiguieron"
+     },
+     {
+      "texto": "DOS *CANASTOS*",
+      "en": "canastos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Los clavó en la baranda del balcón del gimnasio, a unos tres metros de altura.",
+   "sub": "Los clavó en la baranda del balcón del gimnasio, a unos 3 metros de altura.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "el gimnasio",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Springfield_college_gymnasium_c_1887.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Springfield_college_gymnasium_c_1887.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "El gimnasio, hacia 1887"
+    },
+    "marca": {
+     "forma": "subrayado",
+     "x": 0.02,
+     "y": 0.27,
+     "w": 0.96,
+     "h": 0.06,
+     "texto": "la baranda",
+     "en": "baranda"
+    },
+    "palabras": [
+     {
+      "texto": "*3 METROS*",
+      "en": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dieciocho alumnos, nueve contra nueve, y una pelota de fútbol.",
+   "sub": "18 alumnos, 9 contra 9, y una pelota de fútbol.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "izquierda",
+    "etiqueta": "el primer partido",
+    "items": [
+     {
+      "texto": "18 alumnos",
+      "en": "Dieciocho"
+     },
+     {
+      "texto": "9 contra 9",
+      "en": "nueve"
+     },
+     {
+      "texto": "pelota de *fútbol*",
+      "en": "pelota"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Terminó uno a cero. El único tanto lo hizo William Chase.",
+   "sub": "Terminó 1 a 0. El único tanto lo hizo William Chase.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "zoom",
+    "kicker": "William Chase",
+    "palabras": [
+     {
+      "texto": "*1 A 0*",
+      "en": "uno"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y como el canasto tenía fondo, cada vez que entraba había que sacar la pelota desde arriba.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "el primer equipo",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/FirstTeam1892.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:FirstTeam1892.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "El primer equipo, 1892"
+    },
+    "palabras": [
+     {
+      "texto": "CON *FONDO*",
+      "en": "fondo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hoy lo juegan en todo el mundo. ¿Vos jugaste al básquet? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿VOS JUGASTE",
+      "en": "jugaste"
+     },
+     {
+      "texto": "*AL BÁSQUET?*",
+      "en": "básquet"
+     }
+    ]
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El básquet nació con dos canastos de duraznos #shorts",
+  "descripcion": "21 de diciembre de 1891, hace 135 años: en la escuela de la YMCA de Springfield (Estados Unidos), el profesor canadiense James Naismith estrenó el juego que había inventado para sus alumnos, aburridos y encerrados por el invierno. Pidió dos cajas y le consiguieron dos canastos de duraznos, que clavó en la baranda del balcón del gimnasio, a unos 3 metros. Jugaron 18 alumnos, nueve contra nueve, con una pelota de fútbol. Terminó 1 a 0, con el único tanto de William Chase. ¿Vos jugaste al básquet? Fotos: autores desconocidos (dominio público), vía Wikimedia Commons.",
+  "hashtags": [
+   "basquet",
+   "basketball",
+   "naismith",
+   "historia",
+   "undiacomohoy",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
