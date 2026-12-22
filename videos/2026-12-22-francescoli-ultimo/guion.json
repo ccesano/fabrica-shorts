@@ -1,0 +1,298 @@
+{
+ "titulo": "El último partido de Francescoli valió un campeonato",
+ "paleta": "banda",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Francescoli": "Franchéscoli"
+  }
+ },
+ "fuentes": [
+  "https://lapaginamillonaria.com/riverplate/Se-cumplen-23-anos-del-ultimo-tricampeonato-de-River-en-el-futbol-argentino-y-del-retiro-de-Enzo-Francescoli-20201221-0016.html",
+  "https://trivela.com.br/america-do-sul/argentina/no-adeus-de-francescoli-o-river-plate-assinalava-sua-hegemonia-com-o-tri-argentino/",
+  "https://www.elgrafico.com.ar/articulo/memoria-emotiva/34439/1997-%C2%A1river-tricampeon!",
+  "https://vavel.com/ar/futbol-argentino/2014/12/21/riverplate/428541.html",
+  "https://www.elgrafico.com.ar/articulo/hemeroteca/61759/el-dia-que-francescoli-anuncio-su-retiro",
+  "https://lapaginamillonaria.com/riverplate/Un-dia-como-hoy-el-Principe-le-decia-adios-al-futbol-20150218-0004.html",
+  "https://commons.wikimedia.org/wiki/File:Enzo_Francescoli_1984.jpg",
+  "https://commons.wikimedia.org/wiki/File:Estadio_V%C3%A9lez_Sarsfield.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Su último partido valió un campeonato.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "el Príncipe",
+    "palabras": [
+     {
+      "texto": "SU ÚLTIMO",
+      "en": "último"
+     },
+     {
+      "texto": "PARTIDO",
+      "en": "partido"
+     },
+     {
+      "texto": "*UN TÍTULO*",
+      "en": "campeonato"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintiuno de diciembre de mil novecientos noventa y siete. Cancha de Vélez.",
+   "sub": "21 de diciembre de 1997. Cancha de Vélez.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Buenos Aires",
+    "palabras": [
+     {
+      "texto": "21/12/1997",
+      "en": "Veintiuno"
+     },
+     {
+      "texto": "*VÉLEZ*",
+      "en": "Vélez"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Enzo Francescoli, el Príncipe uruguayo, tenía treinta y seis años y jugaba en River.",
+   "sub": "Enzo Francescoli, el Príncipe uruguayo, tenía 36 años y jugaba en River.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Enzo Francescoli",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Enzo_Francescoli_1984.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Enzo_Francescoli_1984.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Francescoli en River, 1984"
+    },
+    "marca": {
+     "forma": "flecha",
+     "x": 0.42,
+     "y": 0.1,
+     "w": 0.16,
+     "h": 0.55,
+     "texto": "el Príncipe",
+     "en": "Príncipe"
+    },
+    "palabras": [
+     {
+      "texto": "*36 AÑOS*",
+      "en": "treinta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "River iba por el tricampeonato: ya había ganado el Apertura noventa y seis y el Clausura noventa y siete.",
+   "sub": "River iba por el tricampeonato: ya había ganado el Apertura 96 y el Clausura 97.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "River, tres seguidos",
+    "numerada": true,
+    "items": [
+     {
+      "texto": "APERTURA 96",
+      "en": "Apertura"
+     },
+     {
+      "texto": "CLAUSURA 97",
+      "en": "Clausura"
+     },
+     {
+      "texto": "¿APERTURA 97?",
+      "en": "siete."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Esa tarde jugaba contra Argentinos Juniors, que hacía de local en la cancha de Vélez.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "una cancha prestada",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Estadio_V%C3%A9lez_Sarsfield.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_V%C3%A9lez_Sarsfield.jpg",
+     "credito": "Furnarius / Wikimedia Commons",
+     "licencia": "CC BY-SA 4.0",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Estadio José Amalfitani (foto de 2023)"
+    },
+    "palabras": [
+     {
+      "texto": "*ARGENTINOS*",
+      "en": "Argentinos"
+     }
+    ],
+    "sello": "LOCAL",
+    "sello_en": "local"
+   }
+  },
+  {
+   "say": "Salas hizo el uno a cero. Pero Argentinos lo empató.",
+   "sub": "Salas hizo el 1 a 0. Pero Argentinos lo empató.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "el resultado",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "RIVER",
+       1
+      ],
+      [
+       "ARGENTINOS",
+       1
+      ]
+     ],
+     "en": "empató"
+    },
+    "objeto2": {
+     "tipo": "pelota",
+     "en": "Salas"
+    },
+    "palabras": [
+     {
+      "texto": "*1 A 1*",
+      "en": "empató"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Alcanzó. River terminó con cuarenta y cinco puntos. Boca, con cuarenta y cuatro.",
+   "sub": "Alcanzó. River terminó con 45 puntos. Boca, con 44.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "corte",
+    "numero": 45,
+    "etiqueta": "puntos de River",
+    "palabra": "BOCA: 44",
+    "en": "cuarenta"
+   }
+  },
+  {
+   "say": "River fue tricampeón. Y fue el último partido oficial del Príncipe.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "izquierda",
+    "kicker": "Apertura 1997",
+    "palabras": [
+     {
+      "texto": "*TRICAMPEÓN*",
+      "en": "tricampeón"
+     },
+     {
+      "texto": "EL ÚLTIMO",
+      "en": "último"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dos meses después, en febrero de mil novecientos noventa y ocho, anunció su retiro.",
+   "sub": "Dos meses después, en febrero de 1998, anunció su retiro.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "febrero de 1998",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "18 de febrero de 1998",
+     "titular": "FRANCESCOLI SE RETIRA",
+     "en": "anunció"
+    },
+    "palabras": [
+     {
+      "texto": "*ADIÓS*",
+      "en": "retiro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Lo viste jugar al Príncipe? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#ffffff",
+     "color": "#d50000",
+     "estilo": "banda",
+     "nombre": "ENZO"
+    },
+    "titulo": [
+     {
+      "texto": "¿LO VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*JUGAR?*",
+      "en": "jugar"
+     }
+    ]
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El último partido de Francescoli valió un campeonato #shorts",
+  "descripcion": "21 de diciembre de 1997, cancha de Vélez: Argentinos Juniors, de local, contra River en la última fecha del Apertura 97. River, de Ramón Díaz, ya había ganado el Apertura 96 y el Clausura 97. Marcelo Salas hizo el 1 a 0 y Argentinos lo empató: 1 a 1. River terminó con 45 puntos, uno más que Boca, y fue tricampeón. Fue el último partido oficial de Enzo Francescoli, que a los 36 años anunció su retiro el 18 de febrero de 1998. ¿Vos lo viste jugar? Fotos: autor desconocido (dominio público) y Furnarius (CC BY-SA 4.0), vía Wikimedia Commons.",
+  "hashtags": [
+   "francescoli",
+   "riverplate",
+   "elprincipe",
+   "tricampeon",
+   "futbolargentino",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

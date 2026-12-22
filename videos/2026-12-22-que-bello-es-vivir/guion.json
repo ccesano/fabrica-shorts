@@ -1,0 +1,277 @@
+{
+ "titulo": "«¡Qué bello es vivir!» fue un fracaso y la salvó un trámite olvidado",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ninguno",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Capra": "Cápra",
+   "James Stewart": "Yeims Estúart"
+  }
+ },
+ "fuentes": [
+  "https://blogs.loc.gov/copyright/2017/12/its-a-wonderful-life/",
+  "https://blogs.loc.gov/loc/2022/12/how-its-a-wonderful-life-almost-never-happened/",
+  "https://www.mentalfloss.com/article/90135/how-its-wonderful-life-went-box-office-dud-accidental-christmas-tradition",
+  "https://www.arts.gov/stories/blog/2022/seven-things-you-might-not-know-about-its-wonderful-life",
+  "https://www.lanacion.com.ar/espectaculos/cine/que-bello-es-vivir-el-gran-clasico-del-cine-navideno-de-todos-los-tiempos-nid22122021/",
+  "https://www.historytoday.com/archive/months-past/premiere-christmas-classic",
+  "https://commons.wikimedia.org/wiki/File:It%27s_a_Wonderful_Life_(1946_poster).jpeg",
+  "https://commons.wikimedia.org/wiki/File:Wonderfullife_trailer_1.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Esta película fue un fracaso.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Navidad, 1946",
+    "palabras": [
+     {
+      "texto": "FUE UN",
+      "en": "fue"
+     },
+     {
+      "texto": "*FRACASO*",
+      "en": "fracaso"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se llama «¡Qué bello es vivir!». La dirigió Frank Capra y la protagonizó James Stewart.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "el afiche original",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/It%27s_a_Wonderful_Life_%281946_poster%29.jpeg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:It%27s_a_Wonderful_Life_(1946_poster).jpeg",
+     "credito": "RKO Radio Pictures / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Afiche, 1946"
+    },
+    "lupa": {
+     "x": 0.72,
+     "y": 0.73,
+     "z": 0.3,
+     "en": "Stewart"
+    },
+    "palabras": [
+     {
+      "texto": "*CAPRA*",
+      "en": "Capra"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Salió de un cuento que nadie quiso publicar. Su autor lo imprimió y lo regaló para Navidad.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "el cuento, 1943",
+    "objeto": {
+     "tipo": "postal",
+     "texto": "The Greatest Gift",
+     "lugar": "Navidad de 1943",
+     "colores": [
+      "#1b5e20",
+      "#b71c1c"
+     ],
+     "en": "Navidad."
+    },
+    "palabras": [
+     {
+      "texto": "*200* COPIAS",
+      "en": "imprimió"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se estrenó el veinte de diciembre de mil novecientos cuarenta y seis, en Nueva York.",
+   "sub": "Se estrenó el 20 de diciembre de 1946, en Nueva York.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "el estreno",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 20,
+     "mes": "DICIEMBRE",
+     "anio": 1946,
+     "en": "veinte"
+    },
+    "palabras": [
+     {
+      "texto": "*NUEVA YORK*",
+      "en": "Nueva"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero el público no fue. Perdió más de medio millón de dólares.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "derecha",
+    "numero": 500000,
+    "prefijo": "US$ ",
+    "etiqueta": "perdió más de",
+    "palabra": "EN ROJO",
+    "en": "medio"
+   }
+  },
+  {
+   "say": "Tuvo cinco nominaciones al Óscar. No ganó ninguna.",
+   "sub": "Tuvo 5 nominaciones al Óscar. No ganó ninguna.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "los premios",
+    "palabras": [
+     {
+      "texto": "5 NOMINACIONES",
+      "en": "cinco"
+     },
+     {
+      "texto": "*ÓSCAR*",
+      "en": "Óscar",
+      "tachar_en": "ninguna"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero en mil novecientos setenta y cuatro pasó algo: nadie renovó sus derechos de autor.",
+   "sub": "Pero en 1974 pasó algo: nadie renovó sus derechos de autor.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "un trámite olvidado",
+    "palabras": [
+     {
+      "texto": "1974",
+      "en": "setenta"
+     },
+     {
+      "texto": "*SIN DUEÑO*",
+      "en": "nadie"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Los canales podían pasarla gratis. Y la pasaron cada Navidad.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "cada diciembre",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "¡QUÉ BELLO ES VIVIR!",
+     "en": "canales"
+    },
+    "palabras": [
+     {
+      "texto": "*GRATIS*",
+      "en": "gratis"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con los años, el fracaso se volvió un clásico de las fiestas.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "James Stewart, 1946",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Wonderfullife_trailer_1.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Wonderfullife_trailer_1.jpg",
+     "credito": "Tráiler de la película (1946) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Escena del tráiler, 1946"
+    },
+    "palabras": [
+     {
+      "texto": "*UN CLÁSICO*",
+      "en": "clásico"
+     }
+    ],
+    "sello": "NAVIDAD",
+    "sello_en": "fiestas"
+   }
+  },
+  {
+   "say": "¿Vos la mirás cada Navidad? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "FIN"
+    },
+    "titulo": [
+     {
+      "texto": "¿LA MIRÁS",
+      "en": "mirás"
+     },
+     {
+      "texto": "*CADA NAVIDAD?*",
+      "en": "Navidad"
+     }
+    ]
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "«¡Qué bello es vivir!» fue un fracaso y la salvó un trámite olvidado #shorts",
+  "descripcion": "«¡Qué bello es vivir!» (It's a Wonderful Life), de Frank Capra y con James Stewart, se estrenó el 20 de diciembre de 1946 en Nueva York. Nació de «The Greatest Gift», un cuento de Philip Van Doren Stern que ninguna editorial quiso: él imprimió unas 200 copias y las regaló para la Navidad de 1943. La película fue un fracaso de taquilla, perdió unos 525.000 dólares según la Biblioteca del Congreso de EE. UU. y no ganó ninguna de sus 5 nominaciones al Óscar. En 1974 nadie renovó sus derechos de autor: quedó en dominio público, durante casi 20 años los canales la pasaron gratis cada Navidad y así se volvió un clásico de las fiestas. ¿Vos la mirás cada Navidad? Imágenes: afiche y tráiler de 1946 (dominio público), vía Wikimedia Commons.",
+  "hashtags": [
+   "quebelloesvivir",
+   "itsawonderfullife",
+   "navidad",
+   "cineclasico",
+   "jamesstewart",
+   "historiasreales",
+   "shorts"
+  ],
+  "categoria_youtube": "24"
+ }
+}
