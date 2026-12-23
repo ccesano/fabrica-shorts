@@ -1,0 +1,302 @@
+{
+ "titulo": "El Papá Noel de los renos salió de un poema sin firma",
+ "paleta": "diario",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.history.com/this-day-in-history/december-23/a-visit-from-st-nicholas-poem-first-published",
+  "https://www.ebsco.com/research-starters/history/visit-saint-nicholas-published",
+  "https://clements.umich.edu/twas-the-night-before-christmas/",
+  "https://merrycoz.org/moore/1823Troy.xhtml",
+  "https://commons.wikimedia.org/wiki/File:A_Visit_From_St_Nicholas_-_Troy_Sentinel_(cropped).png",
+  "https://commons.wikimedia.org/wiki/File:1864_VisitFromStNicholas_Prang.png",
+  "https://commons.wikimedia.org/wiki/File:The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore_crop.png",
+  "https://magazine.columbia.edu/article/story-behind-most-famous-christmas-poem-all"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Troy Sentinel": "Trói Séntinel",
+   "Troy": "Trói",
+   "Clement Clarke Moore": "Clément Clark Mur",
+   "Moore": "Mur",
+   "Henry Livingston": "Jénri Lívingston",
+   "Dunder": "Dúnder",
+   "Blixem": "Blíksem"
+  }
+ },
+ "lineas": [
+  {
+   "say": "El Papá Noel de los renos salió de un poema.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Navidad",
+    "palabras": [
+     {
+      "texto": "PAPÁ NOEL",
+      "en": "Papá"
+     },
+     {
+      "texto": "SALIÓ DE UN",
+      "en": "salió"
+     },
+     {
+      "texto": "*POEMA*",
+      "en": "poema"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintitrés de diciembre de mil ochocientos veintitrés. Troy, Nueva York.",
+   "sub": "23 de diciembre de 1823. Troy, Nueva York.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "kicker": "hace 203 años",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "23/12/1823",
+      "en": "Veintitrés"
+     },
+     {
+      "texto": "*TROY*",
+      "en": "Troy"
+     },
+     {
+      "texto": "NUEVA YORK",
+      "en": "Nueva"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un diario, el Troy Sentinel, publica un poema sin firma: «Una visita de San Nicolás».",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "un poema sin firma",
+    "transicion": "arriba",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "The Troy Sentinel · 1823",
+     "titular": "UNA VISITA DE SAN NICOLÁS",
+     "en": "diario"
+    },
+    "sello": "ANÓNIMO",
+    "sello_en": "firma"
+   }
+  },
+  {
+   "say": "Hasta entonces, a San Nicolás se lo conocía como un santo: un obispo de hace siglos.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "antes",
+    "transicion": "zoom",
+    "palabras": [
+     {
+      "texto": "UN *SANTO*",
+      "en": "santo"
+     },
+     {
+      "texto": "OBISPO",
+      "en": "obispo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El poema lo hizo gordito y alegre, con una panza que temblaba cuando se reía.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "un San Nicolás alegre",
+    "transicion": "izquierda",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/1864_VisitFromStNicholas_Prang.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:1864_VisitFromStNicholas_Prang.png",
+     "credito": "L. Prang & Co. / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Edición ilustrada de 1864"
+    },
+    "palabras": [
+     {
+      "texto": "*GORDITO*",
+      "en": "gordito"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Le dio un trineo chiquito, lo hizo bajar por la chimenea y llegar la noche antes de Navidad.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "etiqueta": "lo que hizo famoso el poema",
+    "transicion": "derecha",
+    "items": [
+     {
+      "texto": "UN TRINEO",
+      "en": "trineo"
+     },
+     {
+      "texto": "LA CHIMENEA",
+      "en": "chimenea"
+     },
+     {
+      "texto": "NOCHEBUENA",
+      "en": "noche"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y lo hizo volar con ocho renos. Hasta les puso nombre: dos se llamaban Dunder y Blixem.",
+   "sub": "Y lo hizo volar con 8 renos. Hasta les puso nombre: dos se llamaban Dunder y Blixem.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el diario original",
+    "transicion": "zoom",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:A_Visit_From_St_Nicholas_-_Troy_Sentinel_(cropped).png",
+     "credito": "The Troy Sentinel, 1823 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Troy Sentinel, 23/12/1823"
+    },
+    "marca": {
+     "forma": "subrayado",
+     "x": 0.53,
+     "y": 0.2,
+     "w": 0.44,
+     "h": 0.05,
+     "texto": "8 renos",
+     "en": "ocho"
+    },
+    "palabras": [
+     {
+      "texto": "*8 RENOS*",
+      "en": "renos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Y el autor? Recién en mil ochocientos treinta y siete apareció un nombre: Clement Clarke Moore.",
+   "sub": "¿Y el autor? Recién en 1837 apareció un nombre: Clement Clarke Moore.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "Clement Clarke Moore",
+    "transicion": "corte",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore_crop.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore_crop.png",
+     "credito": "Grabado de J. W. Evans / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Clement C. Moore (grabado)"
+    },
+    "palabras": [
+     {
+      "texto": "*1837*",
+      "en": "treinta"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero en el año dos mil, un profesor dijo que el autor era otro: Henry Livingston.",
+   "sub": "Pero en el año 2000, un profesor dijo que el autor era otro: Henry Livingston.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "todavía se discute",
+    "destello": true,
+    "transicion": "izquierda",
+    "palabras": [
+     {
+      "texto": "¿MOORE",
+      "en": "autor"
+     },
+     {
+      "texto": "O *LIVINGSTON?*",
+      "en": "Livingston"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Cómo era Papá Noel cuando eras chico? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿CÓMO ERA",
+      "en": "Cómo"
+     },
+     {
+      "texto": "*TU PAPÁ NOEL?*",
+      "en": "chico"
+     }
+    ],
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Feliz Navidad",
+     "lugar": "Troy, 1823",
+     "colores": [
+      "#b71c1c",
+      "#1b5e20"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El Papá Noel de los renos salió de un poema sin firma #shorts",
+  "descripcion": "El 23 de diciembre de 1823, el diario Troy Sentinel, de Troy (Nueva York), publicó sin firma «A Visit from St. Nicholas» («Una visita de San Nicolás», hoy conocido como «La noche antes de Navidad»). Hasta entonces a San Nicolás se lo conocía sobre todo como un santo obispo; el poema lo volvió un personaje gordito y alegre, con un trineo chiquito, ocho renos con nombre (en el original, dos se llamaban Dunder y Blixem) y la bajada por la chimenea en Nochebuena. El nombre de Clement Clarke Moore apareció como autor en 1837 y él lo incluyó en su libro de poemas de 1844. En el año 2000, el profesor Don Foster sostuvo que el autor era Henry Livingston Jr., y la discusión sigue. ¿Cómo era Papá Noel cuando eras chico? Imágenes: Troy Sentinel (1823), L. Prang & Co. (1864) y grabado de J. W. Evans (dominio público), vía Wikimedia Commons.",
+  "hashtags": [
+   "papanoel",
+   "navidad",
+   "nochebuena",
+   "historiasreales",
+   "curiosidades",
+   "santaclaus",
+   "shorts"
+  ],
+  "categoria_youtube": "24"
+ }
+}

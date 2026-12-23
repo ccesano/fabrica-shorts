@@ -1,0 +1,308 @@
+{
+ "titulo": "Unión perdió una final sin perder",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/1979_Campeonato_Nacional_finals",
+  "https://www.ellitoral.com/actualidad-tatengue/minuto-separado-gloria_0_qBeRnfoUV5.html",
+  "https://www.ellitoral.com/actualidad-tatengue/navidad-union-sono-gloria-pudo_0_GrAbLT9EmR.html",
+  "https://lapaginamillonaria.com/riverplate/River-bicampeon-1979-20091223-0010.html",
+  "https://www.elgrafico.com.ar/articulo/primera-division/92548/todos-los-mano-a-mano-que-jugaron-river-y-union",
+  "https://commons.wikimedia.org/wiki/File:Fillol_labruna_linea_cal.jpg",
+  "https://commons.wikimedia.org/wiki/File:Beto_alonso_retouched.jpg"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Mazzoni": "Matsóni"
+  }
+ },
+ "lineas": [
+  {
+   "say": "Unión perdió una final sin perder.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Nacional 1979",
+    "palabras": [
+     {
+      "texto": "PERDIÓ",
+      "en": "perdió"
+     },
+     {
+      "texto": "UNA FINAL",
+      "en": "final"
+     },
+     {
+      "texto": "*SIN PERDER*",
+      "en": "sin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diciembre de mil novecientos setenta y nueve. Final del Nacional: Unión de Santa Fe contra River.",
+   "sub": "Diciembre de 1979. Final del Nacional: Unión de Santa Fe contra River.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "la final del Nacional",
+    "transicion": "corte",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "FINAL NACIONAL 1979",
+     "nombre": "UNIÓN vs RIVER",
+     "campos": {
+      "IDA": "19/12 · SANTA FE",
+      "VUELTA": "23/12 · MONUMENTAL"
+     },
+     "talon": "FINAL",
+     "en": "Final"
+    },
+    "palabras": [
+     {
+      "texto": "*UNIÓN*",
+      "en": "Unión"
+     }
+    ]
+   }
+  },
+  {
+   "say": "River tenía a Labruna de técnico y figuras como Fillol, Passarella y el Beto Alonso.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el River de Labruna",
+    "transicion": "izquierda",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Fillol_labruna_linea_cal.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Fillol_labruna_linea_cal.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Fillol y Labruna en River, 1975"
+    },
+    "palabras": [
+     {
+      "texto": "*LABRUNA*",
+      "en": "Labruna"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La ida fue en Santa Fe. En el segundo tiempo, Mazzoni hizo el gol de tiro libre.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "la ida, en Santa Fe",
+    "transicion": "arriba",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "UNIÓN",
+       1
+      ],
+      [
+       "RIVER",
+       0
+      ]
+     ],
+     "en": "gol"
+    },
+    "objeto2": {
+     "tipo": "pelota",
+     "en": "tiro"
+    },
+    "palabras": [
+     {
+      "texto": "*TIRO LIBRE*",
+      "en": "tiro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Unión ya festejaba. Pero sobre la hora apareció el Beto Alonso y lo empató.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el Beto Alonso",
+    "transicion": "zoom",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Beto_alonso_retouched.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Beto_alonso_retouched.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Norberto Alonso en River, 1972"
+    },
+    "lupa": {
+     "x": 0.4,
+     "y": 0.24,
+     "z": 0.3,
+     "en": "Alonso"
+    },
+    "palabras": [
+     {
+      "texto": "*SOBRE LA HORA*",
+      "en": "hora"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Uno a uno. Y si la serie terminaba igualada, desempataba el gol de visitante.",
+   "sub": "1 a 1. Y si la serie terminaba igualada, desempataba el gol de visitante.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "la regla",
+    "transicion": "derecha",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "UNIÓN",
+       1
+      ],
+      [
+       "RIVER",
+       1
+      ]
+     ],
+     "en": "Uno"
+    },
+    "palabras": [
+     {
+      "texto": "*DE VISITANTE*",
+      "en": "visitante"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cuatro días después, el veintitrés de diciembre, la vuelta en el Monumental.",
+   "sub": "Cuatro días después, el 23 de diciembre, la vuelta en el Monumental.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "la vuelta",
+    "transicion": "rasgado",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 23,
+     "mes": "DICIEMBRE",
+     "anio": 1979,
+     "en": "veintitrés"
+    },
+    "palabras": [
+     {
+      "texto": "*MONUMENTAL*",
+      "en": "Monumental"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Unión aguantó: cero a cero. No perdió ninguno de los dos partidos.",
+   "sub": "Unión aguantó: 0 a 0. No perdió ninguno de los dos partidos.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "la vuelta",
+    "palabras": [
+     {
+      "texto": "0 A 0",
+      "en": "cero"
+     },
+     {
+      "texto": "*PERDIÓ*",
+      "en": "perdió",
+      "tachar_en": "partidos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero por aquel gol de Alonso en Santa Fe, el campeón fue River.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "por el gol de visitante",
+    "destello": true,
+    "palabras": [
+     {
+      "texto": "RIVER",
+      "en": "River"
+     },
+     {
+      "texto": "*CAMPEÓN*",
+      "en": "campeón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Te acordás de esa final? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿TE ACORDÁS",
+      "en": "acordás"
+     },
+     {
+      "texto": "*DE ESA FINAL?*",
+      "en": "final"
+     }
+    ],
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#ffffff",
+     "color": "#d50000",
+     "estilo": "rayas",
+     "nombre": "UNIÓN"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Unión perdió una final sin perder #shorts",
+  "descripcion": "Final del Nacional 1979. Ida, 19 de diciembre en Santa Fe: Mazzoni puso el 1 a 0 de tiro libre en el segundo tiempo y sobre la hora el Beto Alonso empató para River. Vuelta, 23 de diciembre en el Monumental: 0 a 0. Unión no perdió ninguno de los dos partidos, pero el gol de visitante desempataba y el River de Ángel Labruna fue campeón. ¿Te acordás de esa final? Fotos: autor desconocido (dominio público), vía Wikimedia Commons.",
+  "hashtags": [
+   "union",
+   "riverplate",
+   "nacional1979",
+   "betoalonso",
+   "futbolargentino",
+   "historiasdelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}
