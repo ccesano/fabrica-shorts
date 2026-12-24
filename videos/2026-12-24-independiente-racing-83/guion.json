@@ -1,0 +1,295 @@
+{
+ "titulo": "Un clásico dio un campeón y un descendido",
+ "paleta": "banda",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.tiempoar.com.ar/ta_article/letras-rojas-el-dia-en-que-independiente-salio-campeon-y-racing-se-despidio-de-la-a/amp/",
+  "https://espndeportes.espn.com/futbol/argentina/nota/_/id/11900275/independiente-vs-racing-clasico-partidos-goles-historicos-recuerdo",
+  "https://espndeportes.espn.com/futbol/argentina/nota/_/id/13021313/independiente-y-un-festejo-doble-campeon-contra-un-racing-descendido",
+  "https://www.pagina12.com.ar/diario/suplementos/libero/9-1186-2003-12-22.html",
+  "https://www.goal.com/es/noticias/a-30-a%C3%B1os-del-descenso-de-racing/blt5852f55c708e1c3c",
+  "https://www.historical-lineups.com/wp-content/uploads/2019/11/1983.pdf",
+  "https://commons.wikimedia.org/wiki/File:Independiente_vs_racing_1983.jpg",
+  "https://commons.wikimedia.org/wiki/File:Giusti_festejo_vs_racing.jpg",
+  "https://commons.wikimedia.org/wiki/File:Pastoriza_independiente.jpg",
+  "https://rsssf.org/tablesa/arg83.html",
+  "https://elgrafico.com.ar/articulo/%C2%A1habla-memoria!/35084/historia-del-futbol-argentino-por-juvenal-capitulo-xix-%281981-%E2%80%93-1985%29"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Giusti": "Yústi",
+   "Trossero": "Trosséro"
+  }
+ },
+ "lineas": [
+  {
+   "say": "Un clásico dio un campeón y un descendido.",
+   "emocion": 0.88,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "destello": false,
+    "kicker": "Avellaneda, 1983",
+    "palabras": [
+     {
+      "texto": "UN CLÁSICO",
+      "en": "clásico"
+     },
+     {
+      "texto": "*UN CAMPEÓN*",
+      "en": "campeón"
+     },
+     {
+      "texto": "UN DESCENDIDO",
+      "en": "descendido"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintidós de diciembre de mil novecientos ochenta y tres. Última fecha del Metropolitano.",
+   "sub": "22 de diciembre de 1983. Última fecha del Metropolitano.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Metropolitano",
+    "palabras": [
+     {
+      "texto": "22 DE DICIEMBRE",
+      "en": "Veintidós"
+     },
+     {
+      "texto": "DE *1983*",
+      "en": "ochenta"
+     },
+     {
+      "texto": "ÚLTIMA FECHA",
+      "en": "Última"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Independiente recibía a Racing. Uno jugaba por el título. El otro, casi condenado a la B.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el Rojo, ese día",
+    "transicion": "izquierda",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Independiente_vs_racing_1983.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Independiente_vs_racing_1983.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Independiente antes del clásico, 1983"
+    },
+    "palabras": [
+     {
+      "texto": "*TÍTULO*",
+      "en": "título"
+     },
+     {
+      "texto": "CASI EN LA B",
+      "en": "condenado"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El técnico del Rojo, el Pato Pastoriza, ya lo había anunciado.",
+   "emocion": 0.5,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el Pato Pastoriza",
+    "transicion": "arriba",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pastoriza_independiente.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Pastoriza_independiente.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Pastoriza, cuando jugaba en el Rojo"
+    },
+    "palabras": [
+     {
+      "texto": "*PASTORIZA*",
+      "en": "Pastoriza"
+     }
+    ]
+   }
+  },
+  {
+   "say": "«El jueves vamos a dar la vuelta olímpica en Avellaneda.»",
+   "emocion": 0.65,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "zoom",
+    "texto": "El jueves vamos a dar la *vuelta olímpica* en Avellaneda.",
+    "autor": "José «Pato» Pastoriza, técnico de Independiente"
+   }
+  },
+  {
+   "say": "Había más de cincuenta mil hinchas del Rojo. De Racing, unos quinientos.",
+   "sub": "Había más de 50.000 hinchas del Rojo. De Racing, unos 500.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "derecha",
+    "numero": 50000,
+    "prefijo": "+",
+    "etiqueta": "hinchas del Rojo",
+    "palabra": "DE RACING: 500",
+    "en": "cincuenta"
+   }
+  },
+  {
+   "say": "Goles de Giusti y Trossero. Dos a cero.",
+   "sub": "Goles de Giusti y Trossero. 2 a 0.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "22/12/1983",
+    "transicion": "izquierda",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "INDEPENDIENTE",
+       2
+      ],
+      [
+       "RACING",
+       0
+      ]
+     ],
+     "en": "Dos"
+    },
+    "palabras": [
+     {
+      "texto": "*GIUSTI*",
+      "en": "Giusti"
+     },
+     {
+      "texto": "TROSSERO",
+      "en": "Trossero"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El Gringo Giusti lo gritó así. Al final, Independiente fue campeón.",
+   "emocion": 0.8,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el gol del Gringo",
+    "transicion": "corte",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Giusti_festejo_vs_racing.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Giusti_festejo_vs_racing.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Giusti festeja su gol a Racing"
+    },
+    "palabras": [
+     {
+      "texto": "*CAMPEÓN*",
+      "en": "campeón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y Racing, que ya estaba casi condenado, esa tarde se despidió de la A por primera vez en su historia.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "arriba",
+    "kicker": "la misma tarde",
+    "partes": [
+     {
+      "palabra": "*CAMPEÓN*",
+      "objeto": {
+       "tipo": "camiseta",
+       "base": "#d50000",
+       "color": "#d50000",
+       "estilo": "lisa",
+       "nombre": "INDEPENDIENTE"
+      }
+     },
+     {
+      "palabra": "A LA B",
+      "objeto": {
+       "tipo": "camiseta",
+       "base": "#ffffff",
+       "color": "#6cace4",
+       "estilo": "rayas",
+       "nombre": "RACING"
+      }
+     }
+    ],
+    "destello": true
+   }
+  },
+  {
+   "say": "¿Vos estabas en Avellaneda esa tarde? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿VOS ESTABAS",
+      "en": "estabas"
+     },
+     {
+      "texto": "*ESA TARDE?*",
+      "en": "tarde"
+     }
+    ],
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El clásico que dio un campeón y un descendido 🔴⚪ #shorts",
+  "descripcion": "22 de diciembre de 1983, última fecha del Metropolitano: Independiente le ganó 2 a 0 a Racing con goles de Giusti y Trossero y salió campeón. Racing, que ya estaba casi condenado, se despidió de la A por primera vez en su historia. Más de 50.000 hinchas del Rojo y unos 500 de Racing en la cancha. ¿Vos estabas?",
+  "hashtags": [
+   "#Independiente",
+   "#Racing",
+   "#ClasicoDeAvellaneda",
+   "#FutbolArgentino",
+   "#Historia"
+  ],
+  "categoria_youtube": 17
+ }
+}

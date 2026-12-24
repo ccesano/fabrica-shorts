@@ -1,0 +1,266 @@
+{
+ "titulo": "El primer mensaje de texto decía «Feliz Navidad» y no se podía contestar",
+ "paleta": "neon",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ciudad",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+  "https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
+  "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+  "https://www.smithsonianmag.com/innovation/text-messaging-took-over-way-we-talk-180985964/",
+  "https://www.lanacion.com.ar/tecnologia/neil-papworth-antes-del-sms-no-me-interesaba-tener-celular-nid1534666",
+  "https://www.cbc.ca/news/science/text-message-anniversary-1.4430659",
+  "https://www.euronews.com/culture/2021/12/22/merry-christmas-world-s-first-sms-sells-for-107-000-at-nft-auction",
+  "https://www.geo.tv/latest/389026-merry-christmas-first-sms-sells-for-over-100000-euros-in-paris-auction",
+  "https://commons.wikimedia.org/wiki/File:Headshot_Neil-Papworth_blog_v01.jpg",
+  "https://engx.theiet.org/b/blogs/posts/how-a-christmas-greeting-changed-the-world"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Merry Christmas": "Méri Crísmas",
+   "Papworth": "Pápuorz",
+   "Vodafone": "Vódafon",
+   "Richard Jarvis": "Ríchard Yárvis",
+   "SMS": "ese eme ese"
+  }
+ },
+ "lineas": [
+  {
+   "say": "El primer SMS no se podía contestar.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Inglaterra, 1992",
+    "palabras": [
+     {
+      "texto": "EL PRIMER",
+      "en": "primer"
+     },
+     {
+      "texto": "*SMS*",
+      "en": "SMS"
+     },
+     {
+      "texto": "NO SE PODÍA",
+      "en": "podía"
+     },
+     {
+      "texto": "CONTESTAR",
+      "en": "contestar"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tres de diciembre de mil novecientos noventa y dos, en Inglaterra.",
+   "sub": "3 de diciembre de 1992, en Inglaterra.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "Newbury, Inglaterra",
+    "transicion": "zoom",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 3,
+     "mes": "DICIEMBRE",
+     "anio": 1992,
+     "en": "Tres"
+    },
+    "palabras": [
+     {
+      "texto": "*1992*",
+      "en": "noventa"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Neil Papworth, un ingeniero de veintidós años, trabajaba en el sistema de mensajes de Vodafone.",
+   "sub": "Neil Papworth, un ingeniero de 22 años, trabajaba en el sistema de mensajes de Vodafone.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "etiqueta": "el que lo mandó",
+    "transicion": "izquierda",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Headshot_Neil-Papworth_blog_v01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Headshot_Neil-Papworth_blog_v01.jpg",
+     "credito": "Neil Papworth (CC BY 2.5) / Wikimedia Commons",
+     "licencia": "CC BY 2.5",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Neil Papworth"
+    },
+    "lupa": {
+     "x": 0.5,
+     "y": 0.42,
+     "z": 0.3,
+     "en": "veintidós"
+    },
+    "palabras": [
+     {
+      "texto": "*22 AÑOS*",
+      "en": "veintidós"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Desde una computadora escribió dos palabras: «Merry Christmas». Feliz Navidad.",
+   "emocion": 0.6,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "kicker": "el mensaje",
+    "palabras": [
+     {
+      "texto": "MERRY",
+      "en": "Merry"
+     },
+     {
+      "texto": "CHRISTMAS",
+      "en": "Christmas"
+     },
+     {
+      "texto": "*FELIZ NAVIDAD*",
+      "en": "Feliz"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Quince caracteres, contando el espacio.",
+   "sub": "15 caracteres, contando el espacio.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 15,
+    "etiqueta": "caracteres",
+    "palabra": "CON EL ESPACIO",
+    "en": "Quince"
+   }
+  },
+  {
+   "say": "Lo recibió Richard Jarvis, un directivo de Vodafone que estaba en la fiesta de Navidad.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "etiqueta": "en la fiesta de Navidad",
+    "transicion": "derecha",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "MERRY CHRISTMAS",
+     "en": "recibió"
+    },
+    "palabras": [
+     {
+      "texto": "*JARVIS*",
+      "en": "Jarvis"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su celular, un Orbitel de más de dos kilos, solo podía recibir. No podía contestar con otro mensaje.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "Orbitel 901",
+    "palabras": [
+     {
+      "texto": "+ DE 2 KILOS",
+      "en": "kilos"
+     },
+     {
+      "texto": "SOLO RECIBÍA",
+      "en": "recibir"
+     },
+     {
+      "texto": "*CONTESTAR*",
+      "en": "No podía",
+      "tachar_en": "contestar"
+     }
+    ]
+   }
+  },
+  {
+   "say": "«No me compré un celular hasta mucho después del primer SMS», contó Papworth.",
+   "emocion": 0.6,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "zoom",
+    "texto": "No me compré un celular hasta *mucho después* del primer SMS.",
+    "autor": "Neil Papworth, a La Nación"
+   }
+  },
+  {
+   "say": "En dos mil veintiuno, una copia digital de ese mensaje se subastó en París por ciento siete mil euros.",
+   "sub": "En 2021, una copia digital (NFT) de ese mensaje se subastó en París por 107.000 euros.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "corte",
+    "destello": true,
+    "numero": 107000,
+    "sufijo": " €",
+    "etiqueta": "NFT subastado en 2021",
+    "palabra": "POR UN «FELIZ NAVIDAD»",
+    "en": "ciento"
+   }
+  },
+  {
+   "say": "¿Te acordás de tu primer mensaje de texto? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿Y TU PRIMER",
+      "en": "primer"
+     },
+     {
+      "texto": "*MENSAJE?*",
+      "en": "mensaje"
+     }
+    ],
+    "objeto": {
+     "tipo": "tele",
+     "texto": "¡FELIZ NAVIDAD!"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El primer mensaje de texto decía «Feliz Navidad» 📱🎄 #shorts",
+  "descripcion": "El 3 de diciembre de 1992, en Inglaterra, el ingeniero Neil Papworth, de 22 años, mandó desde una computadora el primer SMS de la historia: «Merry Christmas». Lo recibió Richard Jarvis, de Vodafone, en la fiesta de Navidad de la empresa, en un Orbitel 901 que no podía contestar. En 2021, una copia digital (NFT) de ese mensaje se subastó en París por 107.000 euros. ¿Te acordás del tuyo?",
+  "hashtags": [
+   "#SMS",
+   "#Navidad",
+   "#Historia",
+   "#Curiosidades",
+   "#Celulares"
+  ],
+  "categoria_youtube": 27
+ }
+}
