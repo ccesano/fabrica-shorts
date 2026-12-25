@@ -1,0 +1,274 @@
+{
+ "titulo": "Fueron a la Luna y fotografiaron la Tierra",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Borman": "Bórman",
+   "Lovell": "Lóvel",
+   "Anders": "Ánders"
+  }
+ },
+ "fuentes": [
+  "https://www.nasa.gov/history/afj/ap08fj/16day4_orbit4.html",
+  "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/",
+  "https://www.history.com/articles/earthrise-photo-apollo-8-anders-1968",
+  "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world",
+  "https://science.nasa.gov/earth/10-things-looking-homeward/",
+  "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+  "https://commons.wikimedia.org/wiki/File:Earthrise_-_AS08-14-2383.jpg",
+  "https://commons.wikimedia.org/wiki/File:Apollo-8-patch.png"
+ ],
+ "lineas": [
+  {
+   "say": "Fueron a la Luna y fotografiaron la Tierra.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Apolo 8",
+    "palabras": [
+     {
+      "texto": "FUERON A",
+      "en": "Fueron"
+     },
+     {
+      "texto": "LA *LUNA*",
+      "en": "Luna"
+     },
+     {
+      "texto": "Y SACARON",
+      "en": "fotografiaron"
+     },
+     {
+      "texto": "LA *TIERRA*",
+      "en": "Tierra"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veinticuatro de diciembre de mil novecientos sesenta y ocho. Nochebuena.",
+   "sub": "24 de diciembre de 1968. Nochebuena.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "en órbita lunar",
+    "palabras": [
+     {
+      "texto": "24/12/1968",
+      "en": "Veinticuatro"
+     },
+     {
+      "texto": "*NOCHEBUENA*",
+      "en": "Nochebuena"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Borman, Lovell y Anders eran los primeros humanos en dar vueltas alrededor de la Luna.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "la tripulación",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Apollo-8-patch.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Apollo-8-patch.png",
+     "credito": "NASA (diseño de Jim Lovell) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Emblema del Apolo 8"
+    },
+    "palabras": [
+     {
+      "texto": "*LOS PRIMEROS*",
+      "en": "primeros"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En la cuarta vuelta, por el horizonte de la Luna, apareció la Tierra.",
+   "emocion": 0.65,
+   "pausa": 1.1,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "etiqueta": "vuelta a la Luna",
+    "numero": 4,
+    "sufijo": "ª",
+    "palabra": "SALE LA TIERRA",
+    "en": "cuarta"
+   }
+  },
+  {
+   "say": "«¡Dios mío! ¡Miren esa imagen! Ahí sale la Tierra. ¡Qué linda!»",
+   "emocion": 0.75,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "derecha",
+    "texto": "¡Dios mío! ¡Miren esa imagen! Ahí sale la *Tierra*. ¡Qué linda!",
+    "autor": "Bill Anders, Apolo 8 (grabación de a bordo)"
+   }
+  },
+  {
+   "say": "El comandante, Borman, le dijo en broma: «No la saques, no está en el plan».",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "Borman, en broma",
+    "palabras": [
+     {
+      "texto": "NO ESTABA",
+      "en": "saques"
+     },
+     {
+      "texto": "EN EL *PLAN*",
+      "en": "plan"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Anders sacó una en blanco y negro. Y le pidió a Lovell un rollo color, rápido.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "la primera, en blanco y negro",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/AS08-13-2329.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+     "credito": "NASA / Bill Anders",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "AS08-13-2329, 24/12/1968"
+    },
+    "palabras": [
+     {
+      "texto": "*ROLLO COLOR*",
+      "en": "color"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La foto en color es «Salida de la Tierra». Para muchos, ayudó a nacer el movimiento ecologista.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "«Salida de la Tierra»",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Earthrise_-_AS08-14-2383.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Earthrise_-_AS08-14-2383.jpg",
+     "credito": "NASA / Bill Anders",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "AS08-14-2383, 24/12/1968"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.48,
+     "y": 0.43,
+     "w": 0.18,
+     "h": 0.17,
+     "texto": "nosotros",
+     "en": "Salida"
+    },
+    "palabras": [
+     {
+      "texto": "*ECOLOGISTA*",
+      "en": "ecologista"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Anders lo resumió así: «Vinimos a explorar la Luna, y lo más importante es que descubrimos la Tierra».",
+   "emocion": 0.88,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "kicker": "Bill Anders",
+    "palabras": [
+     {
+      "texto": "DESCUBRIMOS",
+      "en": "descubrimos"
+     },
+     {
+      "texto": "LA *TIERRA*",
+      "en": "Tierra"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Dónde estabas vos en la Navidad del sesenta y ocho? Contalo en los comentarios.",
+   "sub": "¿Dónde estabas vos en la Navidad del 68? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿DÓNDE",
+      "en": "Dónde"
+     },
+     {
+      "texto": "*ESTABAS VOS?*",
+      "en": "estabas"
+     }
+    ],
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 24,
+     "mes": "DICIEMBRE",
+     "anio": 1968
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Fueron a la Luna y fotografiaron la Tierra 🌍 #shorts",
+  "categoria_youtube": 27,
+  "descripcion": "24 de diciembre de 1968: Frank Borman, Jim Lovell y Bill Anders, del Apolo 8, fueron los primeros humanos en orbitar la Luna. En la cuarta vuelta vieron salir la Tierra por el horizonte lunar. «¡Dios mío! ¡Miren esa imagen! Ahí sale la Tierra. ¡Qué linda!», dijo Anders. Borman bromeó que no estaba en el plan. Anders sacó una foto en blanco y negro, pidió un rollo color y tomó «Earthrise» («Salida de la Tierra»), una imagen a la que muchos atribuyen haber impulsado el movimiento ecologista. «Vinimos a explorar la Luna, y lo más importante es que descubrimos la Tierra», dijo Anders. ¿Dónde estabas vos en esa Navidad? Imágenes: NASA / Bill Anders y emblema del Apolo 8 (NASA), dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#Apolo8",
+   "#Earthrise",
+   "#Navidad",
+   "#Historia",
+   "#Espacio"
+  ]
+ }
+}

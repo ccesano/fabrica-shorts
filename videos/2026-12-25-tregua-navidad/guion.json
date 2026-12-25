@@ -1,0 +1,248 @@
+{
+ "titulo": "En plena guerra, los enemigos jugaron a la pelota",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ninguno",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+  "https://www.iwm.org.uk/history/first-world-war/western-front/the-christmas-truce-of-1914",
+  "https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i",
+  "https://history.com/topics/christmas-truce-1914-world-war-i-soldier-accounts",
+  "https://www.si.com/soccer/2018/12/25/christmas-truce-did-british-german-soldiers-really-play-football-no-mans-land",
+  "https://commons.wikimedia.org/wiki/File:Christmas_Truce_by_Frederic_Villiers.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Enemigos en guerra jugaron a la pelota.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Navidad de 1914",
+    "palabras": [
+     {
+      "texto": "ENEMIGOS",
+      "en": "Enemigos"
+     },
+     {
+      "texto": "EN GUERRA",
+      "en": "guerra"
+     },
+     {
+      "texto": "*A LA PELOTA*",
+      "en": "pelota"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nochebuena de mil novecientos catorce. Primera Guerra Mundial.",
+   "sub": "Nochebuena de 1914. Primera Guerra Mundial.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "Bélgica y Francia",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 24,
+     "mes": "DICIEMBRE",
+     "anio": 1914,
+     "en": "Nochebuena"
+    },
+    "palabras": [
+     {
+      "texto": "*1914*",
+      "en": "catorce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ingleses y alemanes, en trincheras de barro. A veces, a unos treinta metros.",
+   "sub": "Ingleses y alemanes, en trincheras de barro. A veces, a unos 30 metros.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "etiqueta": "de una trinchera a la otra",
+    "numero": 30,
+    "sufijo": " m",
+    "palabra": "A VECES",
+    "en": "treinta"
+   }
+  },
+  {
+   "say": "Esa noche, del lado alemán, se oyeron villancicos y aparecieron arbolitos con velas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Nochebuena en las trincheras",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Christmas_Truce_by_Frederic_Villiers.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_by_Frederic_Villiers.jpg",
+     "credito": "Frederic Villiers / The Illustrated London News (1915) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Illustrated London News, 9/1/1915"
+    },
+    "palabras": [
+     {
+      "texto": "VILLANCICOS",
+      "en": "villancicos"
+     },
+     {
+      "texto": "*ARBOLITOS*",
+      "en": "arbolitos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A la mañana, salieron de las trincheras a la tierra de nadie.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "25 de diciembre",
+    "palabras": [
+     {
+      "texto": "TIERRA",
+      "en": "tierra"
+     },
+     {
+      "texto": "DE *NADIE*",
+      "en": "nadie"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se dieron la mano. Cambiaron cigarros y ron. Y en algunos lugares, apareció una pelota.",
+   "emocion": 0.55,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "ingleses y alemanes",
+    "objeto": {
+     "tipo": "pelota",
+     "en": "pelota"
+    },
+    "palabras": [
+     {
+      "texto": "*LA MANO*",
+      "en": "mano"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un teniente alemán escribió: «Los ingleses trajeron una pelota y enseguida se armó un partido muy animado».",
+   "emocion": 0.7,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "corte",
+    "texto": "Los ingleses trajeron una pelota y enseguida se armó un *partido* muy animado.",
+    "autor": "Kurt Zehmisch, teniente alemán, en su diario"
+   }
+  },
+  {
+   "say": "Los historiadores creen que no fue un partido de verdad: fue un peloteo en el barro helado.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "lo que dicen los historiadores",
+    "palabras": [
+     {
+      "texto": "PARTIDO",
+      "en": "partido",
+      "tachar_en": "peloteo"
+     },
+     {
+      "texto": "*PELOTEO*",
+      "en": "peloteo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En la mayoría de los lugares, duró poco. Los jefes de los dos lados ordenaron que no se repitiera.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "después",
+    "palabras": [
+     {
+      "texto": "PROHIBIDO",
+      "en": "ordenaron"
+     },
+     {
+      "texto": "*REPETIRLA*",
+      "en": "repitiera"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos conocías esta historia? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "cta": "Contalo en los comentarios.",
+    "titulo": [
+     {
+      "texto": "¿CONOCÍAS",
+      "en": "conocías"
+     },
+     {
+      "texto": "*ESTA HISTORIA?*",
+      "en": "historia"
+     }
+    ],
+    "objeto": {
+     "tipo": "postal",
+     "texto": "Feliz Navidad",
+     "lugar": "Frente occidental, 1914",
+     "colores": [
+      "#2e5d34",
+      "#8b1e1e"
+     ]
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "En plena guerra, los enemigos jugaron a la pelota ⚽🎄 #shorts",
+  "categoria_youtube": 17,
+  "descripcion": "Nochebuena de 1914, Primera Guerra Mundial. En varios puntos del frente occidental, en Bélgica y Francia, soldados alemanes cantaron villancicos y pusieron arbolitos con velas en sus trincheras. El 25 de diciembre, ingleses y alemanes salieron a la tierra de nadie, se dieron la mano e intercambiaron cigarros y ron. En algunos lugares apareció una pelota: el teniente alemán Kurt Zehmisch escribió que los ingleses trajeron una y enseguida se armó un partido muy animado. Para los historiadores fueron peloteos más que partidos de verdad. En la mayoría de los lugares duró poco, y los altos mandos de los dos lados ordenaron que no se repitiera. ¿Conocías esta historia? Ilustración: Frederic Villiers (The Illustrated London News, 9/1/1915), dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#TreguaDeNavidad",
+   "#Navidad",
+   "#Futbol",
+   "#Historia",
+   "#PrimeraGuerraMundial"
+  ]
+ }
+}
