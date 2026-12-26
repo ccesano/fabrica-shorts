@@ -1,0 +1,304 @@
+{
+ "titulo": "Sesenta y seis goles en una sola tarde",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Boxing Day": "Bócsin Déi",
+   "Fulham": "Fúlam",
+   "Ipswich": "Ípsuich",
+   "Graham Leggat": "Gréjam Légat",
+   "Sadio Mané": "Sadió Mané",
+   "Burnley": "Bérnli",
+   "Manchester United": "Mánchester Iunáited",
+   "United": "Iunáited",
+   "Blackburn": "Blákburn",
+   "West Ham": "Uest Jam",
+   "George Best": "Yorch Best"
+  }
+ },
+ "fuentes": [
+  "https://nationalfootballmuseum.com/stories/12-games-1963",
+  "https://www.espn.com/soccer/english-premier-league/23/blog/post/2214921/rewind-to-boxing-day-1963-story-of-66-goals-in-10-matches",
+  "https://www.fourfourtwo.com/competition/five-things-you-didnt-know-about-the-famous-boxing-day-1963-results",
+  "https://commons.wikimedia.org/wiki/File:Fulham_FC_1958.jpg",
+  "https://en.wikipedia.org/wiki/Graham_Leggat",
+  "https://www.11v11.com/matches/west-bromwich-albion-v-tottenham-hotspur-26-december-1963-77733/",
+  "https://mufcinfo.com/manupag/a-z_player_archive/a-z_player_archive_pages/best_george.html"
+ ],
+ "lineas": [
+  {
+   "say": "Sesenta y seis goles en una sola tarde.",
+   "sub": "66 goles en una sola tarde.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Inglaterra, 1963",
+    "palabras": [
+     {
+      "texto": "*66* GOLES",
+      "en": "Sesenta y seis"
+     },
+     {
+      "texto": "EN UNA",
+      "en": "una"
+     },
+     {
+      "texto": "SOLA *TARDE*",
+      "en": "tarde"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintiséis de diciembre de mil novecientos sesenta y tres. El Boxing Day, el día después de Navidad.",
+   "sub": "26 de diciembre de 1963. El Boxing Day, el día después de Navidad.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "el día después de Navidad",
+    "palabras": [
+     {
+      "texto": "26/12/1963",
+      "en": "Veintiséis"
+     },
+     {
+      "texto": "*BOXING DAY*",
+      "en": "Boxing Day"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se jugaron diez partidos de la primera división inglesa. Y llovieron los goles.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "numero": 10,
+    "etiqueta": "Primera división inglesa",
+    "palabra": "PARTIDOS",
+    "en": "diez"
+   }
+  },
+  {
+   "say": "En Londres, en una cancha embarrada, Fulham le ganó diez a uno a Ipswich.",
+   "sub": "En Londres, en una cancha embarrada, Fulham le ganó 10 a 1 a Ipswich.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "Craven Cottage, Londres",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "FULHAM",
+       10
+      ],
+      [
+       "IPSWICH",
+       1
+      ]
+     ],
+     "en": "diez"
+    },
+    "palabras": [
+     {
+      "texto": "*10 A 1*",
+      "en": "diez a uno"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Graham Leggat, el escocés de Fulham, metió tres goles en unos tres minutos.",
+   "sub": "Graham Leggat, el escocés de Fulham, metió 3 goles en unos 3 minutos.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Graham Leggat",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Fulham_FC_1958.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Fulham_FC_1958.jpg",
+     "credito": "Eskil Malmberg / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Fulham, 1958 (Leggat, abajo a la izquierda)"
+    },
+    "lupa": {
+     "x": 0.2,
+     "y": 0.34,
+     "z": 0.25,
+     "en": "Leggat"
+    },
+    "palabras": [
+     {
+      "texto": "*3 EN 3'*",
+      "en": "tres goles"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fue el hat-trick más rápido de la primera inglesa durante cincuenta y dos años, hasta Sadio Mané.",
+   "sub": "Fue el hat-trick más rápido de la primera inglesa durante 52 años, hasta Sadio Mané.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "derecha",
+    "kicker": "récord hasta 2015",
+    "palabras": [
+     {
+      "texto": "*52 AÑOS*",
+      "en": "cincuenta y dos"
+     },
+     {
+      "texto": "DE RÉCORD",
+      "en": "años"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Burnley le hizo seis a Manchester United. Blackburn, ocho a West Ham. Y así toda la tarde.",
+   "sub": "Burnley le hizo 6 a Manchester United. Blackburn, 8 a West Ham. Y así toda la tarde.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "lista",
+    "transicion": "arriba",
+    "etiqueta": "resultados del 26/12/1963",
+    "items": [
+     {
+      "texto": "Burnley 6-1 Man. United",
+      "en": "Burnley"
+     },
+     {
+      "texto": "West Ham 2-8 Blackburn",
+      "en": "Blackburn"
+     },
+     {
+      "texto": "Liverpool 6-1 Stoke",
+      "en": "Y así"
+     },
+     {
+      "texto": "West Brom 4-4 Tottenham",
+      "en": "toda"
+     }
+    ],
+    "remate": {
+     "texto": "66 GOLES",
+     "en": "tarde"
+    }
+   }
+  },
+  {
+   "say": "Dos días después, en la revancha, el United le ganó cinco a uno a Burnley.",
+   "sub": "Dos días después, en la revancha, el United le ganó 5 a 1 a Burnley.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "28/12/1963, Old Trafford",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "MAN. UNITED",
+       5
+      ],
+      [
+       "BURNLEY",
+       1
+      ]
+     ],
+     "en": "cinco"
+    },
+    "palabras": [
+     {
+      "texto": "*REVANCHA*",
+      "en": "revancha"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y un chico de diecisiete años metió su primer gol en el club: George Best.",
+   "sub": "Y un chico de 17 años metió su primer gol en el club: George Best.",
+   "emocion": 0.86,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "destello": true,
+    "kicker": "17 años, primer gol",
+    "palabras": [
+     {
+      "texto": "GEORGE",
+      "en": "George"
+     },
+     {
+      "texto": "*BEST*",
+      "en": "Best"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos viste alguna vez un partido con lluvia de goles? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿LLUVIA",
+      "en": "lluvia"
+     },
+     {
+      "texto": "DE *GOLES*?",
+      "en": "goles"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "66 goles en una sola tarde ⚽ Boxing Day 1963 #shorts",
+  "descripcion": "26 de diciembre de 1963, Boxing Day en Inglaterra. En los diez partidos de la primera división hubo 66 goles. Fulham le ganó 10 a 1 a Ipswich en Craven Cottage, con tres goles de Graham Leggat en unos tres minutos: el hat-trick más rápido de la primera inglesa hasta el de Sadio Mané en 2015. Burnley 6-1 Manchester United, West Ham 2-8 Blackburn, Liverpool 6-1 Stoke, West Brom 4-4 Tottenham. Dos días después, en la revancha, el United le ganó 5 a 1 a Burnley y George Best, de 17 años, metió su primer gol en el club. ¿Viste alguna vez una lluvia de goles así? Foto: Fulham 1958, Eskil Malmberg, dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#BoxingDay",
+   "#Futbol",
+   "#FutbolIngles",
+   "#GeorgeBest",
+   "#Historia"
+  ],
+  "categoria_youtube": 17
+ }
+}

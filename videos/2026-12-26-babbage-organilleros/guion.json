@@ -1,0 +1,286 @@
+{
+ "titulo": "Su peor enemigo fue un organito",
+ "paleta": "diario",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Charles Babbage": "Charls Bábich",
+   "Babbage": "Bábich",
+   "The Times": "de Táims"
+  }
+ },
+ "fuentes": [
+  "https://mathshistory.st-andrews.ac.uk/Biographies/Babbage/",
+  "https://standardebooks.org/ebooks/charles-babbage/passages-from-the-life-of-a-philosopher/text/chapter-26",
+  "https://www.famousscientists.org/babbage-rage-musicians-revenge/",
+  "https://www.gresham.ac.uk/node/12995",
+  "https://en.wikipedia.org/wiki/Metropolitan_Police_Act_1864",
+  "https://en.wikisource.org/wiki/The_Times/1871/Obituary/The_Late_Mr._Charles_Babbage,_F.R.S.",
+  "https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg",
+  "https://commons.wikimedia.org/wiki/File:Babbage_difference_engine_drawing.gif",
+  "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Adolphe-Eug%C3%A8ne_Disd%C3%A9ri,_Le_Joueur_d%27Orgue_(The_Organ_Grinder),_about_1853.jpg",
+  "https://priceonomics.com/charles-babbages-fight-against-street-music/",
+  "https://artsandculture.google.com/asset/le-joueur-d-orgue-the-organ-grinder/ZwHw9lMIw4NpHQ"
+ ],
+ "lineas": [
+  {
+   "say": "Su peor enemigo fue un organito.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Londres, siglo XIX",
+    "palabras": [
+     {
+      "texto": "SU PEOR",
+      "en": "peor"
+     },
+     {
+      "texto": "ENEMIGO:",
+      "en": "enemigo"
+     },
+     {
+      "texto": "UN *ORGANITO*",
+      "en": "organito"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Charles Babbage nació en Londres un veintiséis de diciembre de mil setecientos noventa y uno.",
+   "sub": "Charles Babbage nació en Londres un 26 de diciembre de 1791.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "corte",
+    "etiqueta": "Charles Babbage",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Charles_Babbage_-_1860.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg",
+     "credito": "Autor desconocido (1860) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Charles Babbage, 1860"
+    },
+    "palabras": [
+     {
+      "texto": "*26/12/1791*",
+      "en": "veintiséis"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Diseñó máquinas para calcular solas. Por eso le dicen el padre de la computadora.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "su máquina diferencial",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Babbage_difference_engine_drawing.gif",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Babbage_difference_engine_drawing.gif",
+     "credito": "Benjamin Herschel Babbage (dibujo), Harper's New Monthly Magazine / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Parte de la máquina diferencial"
+    },
+    "palabras": [
+     {
+      "texto": "*PADRE* DE LA",
+      "en": "padre"
+     },
+     {
+      "texto": "COMPUTADORA",
+      "en": "computadora"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero en su calle sonaban organitos, bandas, violines, gaitas, tambores… Y él no podía pensar.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "rasgado",
+    "etiqueta": "lo que no soportaba",
+    "items": [
+     {
+      "texto": "Organitos",
+      "en": "organitos"
+     },
+     {
+      "texto": "Bandas",
+      "en": "bandas"
+     },
+     {
+      "texto": "Violines",
+      "en": "violines"
+     },
+     {
+      "texto": "Gaitas",
+      "en": "gaitas"
+     },
+     {
+      "texto": "Tambores",
+      "en": "tambores"
+     }
+    ],
+    "remate": {
+     "texto": "NO PODÍA PENSAR",
+     "en": "pensar"
+    }
+   }
+  },
+  {
+   "say": "En unos ochenta días anotó cada interrupción. Fueron ciento sesenta y cinco.",
+   "sub": "En unos 80 días anotó cada interrupción. Fueron 165.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 165,
+    "etiqueta": "en unos 80 días",
+    "palabra": "INTERRUPCIONES",
+    "en": "ciento sesenta"
+   }
+  },
+  {
+   "say": "Calculó que el ruido le había destruido la cuarta parte de su capacidad de trabajo.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "según sus cuentas",
+    "palabras": [
+     {
+      "texto": "*1/4*",
+      "en": "cuarta"
+     },
+     {
+      "texto": "DE SU",
+      "en": "capacidad"
+     },
+     {
+      "texto": "TRABAJO",
+      "en": "trabajo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y la gente se puso del lado de los músicos: le tiraban gatos muertos y lo amenazaban.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "un organillero, hacia 1853",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Andr%C3%A9_Adolphe-Eug%C3%A8ne_Disd%C3%A9ri%2C_Le_Joueur_d%27Orgue_%28The_Organ_Grinder%29%2C_about_1853.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Adolphe-Eug%C3%A8ne_Disd%C3%A9ri,_Le_Joueur_d%27Orgue_(The_Organ_Grinder),_about_1853.jpg",
+     "credito": "André Adolphe-Eugène Disdéri, «Le Joueur d'Orgue» (hacia 1853) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Disdéri, hacia 1853"
+    },
+    "palabras": [
+     {
+      "texto": "*GATOS MUERTOS*",
+      "en": "gatos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En mil ochocientos sesenta y cuatro salió la ley que él reclamaba, contra los músicos callejeros.",
+   "sub": "En 1864 salió la ley que él reclamaba, contra los músicos callejeros.",
+   "emocion": 0.88,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "kicker": "Parlamento británico",
+    "palabras": [
+     {
+      "texto": "LEY DE",
+      "en": "ley"
+     },
+     {
+      "texto": "*1864*",
+      "en": "mil ochocientos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Murió en mil ochocientos setenta y uno. The Times dijo que llegó a casi ochenta años, «a pesar de los organilleros».",
+   "sub": "Murió en 1871. The Times dijo que llegó a casi 80 años, «a pesar de los organilleros».",
+   "emocion": 0.6,
+   "pausa": 1.1,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cita",
+    "transicion": "arriba",
+    "texto": "Casi 80 años, a pesar de sus *perseguidores* organilleros.",
+    "autor": "The Times, obituario de Babbage (1871)"
+   }
+  },
+  {
+   "say": "¿Y a vos qué ruido no te deja concentrar? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "titulo": [
+     {
+      "texto": "¿QUÉ RUIDO",
+      "en": "ruido"
+     },
+     {
+      "texto": "TE *SACA*?",
+      "en": "concentrar"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Organito"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El padre de la computadora contra los organitos 🎶 #shorts",
+  "descripcion": "Charles Babbage nació en Londres el 26 de diciembre de 1791. Diseñó máquinas de calcular (la máquina diferencial y la analítica) y por eso se lo llama el padre de la computadora. Pero no soportaba la música callejera: en unos 80 días registró 165 interrupciones y calculó que le había destruido la cuarta parte de su capacidad de trabajo. La gente tomó partido por los músicos: le tiraban gatos muertos y lo amenazaban. En 1864 salió la ley contra los músicos callejeros de Londres que él reclamaba. Cuando murió, en 1871, The Times escribió que había vivido casi 80 años «a pesar de los organilleros que lo perseguían». ¿Qué ruido no te deja concentrar? Imágenes: retrato de Babbage (1860, autor desconocido), dibujo de la máquina diferencial (Benjamin Herschel Babbage) y «Le Joueur d'Orgue» de André Adolphe-Eugène Disdéri (hacia 1853), dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#Babbage",
+   "#Computadora",
+   "#Historia",
+   "#Curiosidades",
+   "#Inventos"
+  ],
+  "categoria_youtube": 27
+ }
+}
