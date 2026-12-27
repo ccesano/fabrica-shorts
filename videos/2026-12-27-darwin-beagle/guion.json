@@ -1,0 +1,285 @@
+{
+ "titulo": "Se fue por dos años y volvió a los cinco",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Beagle": "Bígol",
+   "Plymouth": "Plímut"
+  }
+ },
+ "fuentes": [
+  "https://www.darwinproject.ac.uk/voyage-beagle",
+  "https://www.amnh.org/exhibitions/darwin/trip/five.php",
+  "https://friendsofdarwin.com/articles/darwins-rhinoceros",
+  "https://data.nhm.ac.uk/dataset/darwins-fossil-mammals/resource/036a2b5d-b45a-453b-a2ab-164a316f1690",
+  "https://www.nhm.ac.uk/discover/news/2018/april/giant-fossil-mammals-inspired-charles-darwin-theory-evolution.html",
+  "https://www.cadena3.com/noticia/caminos-de-la-historia/cuando-darwin-empezo-a-pensar-la-evolucion-en-la-argentina_518792",
+  "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+  "https://commons.wikimedia.org/wiki/File:Darwin,_detail_from_Augustus_Earle_(presumed)_-_Quarter_Deck_of_a_Man_of_War_on_Diskivery_(sic)_or_interesting_Scenes_on_an_Interesting_Voyage.jpg",
+  "https://commons.wikimedia.org/wiki/File:Orra_White_Hitchcock_drawing_of_megatherium_skeleton.png"
+ ],
+ "lineas": [
+  {
+   "say": "Se fue por dos años y volvió a los cinco.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "un viaje de Navidad",
+    "palabras": [
+     {
+      "texto": "SE FUE POR *2*",
+      "en": "dos años"
+     },
+     {
+      "texto": "VOLVIÓ",
+      "en": "volvió"
+     },
+     {
+      "texto": "A LOS *5*",
+      "en": "cinco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintisiete de diciembre de mil ochocientos treinta y uno. Un barco inglés, el Beagle, sale de Plymouth.",
+   "sub": "27 de diciembre de 1831. Un barco inglés, el Beagle, sale de Plymouth.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "HMS Beagle",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/HMS_Beagle_by_Conrad_Martens.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+     "credito": "Conrad Martens / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "El Beagle en Tierra del Fuego, por Conrad Martens"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.64,
+     "y": 0.1,
+     "w": 0.28,
+     "h": 0.66,
+     "texto": "el Beagle",
+     "en": "Beagle"
+    }
+   }
+  },
+  {
+   "say": "A bordo va un muchacho de veintidós años, como acompañante del capitán: Charles Darwin.",
+   "sub": "A bordo va un muchacho de 22 años, como acompañante del capitán: Charles Darwin.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Charles Darwin",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Darwin%2C_detail_from_Augustus_Earle_%28presumed%29_-_Quarter_Deck_of_a_Man_of_War_on_Diskivery_%28sic%29_or_interesting_Scenes_on_an_Interesting_Voyage.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Darwin,_detail_from_Augustus_Earle_(presumed)_-_Quarter_Deck_of_a_Man_of_War_on_Diskivery_(sic)_or_interesting_Scenes_on_an_Interesting_Voyage.jpg",
+     "credito": "Augustus Earle (atribuido) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Darwin (de galera), caricatura de 1832"
+    },
+    "palabras": [
+     {
+      "texto": "*DARWIN*",
+      "en": "Darwin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se mareaba tanto que escribió: el sufrimiento del mareo fue mucho peor de lo que imaginaba.",
+   "emocion": 0.5,
+   "pausa": 1.1,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "arriba",
+    "texto": "El sufrimiento del mareo fue *mucho peor* de lo que imaginaba.",
+    "autor": "Charles Darwin"
+   }
+  },
+  {
+   "say": "En septiembre de mil ochocientos treinta y dos, el barco llegó a Bahía Blanca.",
+   "sub": "En septiembre de 1832, el barco llegó a Bahía Blanca.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "corte",
+    "etiqueta": "de Inglaterra a la Argentina",
+    "desde": {
+     "nombre": "Plymouth",
+     "lat": 50.37,
+     "lon": -4.14
+    },
+    "hasta": {
+     "nombre": "Bahía Blanca",
+     "lat": -38.72,
+     "lon": -62.27
+    },
+    "resaltar": [
+     "Argentina"
+    ],
+    "vehiculo": "barco",
+    "ruta_en": "llegó",
+    "palabras": [
+     {
+      "texto": "*BAHÍA BLANCA*",
+      "en": "Bahía Blanca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En Punta Alta encontró la cabeza de un animal enorme. Tardó casi tres horas en sacarla de la roca.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "Punta Alta, 1832",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 23,
+     "mes": "septiembre",
+     "anio": 1832,
+     "en": "encontró"
+    },
+    "palabras": [
+     {
+      "texto": "UNA CABEZA",
+      "en": "cabeza"
+     },
+     {
+      "texto": "*ENORME*",
+      "en": "enorme"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En su diario anotó que parecía pariente del rinoceronte.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "lo que anotó Darwin",
+    "palabras": [
+     {
+      "texto": "¿PARIENTE DEL",
+      "en": "pariente"
+     },
+     {
+      "texto": "*RINOCERONTE*?",
+      "en": "rinoceronte"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero era un megaterio: un perezoso gigante, pariente de los perezosos que todavía viven.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Megaterio",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Orra_White_Hitchcock_drawing_of_megatherium_skeleton.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Orra_White_Hitchcock_drawing_of_megatherium_skeleton.png",
+     "credito": "Orra White Hitchcock / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Esqueleto de megaterio, por Orra White Hitchcock"
+    },
+    "lupa": {
+     "x": 0.14,
+     "y": 0.22,
+     "z": 0.25,
+     "en": "megaterio"
+    },
+    "palabras": [
+     {
+      "texto": "*PEREZOSO*",
+      "en": "perezoso gigante"
+     },
+     {
+      "texto": "GIGANTE",
+      "en": "gigante"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Volvió casi cinco años después. En mil ochocientos cincuenta y nueve publicó El origen de las especies.",
+   "sub": "Volvió casi cinco años después. En 1859 publicó El origen de las especies.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 1859,
+    "etiqueta": "El origen de las especies",
+    "palabra": "PUBLICÓ",
+    "en": "mil ochocientos cincuenta"
+   }
+  },
+  {
+   "say": "¿Sabías que Darwin anduvo por Bahía Blanca? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿DARWIN EN",
+      "en": "Darwin"
+     },
+     {
+      "texto": "*BAHÍA BLANCA*?",
+      "en": "Bahía Blanca"
+     }
+    ],
+    "cta": "Contalo en los comentarios."
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Darwin se fue por dos años, volvió a los cinco y en Bahía Blanca encontró un gigante 🦥 #shorts",
+  "descripcion": "El 27 de diciembre de 1831 el HMS Beagle salió de Plymouth con Charles Darwin, de 22 años, como acompañante del capitán Robert FitzRoy. El viaje iba a durar dos años y duró casi cinco. Darwin sufrió el mareo como nunca había imaginado. En septiembre de 1832 llegó a Bahía Blanca, y en Punta Alta encontró la cabeza de un animal enorme: tardó casi tres horas en sacarla y anotó que parecía pariente del rinoceronte. Era un megaterio, un perezoso gigante extinguido. Volvió a Inglaterra en octubre de 1836 y en 1859 publicó El origen de las especies. Imágenes: HMS Beagle, Conrad Martens; caricatura a bordo atribuida a Augustus Earle; esqueleto de megaterio, Orra White Hitchcock. Todas de dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#Darwin",
+   "#BahiaBlanca",
+   "#Historia",
+   "#Ciencia",
+   "#Megaterio"
+  ],
+  "categoria_youtube": 27
+ }
+}

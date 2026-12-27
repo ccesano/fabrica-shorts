@@ -1,0 +1,279 @@
+{
+ "titulo": "Treinta y cinco años sin salir campeón",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.elgrafico.com.ar/articulo/1088/4000/racing-campeon-2001",
+  "https://www.dawn.com/news/12402",
+  "https://www.lacapital.com.ar/ovacion/a-23-anos-la-desaparicion-racing-club-n10009613.html",
+  "https://trivela.com.br/america-do-sul/argentina/ha-20-anos-racing-encerrava-de-forma-emocionante-um-jejum-de-tres-decadas-na-argentina/",
+  "https://www.laizquierdadiario.com/Hace-15-anos-Racing-daba-la-vuelta-olimpica-mas-esperada",
+  "https://commons.wikimedia.org/wiki/File:Estadio_Presidente_Peron.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Treinta y cinco años sin salir campeón.",
+   "sub": "35 años sin salir campeón.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Racing Club",
+    "palabras": [
+     {
+      "texto": "*35* AÑOS",
+      "en": "Treinta y cinco"
+     },
+     {
+      "texto": "SIN SALIR",
+      "en": "sin salir"
+     },
+     {
+      "texto": "*CAMPEÓN*",
+      "en": "campeón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Racing no ganaba un campeonato argentino desde mil novecientos sesenta y seis.",
+   "sub": "Racing no ganaba un campeonato argentino desde 1966.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "Racing Club, Avellaneda",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#FFFFFF",
+     "color": "#6CB4E4",
+     "estilo": "rayas",
+     "nombre": "RACING",
+     "en": "Racing"
+    },
+    "palabras": [
+     {
+      "texto": "DESDE *1966*",
+      "en": "mil novecientos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el noventa y nueve, con el club en quiebra, la síndica anunció que Racing había dejado de existir.",
+   "sub": "En el 99, con el club en quiebra, la síndica anunció que Racing había dejado de existir.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "kicker": "4 de marzo de 1999",
+    "palabras": [
+     {
+      "texto": "RACING",
+      "en": "Racing"
+     },
+     {
+      "texto": "DEJÓ DE",
+      "en": "dejado"
+     },
+     {
+      "texto": "*EXISTIR*",
+      "en": "existir",
+      "tachar_en": "existir"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tres días después, aunque no lo dejaban jugar, unos treinta mil hinchas llenaron el Cilindro.",
+   "sub": "Tres días después, aunque no lo dejaban jugar, unos 30.000 hinchas llenaron el Cilindro.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "el Cilindro de Avellaneda",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Estadio_Presidente_Peron.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Estadio_Presidente_Peron.jpg",
+     "credito": "Sentencia Gráfica Estudio / Wikimedia Commons",
+     "licencia": "CC0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Estadio Presidente Perón (foto de 2013)"
+    },
+    "palabras": [
+     {
+      "texto": "*30.000*",
+      "en": "treinta mil"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En dos mil uno, con Mostaza Merlo de técnico y su frase «paso a paso», Racing llegó puntero al final.",
+   "sub": "En 2001, con Mostaza Merlo de técnico y su frase «paso a paso», Racing llegó puntero al final.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "Mostaza Merlo",
+    "palabras": [
+     {
+      "texto": "PASO",
+      "en": "frase"
+     },
+     {
+      "texto": "A *PASO*",
+      "en": "paso a paso"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero en diciembre el país estalló, y el fútbol se suspendió.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "diciembre de 2001",
+    "palabras": [
+     {
+      "texto": "EL PAÍS",
+      "en": "país"
+     },
+     {
+      "texto": "*ESTALLÓ*",
+      "en": "estalló"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El jueves veintisiete de diciembre, en la cancha de Vélez, Gabriel Loeschbor la metió de cabeza.",
+   "sub": "El jueves 27 de diciembre, en la cancha de Vélez, Gabriel Loeschbor la metió de cabeza.",
+   "emocion": 0.8,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "derecha",
+    "etiqueta": "27/12/2001, cancha de Vélez",
+    "corrida_en": "Gabriel",
+    "remate_en": "cabeza",
+    "sentido": "derecha",
+    "rivales": 1,
+    "arquero": "parado",
+    "resultado": "gol",
+    "rival_color": "#1F4E9C",
+    "palabras": [
+     {
+      "texto": "*LOESCHBOR*",
+      "en": "Loeschbor"
+     }
+    ],
+    "sello": "1-0"
+   }
+  },
+  {
+   "say": "Vélez empató a los treinta y dos del segundo tiempo. River ganó seis a uno, pero quedó a un punto.",
+   "sub": "Vélez empató a los 32 del segundo tiempo. River ganó 6 a 1, pero quedó a un punto.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "el final",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "VÉLEZ",
+       1
+      ],
+      [
+       "RACING",
+       1
+      ]
+     ],
+     "en": "empató"
+    },
+    "palabras": [
+     {
+      "texto": "A *UN PUNTO*",
+      "en": "un punto"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Racing campeón, después de treinta y cinco años.",
+   "sub": "Racing campeón, después de 35 años.",
+   "emocion": 0.9,
+   "pausa": 0.9,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "zoom",
+    "kicker": "Apertura 2001",
+    "palabras": [
+     {
+      "texto": "RACING",
+      "en": "Racing"
+     },
+     {
+      "texto": "*CAMPEÓN*",
+      "en": "campeón"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos dónde estabas aquel veintisiete de diciembre? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿DÓNDE",
+      "en": "dónde"
+     },
+     {
+      "texto": "*ESTABAS*?",
+      "en": "estabas"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Racing campeón después de 35 años, en plena crisis del 2001 ⚽ #shorts",
+  "descripcion": "27 de diciembre de 2001. Racing no ganaba un campeonato argentino desde 1966. En marzo de 1999, con el club en quiebra, la síndica anunció que había dejado de existir, y tres días después unos 30.000 hinchas llenaron el Cilindro aunque no se podía jugar. En 2001, con Reinaldo «Mostaza» Merlo y su «paso a paso», llegó puntero al final del Apertura. La crisis de diciembre suspendió el fútbol y la última fecha se jugó el jueves 27: Racing empató 1 a 1 con Vélez en el Amalfitani (gol de cabeza de Gabriel Loeschbor, empató Chirumbolo) y salió campeón un punto arriba de River, que le ganó 6 a 1 a Rosario Central. ¿Dónde estabas ese día? Foto: Estadio Presidente Perón, Sentencia Gráfica Estudio, CC0, vía Wikimedia Commons.",
+  "hashtags": [
+   "#Racing",
+   "#RacingClub",
+   "#FutbolArgentino",
+   "#Historia",
+   "#Avellaneda"
+  ],
+  "categoria_youtube": 17
+ }
+}
