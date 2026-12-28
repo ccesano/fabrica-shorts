@@ -1,0 +1,281 @@
+{
+ "titulo": "La primera función de cine",
+ "paleta": "diario",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ciudad",
+ "subtitulos": true,
+ "textura": "pelicula",
+ "voz": {
+  "pronunciar": {
+   "Lumière": "Lumiér",
+   "Méliès": "Meliés"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9",
+  "https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened",
+  "https://www.elpais.com.co/cultura/hace-130-anos-nacio-el-cine-cuando-las-imagenes-aprendieron-a-moverse-2818.html",
+  "https://www.guinnessworldrecords.com/world-records/first-cinema-in-operation",
+  "https://www.nationalgeographic.com/history/magazine/2019/01-02/creation-of-the-motion-picture-lumiere-brothers/",
+  "https://historyofinformation.com/detail.php?id=2032",
+  "https://commons.wikimedia.org/wiki/File:Programa.JPG",
+  "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_affiche,_Marcellin_Auzolle.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Dicen que el cine nació en un café.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "París",
+    "palabras": [
+     {
+      "texto": "EL CINE",
+      "en": "cine"
+     },
+     {
+      "texto": "NACIÓ",
+      "en": "nació"
+     },
+     {
+      "texto": "EN UN *CAFÉ*",
+      "en": "café"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintiocho de diciembre de mil ochocientos noventa y cinco. París.",
+   "sub": "28 de diciembre de 1895. París.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "hace 131 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 28,
+     "mes": 12,
+     "anio": 1895
+    },
+    "palabras": [
+     {
+      "texto": "*PARÍS*",
+      "en": "París"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el sótano del Grand Café, los hermanos Lumière hacen su primera función con entrada paga.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Salon Indien, Grand Café",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Programa.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Programa.JPG",
+     "credito": "Programa del Cinématographe (anónimo) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "El programa de la función"
+    },
+    "palabras": [
+     {
+      "texto": "*LUMIÈRE*",
+      "en": "Lumière"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La entrada cuesta un franco. Van unas treinta personas.",
+   "sub": "La entrada cuesta 1 franco. Van unas 30 personas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "la entrada",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "Cinématographe",
+     "nombre": "Salon Indien",
+     "campos": {
+      "precio": "1 franc",
+      "fecha": "28-12-1895"
+     },
+     "talon": "Grand Café"
+    },
+    "palabras": [
+     {
+      "texto": "*1 FRANCO*",
+      "en": "franco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se apaga la luz y pasan diez películas de unos cincuenta segundos.",
+   "sub": "Se apaga la luz y pasan 10 películas de unos 50 segundos.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 10,
+    "palabra": "PELÍCULAS",
+    "etiqueta": "de unos 50 segundos cada una",
+    "en": "diez"
+   }
+  },
+  {
+   "say": "Obreros saliendo de una fábrica, un bebé comiendo, un jardinero que termina mojado.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "afiche de 1896",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Cin%C3%A9matographe_Lumi%C3%A8re_affiche%2C_Marcellin_Auzolle.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_affiche,_Marcellin_Auzolle.jpg",
+     "credito": "Marcellin Auzolle / BnF / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Afiche del Cinématographe Lumière, 1896"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.48,
+     "y": 0.06,
+     "w": 0.38,
+     "h": 0.42,
+     "texto": "el jardinero",
+     "en": "jardinero"
+    },
+    "palabras": [
+     {
+      "texto": "*SE MUEVE*",
+      "en": "bebé"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dicen que, semanas después, con un tren que llegaba de frente, la gente se asustaba. Es una leyenda.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "kicker": "dicen que…",
+    "palabras": [
+     {
+      "texto": "UN *TREN*",
+      "en": "tren"
+     },
+     {
+      "texto": "DE FRENTE",
+      "en": "frente"
+     },
+     {
+      "texto": "¿LEYENDA?",
+      "en": "leyenda"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero el asombro fue real: en pocas semanas, miles de personas por día hacían la fila.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "enero de 1896",
+    "palabras": [
+     {
+      "texto": "*MILES*",
+      "en": "miles"
+     },
+     {
+      "texto": "POR DÍA",
+      "en": "día"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Un mago, Georges Méliès, les quiso comprar la máquina. Dicen que le contestaron: es un invento sin futuro.",
+   "emocion": 0.85,
+   "pausa": 0.9,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "derecha",
+    "kicker": "Georges Méliès",
+    "palabras": [
+     {
+      "texto": "UN INVENTO",
+      "en": "invento"
+     },
+     {
+      "texto": "*SIN FUTURO*",
+      "en": "sin futuro",
+      "tachar_en": "futuro"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Te acordás de la primera película que viste en un cine? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿Y TU PRIMERA",
+      "en": "primera"
+     },
+     {
+      "texto": "*PELÍCULA*?",
+      "en": "película"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Cine"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Dicen que el cine nació en el sótano de un café 🎬 #shorts",
+  "descripcion": "28 de diciembre de 1895, París. En el Salon Indien, el sótano del Grand Café del Boulevard des Capucines, los hermanos Auguste y Louis Lumière hicieron la que se considera la primera función pública de cine con entrada paga: un franco. Fueron unas treinta personas y vieron diez películas de unos 50 segundos: obreros saliendo de la fábrica Lumière, un bebé comiendo, un jardinero que termina mojado (El regador regado). Lo del público que escapaba de un tren que llegaba de frente (esa película se sumó semanas después) se cuenta como leyenda. En pocas semanas, miles de personas por día hacían fila. Dicen que el mago Georges Méliès quiso comprar el aparato y le respondieron que era un invento sin futuro. ¿Te acordás de tu primera película en el cine? Imágenes: programa de 1895 y afiche de Marcellin Auzolle (1896), dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#Cine",
+   "#Lumière",
+   "#Historia",
+   "#UnDíaComoHoy",
+   "#Curiosidades"
+  ],
+  "categoria_youtube": 27
+ }
+}

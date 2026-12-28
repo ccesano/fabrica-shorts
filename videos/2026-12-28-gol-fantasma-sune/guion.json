@@ -1,0 +1,280 @@
+{
+ "titulo": "El gol fantasma de Suñé",
+ "paleta": "bombonera",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://www.espn.com.ar/futbol/argentina/nota/_/id/17668158/boca-river-la-final-de-1976-que-se-definio-con-un-gol-inolvidable-de-ruben-sune",
+  "https://www.losandes.com.ar/deportes/boca-river-el-gol-que-estuvo-perdido-43-anos-y-convirtio-una-final-leyenda-n6018723",
+  "https://www.infobae.com/deportes/2019/11/16/como-lo-encontraron-y-cuanto-costo-el-video-del-gol-fantasma-del-chapa-sune/",
+  "https://442.perfil.com/2019-11-15-685054-el-misterioso-hombre-que-encontro-el-gol-fantasma-de-sune",
+  "https://commons.wikimedia.org/wiki/File:Gol_sune_vista_arco.jpg",
+  "https://commons.wikimedia.org/wiki/File:Sune_bombonera.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Ganó una final y nadie lo pudo volver a ver.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Boca – River",
+    "palabras": [
+     {
+      "texto": "GANÓ UNA *FINAL*",
+      "en": "Ganó"
+     },
+     {
+      "texto": "Y NADIE",
+      "en": "nadie"
+     },
+     {
+      "texto": "*LO VOLVIÓ A VER*",
+      "en": "volver"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintidós de diciembre de mil novecientos setenta y seis. La primera final entre Boca y River.",
+   "sub": "22 de diciembre de 1976. La primera final entre Boca y River.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Nacional 1976",
+    "palabras": [
+     {
+      "texto": "22/12/1976",
+      "en": "Veintidós"
+     },
+     {
+      "texto": "PRIMERA *FINAL*",
+      "en": "primera"
+     },
+     {
+      "texto": "BOCA – RIVER",
+      "en": "Boca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En la cancha de Racing, repleta. Y la tele lo pasaba en vivo.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "cancha de Racing",
+    "objeto": {
+     "tipo": "entrada",
+     "titulo": "Final Nacional 1976",
+     "nombre": "Boca vs. River",
+     "campos": {
+      "cancha": "Racing",
+      "fecha": "22-12-1976"
+     },
+     "talon": "Popular"
+    },
+    "palabras": [
+     {
+      "texto": "*EN VIVO*",
+      "en": "vivo"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Segundo tiempo. Passarella le hace foul a Veglio, cerca del área de River.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "27 minutos del segundo tiempo",
+    "objeto": {
+     "tipo": "reloj",
+     "minuto": 72
+    },
+    "palabras": [
+     {
+      "texto": "TIRO *LIBRE*",
+      "en": "foul"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fillol todavía estaba armando la barrera. El Chapa Suñé no esperó.",
+   "emocion": 0.7,
+   "pausa": 0.4,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "derecha",
+    "kicker": "Fillol armaba la barrera",
+    "palabras": [
+     {
+      "texto": "SUÑÉ",
+      "en": "Suñé"
+     },
+     {
+      "texto": "*NO ESPERÓ*",
+      "en": "esperó"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pateó rápido y la clavó en el ángulo. Uno a cero, Boca campeón.",
+   "sub": "Pateó rápido y la clavó en el ángulo. 1 a 0, Boca campeón.",
+   "emocion": 0.8,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "22/12/1976",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Gol_sune_vista_arco.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Gol_sune_vista_arco.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "El tiro libre de Suñé, 1976"
+    },
+    "marca": {
+     "forma": "circulo",
+     "x": 0.0,
+     "y": 0.04,
+     "w": 0.16,
+     "h": 0.24,
+     "texto": "¡adentro!",
+     "en": "ángulo"
+    },
+    "palabras": [
+     {
+      "texto": "*1 A 0*",
+      "en": "Uno"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero durante décadas no apareció ninguna filmación del gol. Lo llamaron el gol fantasma.",
+   "emocion": 0.7,
+   "pausa": 0.8,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "ni una filmación",
+    "palabras": [
+     {
+      "texto": "EL GOL",
+      "en": "gol fantasma"
+     },
+     {
+      "texto": "*FANTASMA*",
+      "en": "fantasma"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Suñé murió en dos mil diecinueve sin volver a ver su gol. Insistía en que el video estaba en algún lado.",
+   "sub": "Suñé murió en 2019 sin volver a ver su gol. Insistía en que el video estaba en algún lado.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "el Chapa Suñé",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Sune_bombonera.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Sune_bombonera.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Rubén Suñé en Boca"
+    },
+    "palabras": [
+     {
+      "texto": "*¿Y EL VIDEO?*",
+      "en": "video"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Meses después apareció un hincha con un rollo de ocho milímetros: había filmado la repetición de la tele.",
+   "sub": "Meses después apareció un hincha con un rollo de 8 mm: había filmado la repetición de la tele.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "al otro día de la final",
+    "objeto": {
+     "tipo": "tele",
+     "texto": "REPETICIÓN",
+     "en": "repetición"
+    },
+    "palabras": [
+     {
+      "texto": "ROLLO DE *8 MM*",
+      "en": "ocho"
+     }
+    ],
+    "destello": true
+   }
+  },
+  {
+   "say": "Cuarenta y tres años después, el gol fantasma volvió. ¿Vos lo viste en vivo? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿LO VISTE",
+      "en": "viste"
+     },
+     {
+      "texto": "*EN VIVO*?",
+      "en": "vivo"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El gol fantasma de Suñé: 43 años sin imágenes ⚽ #shorts",
+  "descripcion": "22 de diciembre de 1976, cancha de Racing: la primera final entre Boca y River, por el Nacional, transmitida en vivo por la tele. A los 27 minutos del segundo tiempo, Passarella le hizo foul a Veglio cerca del área; mientras Fillol armaba la barrera, el Chapa Rubén Suñé pateó rápido al ángulo. 1 a 0 y Boca campeón. Durante décadas no apareció ninguna filmación del gol y se lo llamó «el gol fantasma». Suñé murió en 2019 sin volver a verlo; insistía en que el video estaba en algún lado. Meses después, un hincha llevó a la Subcomisión de Historia de Boca un rollo de 8 mm: al día siguiente de la final había filmado la repetición apuntando la cámara a la tele. El club lo digitalizó y lo mostró en noviembre de 2019, 43 años después. ¿Vos lo viste en vivo? Fotos: autor desconocido, dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "#Boca",
+   "#River",
+   "#Suñé",
+   "#FutbolArgentino",
+   "#Historia"
+  ],
+  "categoria_youtube": 17
+ }
+}
