@@ -1,0 +1,257 @@
+{
+ "titulo": "Goodyear: murió pobre y su apellido vale millones",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "fuentes": [
+  "https://lemelson.mit.edu/resources/charles-goodyear",
+  "https://www.lindahall.org/about/news/scientist-of-the-day/charles-goodyear/",
+  "https://www.pbs.org/wgbh/theymadeamerica/whomade/goodyear_hi.html",
+  "https://www.todayifoundout.com/index.php/2015/01/luckless-rubber-maven-charles-goodyear/",
+  "https://en.wikipedia.org/wiki/Charles_Goodyear",
+  "https://commons.wikimedia.org/wiki/File:Southworth_and_Hawes_-_Charles_Goodyear_(Zeno_Fotografie)_crop.png",
+  "https://commons.wikimedia.org/wiki/File:Hair_Comb_MET_269020.jpg",
+  "https://americanheritage.com/charles-goodyear",
+  "https://www.metmuseum.org/art/collection/search/16809",
+  "https://patents.google.com/patent/US3633"
+ ],
+ "lineas": [
+  {
+   "say": "Murió pobre y su apellido vale millones.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "MURIÓ POBRE",
+      "en": "pobre"
+     },
+     {
+      "texto": "SU APELLIDO",
+      "en": "apellido"
+     },
+     {
+      "texto": "VALE *MILLONES*",
+      "en": "millones"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Charles Goodyear nace un día como hoy, en mil ochocientos, en Estados Unidos.",
+   "sub": "Charles Goodyear nace un día como hoy, en 1800, en Estados Unidos.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "New Haven, Connecticut",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 29,
+     "mes": 12,
+     "anio": 1800
+    },
+    "palabras": [
+     {
+      "texto": "*GOODYEAR*",
+      "en": "Goodyear"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En esa época, el caucho era un problema: con el calor se derretía y con el frío se partía.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "el caucho",
+    "palabras": [
+     {
+      "texto": "CON CALOR,",
+      "en": "calor"
+     },
+     {
+      "texto": "*SE DERRITE*",
+      "en": "derretía"
+     },
+     {
+      "texto": "CON FRÍO,",
+      "en": "frío"
+     },
+     {
+      "texto": "*SE PARTE*",
+      "en": "partía"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Goodyear se obsesiona con arreglarlo. Gasta todo lo que tiene y cae preso por deudas, varias veces.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "el obsesionado",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Southworth_and_Hawes_-_Charles_Goodyear_%28Zeno_Fotografie%29_crop.png",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Southworth_and_Hawes_-_Charles_Goodyear_(Zeno_Fotografie)_crop.png",
+     "credito": "Southworth & Hawes / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Charles Goodyear, daguerrotipo"
+    },
+    "lupa": {
+     "x": 0.5,
+     "y": 0.3,
+     "z": 0.25,
+     "en": "preso"
+    },
+    "palabras": [
+     {
+      "texto": "*PRESO*",
+      "en": "preso"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hasta que en mil ochocientos treinta y nueve, dicen, una muestra con azufre cae sobre una estufa caliente.",
+   "sub": "Hasta que en 1839, dicen, una muestra con azufre cae sobre una estufa caliente.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "1839",
+    "palabras": [
+     {
+      "texto": "UNA ESTUFA",
+      "en": "estufa"
+     },
+     {
+      "texto": "*CALIENTE*",
+      "en": "caliente"
+     }
+    ]
+   }
+  },
+  {
+   "say": "No se derrite: se endurece. Así empieza la vulcanización.",
+   "emocion": 0.88,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "destello": true,
+    "etiqueta": "la vulcanización",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Hair_Comb_MET_269020.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Hair_Comb_MET_269020.jpg",
+     "credito": "India Rubber Comb Company, patente de Charles Goodyear / The Metropolitan Museum of Art / Wikimedia Commons",
+     "licencia": "CC0",
+     "tratamiento": "color",
+     "recorte": true,
+     "epigrafe": "Peine de caucho vulcanizado (patente Goodyear), c. 1851"
+    },
+    "palabras": [
+     {
+      "texto": "NO SE",
+      "en": "No"
+     },
+     {
+      "texto": "*DERRITE*",
+      "en": "derrite"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La patenta en mil ochocientos cuarenta y cuatro, pero pasa años en juicios contra los que lo copian.",
+   "sub": "La patenta en 1844, pero pasa años en juicios contra los que lo copian.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "patente N° 3.633",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Estados Unidos, 1844",
+     "titular": "Goodyear patenta el caucho vulcanizado"
+    },
+    "palabras": [
+     {
+      "texto": "*JUICIOS*",
+      "en": "juicios"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Muere en mil ochocientos sesenta, debiendo doscientos mil dólares.",
+   "sub": "Muere en 1860, debiendo 200.000 dólares.",
+   "emocion": 0.7,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "izquierda",
+    "numero": 200000,
+    "prefijo": "US$ ",
+    "etiqueta": "de deudas, en 1860",
+    "palabra": "DEBÍA",
+    "en": "doscientos"
+   }
+  },
+  {
+   "say": "Él escribió que las ventajas de una carrera no deben medirse solo en dólares y centavos.",
+   "emocion": 0.6,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "arriba",
+    "texto": "Las ventajas de una carrera no deben medirse solo en *dólares y centavos*.",
+    "autor": "Charles Goodyear"
+   }
+  },
+  {
+   "say": "Las gomas Goodyear nacieron en mil ochocientos noventa y ocho, sin él. ¿Lo sabías? Contalo abajo.",
+   "sub": "Las gomas Goodyear nacieron en 1898, sin él. ¿Lo sabías? Contalo abajo.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "titulo": [
+     "SU NOMBRE,",
+     "*SIN ÉL*"
+    ],
+    "cta": "¿Lo sabías? Contalo en los comentarios"
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Murió pobre y su apellido vale millones 🛞 #shorts",
+  "descripcion": "Charles Goodyear nació el 29 de diciembre de 1800 en New Haven, Estados Unidos. En su época el caucho se derretía con el calor y se partía con el frío. Se obsesionó con arreglarlo, gastó todo y estuvo preso por deudas varias veces. En 1839 descubrió que el caucho calentado con azufre no se derretía: la vulcanización (dicen que lo notó cuando una muestra cayó sobre una estufa caliente). La patentó en 1844 (patente N° 3.633), pero pasó años en juicios contra quienes lo copiaban. Murió en 1860 debiendo unos 200.000 dólares. Había escrito que las ventajas de una carrera no deben medirse solo en dólares y centavos. La empresa de neumáticos Goodyear se fundó en 1898 en Akron y tomó su nombre en homenaje: él no tuvo nada que ver. ¿Lo sabías? Imágenes: daguerrotipo de Southworth & Hawes (dominio público) y peine de caucho vulcanizado con patente de Goodyear, India Rubber Comb Company, c. 1851, del Metropolitan Museum of Art (CC0), vía Wikimedia Commons.",
+  "hashtags": [
+   "Goodyear",
+   "inventos",
+   "historia",
+   "caucho",
+   "curiosidades"
+  ],
+  "categoria_youtube": 27
+ }
+}

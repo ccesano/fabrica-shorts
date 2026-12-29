@@ -1,0 +1,285 @@
+{
+ "titulo": "Vélez nunca había ganado nada (1968)",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://442.perfil.com/noticias/futbol/2018-12-29-659831-velez-campeon-del-68-medio-siglo-despues.phtml",
+  "https://www.elgrafico.com.ar/articulo/1088/4526/velez-campeon-del-nacional-1968",
+  "https://www.elgrafico.com.ar/articulo/%c2%a1habla-memoria!/33045/1968-%c2%a1viva-velez!",
+  "https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/22375/la-mano-que-le-quito-un-campeonato-a-river",
+  "https://www.elgrafico.com.ar/articulo/las-fotos-de-el-grafico/15365/1968-velez-la-primera-vez",
+  "https://www.infobae.com/2006/12/29/293996-se-cumplen-38-anos-velez-campeon-1968/",
+  "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+  "https://commons.wikimedia.org/wiki/File:Jose_amalfitani_1968.jpg",
+  "https://commons.wikimedia.org/wiki/File:Perfumo_bianchi_racing_velez.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Vélez nunca había ganado nada.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "Liniers",
+    "palabras": [
+     {
+      "texto": "VÉLEZ",
+      "en": "Vélez"
+     },
+     {
+      "texto": "NUNCA HABÍA",
+      "en": "nunca"
+     },
+     {
+      "texto": "*GANADO NADA*",
+      "en": "ganado"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nacional de mil novecientos sesenta y ocho. Tres equipos terminan empatados arriba.",
+   "sub": "Nacional de 1968. Tres equipos terminan empatados arriba.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "NACIONAL",
+      "en": "Nacional"
+     },
+     {
+      "texto": "*1968*",
+      "en": "sesenta"
+     },
+     {
+      "texto": "TRES EMPATADOS",
+      "en": "empatados"
+     }
+    ]
+   }
+  },
+  {
+   "say": "River, que llevaba más de diez años sin salir campeón. Racing, que había sido campeón del mundo. Y Vélez.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "izquierda",
+    "etiqueta": "empatados en la punta",
+    "items": [
+     {
+      "texto": "River",
+      "en": "River"
+     },
+     {
+      "texto": "Racing",
+      "en": "Racing"
+     },
+     {
+      "texto": "Vélez",
+      "en": "Vélez"
+     }
+    ],
+    "remate": "el más chico"
+   }
+  },
+  {
+   "say": "Se define en un triangular, en la vieja cancha de San Lorenzo.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "zoom",
+    "etiqueta": "cancha neutral",
+    "objeto": {
+     "tipo": "recorte",
+     "volanta": "Nacional 1968",
+     "titular": "Triangular en el Gasómetro"
+    },
+    "palabras": [
+     {
+      "texto": "*TRIANGULAR*",
+      "en": "triangular"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Primero, River le gana a Racing dos a cero.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "primer partido",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "RIVER",
+       2
+      ],
+      [
+       "RACING",
+       0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Después, River empata uno a uno con Vélez. Reclama una mano en el área que el árbitro no cobra.",
+   "emocion": 0.65,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "arriba",
+    "kicker": "River 1 - Vélez 1",
+    "palabras": [
+     {
+      "texto": "¿MANO?",
+      "en": "mano"
+     },
+     {
+      "texto": "*PENAL*",
+      "en": "área",
+      "tachar_en": "cobra"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Veintinueve de diciembre. Vélez le gana cuatro a dos a Racing.",
+   "sub": "29 de diciembre. Vélez le gana 4 a 2 a Racing.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "la última fecha",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "VÉLEZ",
+       4
+      ],
+      [
+       "RACING",
+       2
+      ]
+     ]
+    },
+    "objeto2": {
+     "tipo": "calendario",
+     "dia": 29,
+     "mes": 12,
+     "anio": 1968
+    }
+   }
+  },
+  {
+   "say": "Y sale campeón por primera vez en su historia.",
+   "emocion": 0.9,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "zoom",
+    "palabras": [
+     {
+      "texto": "CAMPEÓN",
+      "en": "campeón"
+     },
+     {
+      "texto": "POR PRIMERA",
+      "en": "primera"
+     },
+     {
+      "texto": "*VEZ*",
+      "en": "vez"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El presidente, don Pepe Amalfitani, enfermo, lo escuchó por radio. Los jugadores se lo dedicaron junto a su cama.",
+   "emocion": 0.6,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "destello": false,
+    "etiqueta": "José Amalfitani",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Jose_amalfitani_1968.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Jose_amalfitani_1968.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "José Amalfitani, 1968"
+    },
+    "palabras": [
+     {
+      "texto": "*DON PEPE*",
+      "en": "Pepe"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y un pibe de diecinueve años metió siete goles: Carlos Bianchi. ¿Lo sabías? Contalo en los comentarios.",
+   "sub": "Y un pibe de 19 años metió 7 goles: Carlos Bianchi. ¿Lo sabías? Contalo en los comentarios.",
+   "emocion": 0.6,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     "UN PIBE",
+     "LLAMADO",
+     "*BIANCHI*"
+    ],
+    "cta": "¿Lo sabías? Contalo en los comentarios",
+    "objeto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Perfumo_bianchi_racing_velez.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Perfumo_bianchi_racing_velez.jpg",
+     "credito": "Autor desconocido / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Bianchi y Perfumo, 1968"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Vélez nunca había ganado nada… hasta un 29 de diciembre 💙 #shorts",
+  "descripcion": "29 de diciembre de 1968. El Nacional terminó con River, Racing y Vélez empatados en la punta y se definió en un triangular en el viejo Gasómetro de San Lorenzo. River le ganó 2-0 a Racing (el campeón del mundo de 1967); después empató 1-1 con Vélez y reclamó un penal por una mano de Luis Gallo, que cubría el arco, que el árbitro Guillermo Nimo no cobró. En la última fecha Vélez le ganó 4-2 a Racing (Wehbe cerró de penal) y gritó el primer título de su historia, con Manuel Giúdice de técnico. Don Pepe Amalfitani, enfermo, lo siguió por radio y los jugadores se lo dedicaron junto a su cama. Un pibe de 19 años, Carlos Bianchi, hizo 7 goles en ese torneo. ¿Vos lo viviste? Fotos: José Amalfitani (1968) y Bianchi ante Perfumo (1968), dominio público, vía Wikimedia Commons.",
+  "hashtags": [
+   "Vélez",
+   "VelezSarsfield",
+   "Nacional1968",
+   "Amalfitani",
+   "Bianchi",
+   "FutbolArgentino",
+   "historia"
+  ],
+  "categoria_youtube": 17
+ }
+}
