@@ -1,0 +1,274 @@
+{
+ "titulo": "Gordon Banks y la atajada del siglo (1970)",
+ "paleta": "banda",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": "cancha",
+ "subtitulos": true,
+ "fuentes": [
+  "https://inside.fifa.com/es/tournaments/mens/worldcup/1970mexico/news/un-banks-brillante-neutraliza-el-testarazo-de-pele-2843137",
+  "https://www.gazetaesportiva.com/futebol/ha-50-anos-brasil-e-inglaterra-faziam-partida-historica-pela-copa-do-mundo/",
+  "https://www.rte.ie/sport/soccer/2019/0212/1029121-the-save-banks-denies-pele-in-spectacular-fashion",
+  "https://www.pressreader.com/usa/the-guardian-usa/20190213/282342566102662",
+  "https://www.fourfourtwo.com/news/im-glad-he-saved-my-header-pele-moving-tribute-magic-gordon-banks",
+  "https://commons.wikimedia.org/wiki/File:Gordon_Banks_M%C3%A9xico_70.jpg",
+  "https://commons.wikimedia.org/wiki/File:Pele_celebrating_1970.jpg",
+  "https://www.inkl.com/news/gordon-banks-on-his-famous-pele-save-i-didn-t-even-realise-i-d-made-it",
+  "https://nationalfootballmuseum.com/stories/gordon-banks-and-that-save/",
+  "https://www.tudn.com/futbol/la-atajada-del-siglo-de-banks-a-pele-cumple-50-anos"
+ ],
+ "lineas": [
+  {
+   "say": "Pelé ya estaba gritando el gol.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "kicker": "México 1970",
+    "palabras": [
+     {
+      "texto": "PELÉ YA",
+      "en": "Pelé"
+     },
+     {
+      "texto": "GRITABA",
+      "en": "gritando"
+     },
+     {
+      "texto": "*EL GOL*",
+      "en": "gol"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mundial de México, mil novecientos setenta. Inglaterra, la campeona del mundo, viaja a defender la copa.",
+   "sub": "Mundial de México 1970. Inglaterra, la campeona del mundo, viaja a defender la copa.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "la campeona viaja",
+    "desde": {
+     "nombre": "Londres",
+     "lat": 51.5,
+     "lon": -0.12
+    },
+    "hasta": {
+     "nombre": "Guadalajara",
+     "lat": 20.67,
+     "lon": -103.35
+    },
+    "resaltar": [
+     "México"
+    ],
+    "vehiculo": "avion",
+    "ruta_en": "viaja",
+    "palabras": [
+     {
+      "texto": "*MÉXICO*",
+      "en": "México"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Siete de junio, en Guadalajara, con un calor que aplastaba. Enfrente, el Brasil de Pelé.",
+   "sub": "7 de junio, en Guadalajara, con un calor que aplastaba. Enfrente, el Brasil de Pelé.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Inglaterra vs. Brasil",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 7,
+     "mes": 6,
+     "anio": 1970
+    },
+    "palabras": [
+     {
+      "texto": "*BRASIL*",
+      "en": "Brasil"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Jairzinho se escapa por la derecha y tira el centro. Pelé salta más que todos y cabecea contra el piso.",
+   "emocion": 0.65,
+   "pausa": 0.4,
+   "musica": "subida",
+   "escena": {
+    "tipo": "jugada",
+    "transicion": "derecha",
+    "etiqueta": "la jugada",
+    "sentido": "derecha",
+    "rivales": 1,
+    "arquero": "parado",
+    "resultado": "afuera",
+    "corrida_en": "escapa",
+    "remate_en": "cabecea",
+    "palabras": [
+     {
+      "texto": "DE CABEZA",
+      "en": "cabecea"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Grita gol. Pero ahí aparece Gordon Banks.",
+   "emocion": 0.8,
+   "pausa": 0.4,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "*GOL*",
+      "en": "gol",
+      "tachar_en": "aparece"
+     },
+     {
+      "texto": "GORDON",
+      "en": "Gordon"
+     },
+     {
+      "texto": "BANKS",
+      "en": "Banks"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se tira, la toca con una mano y la manda por arriba del travesaño.",
+   "emocion": 0.9,
+   "pausa": 1.0,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "zoom",
+    "palabras": [
+     {
+      "texto": "LA SACÓ",
+      "en": "toca"
+     },
+     {
+      "texto": "POR ARRIBA",
+      "en": "arriba"
+     },
+     {
+      "texto": "*DEL TRAVESAÑO*",
+      "en": "travesaño"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pelé lo contó así: en cuanto rematé de cabeza, me convencí de que había entrado.",
+   "emocion": 0.6,
+   "pausa": 1.2,
+   "sub": "Pelé lo contó así: «En cuanto rematé de cabeza, me convencí de que había entrado».",
+   "escena": {
+    "tipo": "cita",
+    "transicion": "arriba",
+    "texto": "En cuanto rematé de cabeza, me convencí de que *había entrado*.",
+    "autor": "Pelé"
+   }
+  },
+  {
+   "say": "La llamaron la atajada del siglo. Brasil ganó uno a cero igual, y después salió campeón.",
+   "sub": "La llamaron la atajada del siglo. Brasil ganó 1 a 0 igual, y después salió campeón.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Gordon Banks",
+    "palabras": [
+     {
+      "texto": "ATAJADA",
+      "en": "atajada"
+     },
+     {
+      "texto": "*DEL SIGLO*",
+      "en": "siglo"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Gordon_Banks_M%C3%A9xico_70.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Gordon_Banks_M%C3%A9xico_70.jpg",
+     "credito": "Figurita Panini México 70 / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "Figurita del Mundial 70"
+    }
+   }
+  },
+  {
+   "say": "Cuando Banks murió, Pelé escribió que se alegraba de que se la hubiera atajado: ahí empezó su amistad.",
+   "emocion": 0.7,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "destello": false,
+    "etiqueta": "Pelé en México 70",
+    "palabras": [
+     {
+      "texto": "*AMIGOS*",
+      "en": "amistad"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pele_celebrating_1970.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Pele_celebrating_1970.jpg",
+     "credito": "Associated Press / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Pelé en México 70"
+    }
+   }
+  },
+  {
+   "say": "Gordon Banks nació un día como hoy, en mil novecientos treinta y siete. ¿Viste ese Mundial? Contalo en los comentarios.",
+   "sub": "Gordon Banks nació un día como hoy, en 1937. ¿Viste ese Mundial? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     "UN DÍA COMO HOY",
+     "NACÍA *BANKS*"
+    ],
+    "cta": "¿Viste ese Mundial? Contalo en los comentarios",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Pelé ya gritaba el gol… y Banks la sacó 🧤 #shorts",
+  "descripcion": "7 de junio de 1970, Mundial de México, Guadalajara: Inglaterra, la campeona, contra el Brasil de Pelé. Centro de Jairzinho, cabezazo de Pelé contra el piso, y Gordon Banks la sacó por arriba del travesaño. Pelé dijo que estaba convencido de que había entrado; la llamaron la atajada del siglo. Brasil ganó 1 a 0 y fue campeón, y aquella atajada fue el comienzo de una amistad. Banks nació el 30 de diciembre de 1937. ¿Viste ese Mundial?",
+  "hashtags": [
+   "gordonbanks",
+   "pele",
+   "mundial1970",
+   "futbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}
