@@ -1,0 +1,275 @@
+{
+ "titulo": "San Lorenzo 1927: perdió el invicto con Boca y le ganó el campeonato",
+ "paleta": "diario",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://rsssf.org/miscellaneous/unb-sanlorenzo-48.html",
+  "https://rsssf.org/tablesa/arg27.html",
+  "https://www.elgrafico.com.ar/articulo/1038/42422/boca-vs-san-lorenzo-todos-los-datos-del-historial",
+  "https://www.elgrafico.com.ar/articulo/%c2%a1habla-memoria!/9076/1927-un-siglo-en-pequenias-historias",
+  "https://commons.wikimedia.org/wiki/File:Argentina_uruguay_san_lorenzo_tribunas.jpg",
+  "https://commons.wikimedia.org/wiki/File:Tarasconi_v_gimnasia.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Veinte meses sin perder. Y llegó Boca.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "VEINTE MESES",
+      "en": "Veinte"
+     },
+     {
+      "texto": "SIN PERDER",
+      "en": "perder"
+     },
+     {
+      "texto": "Y LLEGÓ *BOCA*",
+      "en": "Boca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "San Lorenzo de Almagro, mayo de mil novecientos veintiséis. Arranca una racha que parece no terminar nunca.",
+   "sub": "San Lorenzo de Almagro, mayo de 1926. Arranca una racha que parece no terminar nunca.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "San Lorenzo, 1926",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#1F3A93",
+     "color": "#C8102E",
+     "estilo": "rayas",
+     "nombre": "SAN LORENZO"
+    },
+    "palabras": [
+     {
+      "texto": "*LA RACHA*",
+      "en": "racha"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cuarenta y ocho partidos sin perder: cuarenta ganados y ocho empatados.",
+   "sub": "48 partidos sin perder: 40 ganados y 8 empatados.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 48,
+    "etiqueta": "invicto en primera",
+    "palabra": "PARTIDOS",
+    "en": "Cuarenta"
+   }
+  },
+  {
+   "say": "En el Gasómetro, su cancha de la avenida La Plata, nadie lo puede bajar.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "el Viejo Gasómetro",
+    "lupa": {
+     "x": 0.68,
+     "y": 0.42,
+     "z": 0.25,
+     "en": "nadie"
+    },
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Argentina_uruguay_san_lorenzo_tribunas.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Argentina_uruguay_san_lorenzo_tribunas.jpg",
+     "credito": "Antonio Palazzo (Garabito) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "El Gasómetro, 1929"
+    }
+   }
+  },
+  {
+   "say": "Hasta el último día de mil novecientos veintisiete. Viene Boca, el otro candidato al título.",
+   "sub": "Hasta el último día de 1927. Viene Boca, el otro candidato al título.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "rasgado",
+    "etiqueta": "hace 99 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 31,
+     "mes": "DICIEMBRE",
+     "anio": 1927
+    },
+    "palabras": [
+     {
+      "texto": "*BOCA*",
+      "en": "Boca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Boca gana dos a uno en el Gasómetro, con un gol de Tarasconi. Se terminó el invicto.",
+   "sub": "Boca gana 2 a 1 en el Gasómetro, con un gol de Tarasconi. Se terminó el invicto.",
+   "emocion": 0.75,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "zoom",
+    "etiqueta": "Domingo Tarasconi",
+    "palabras": [
+     {
+      "texto": "*2 A 1*",
+      "en": "dos"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Tarasconi_v_gimnasia.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Tarasconi_v_gimnasia.jpg",
+     "credito": "El Gráfico / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": true,
+     "epigrafe": "Tarasconi, goleador de Boca"
+    }
+   }
+  },
+  {
+   "say": "Pero el campeonato no terminaba ahí. Se definió a principios de mil novecientos veintiocho.",
+   "sub": "Pero el campeonato no terminaba ahí. Se definió a principios de 1928.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "palabras": [
+     {
+      "texto": "PERO…",
+      "en": "Pero"
+     },
+     {
+      "texto": "NO TERMINABA",
+      "en": "terminaba"
+     },
+     {
+      "texto": "*AHÍ*",
+      "en": "ahí"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y en la tabla final, San Lorenzo quedó primero por un punto: cincuenta y siete contra cincuenta y seis de Boca.",
+   "sub": "Y en la tabla final, San Lorenzo quedó primero por un punto: 57 contra 56 de Boca.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "campeonato 1927",
+    "objeto": {
+     "tipo": "planilla",
+     "volanta": "Tabla final",
+     "titulo": "CAMPEONATO 1927",
+     "filas": [
+      [
+       1,
+       "San Lorenzo · 57"
+      ],
+      [
+       2,
+       "Boca Juniors · 56"
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*POR UN PUNTO*",
+      "en": "punto"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Perdió el invicto con Boca… y le ganó el campeonato. Fue su tercer título de liga.",
+   "emocion": 0.8,
+   "pausa": 0.6,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "destello": false,
+    "kicker": "su tercer título",
+    "palabras": [
+     {
+      "texto": "PERDIÓ",
+      "en": "Perdió"
+     },
+     {
+      "texto": "CON BOCA…",
+      "en": "Boca"
+     },
+     {
+      "texto": "*Y FUE CAMPEÓN*",
+      "en": "ganó"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Qué vale más, un invicto o un campeonato? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿INVICTO",
+      "en": "invicto"
+     },
+     {
+      "texto": "O *CAMPEÓN*?",
+      "en": "campeonato"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "pelota"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Perdió el invicto con Boca… y le ganó el campeonato #shorts",
+  "descripcion": "San Lorenzo de Almagro no perdía desde mayo de 1926: 48 partidos invicto en primera, con 40 victorias y 8 empates (estadística de RSSSF). La racha se cortó el 31 de diciembre de 1927, en el Gasómetro: Boca ganó 2 a 1, con goles de Bissio y Tarasconi (Maglio descontó). Pero el campeonato de 1927, con 34 equipos, se definió a principios de 1928, y San Lorenzo terminó primero con 57 puntos, uno más que Boca. Fue su tercer título de liga (después de 1923 y 1924). Fotos: Antonio Palazzo (Garabito) y El Gráfico, dominio público, vía Wikimedia Commons. ¿Qué vale más, un invicto o un campeonato?",
+  "hashtags": [
+   "sanlorenzo",
+   "boca",
+   "futbolargentino",
+   "historiadelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

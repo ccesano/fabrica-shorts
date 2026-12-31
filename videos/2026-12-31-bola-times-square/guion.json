@@ -1,0 +1,266 @@
+{
+ "titulo": "La bola de Times Square nació porque prohibieron los fuegos artificiales",
+ "paleta": "atardecer",
+ "musica": {
+  "animo": "alegre"
+ },
+ "ambiente": "ciudad",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Ochs": "Ocs",
+   "Times Square": "Taims Scuér",
+   "New York Times": "Niú York Taims"
+  }
+ },
+ "fuentes": [
+  "https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square",
+  "https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/",
+  "https://www.history.com/articles/how-times-square-became-the-home-of-new-years-eve",
+  "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+  "https://abc7ny.com/post/times-square-unveils-new-years-eve-ball-2027/20200853/",
+  "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Times_Building,_New_York_City_LCCN2006681168.jpg",
+  "https://commons.wikimedia.org/wiki/File:Boston_Time-Ball.jpg",
+  "https://commons.wikimedia.org/wiki/File:Seventh_Times_Square_Ball_Closeup.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Prohibieron los fuegos. Y bajaron una bola.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "FUEGOS",
+      "en": "fuegos",
+      "tachar_en": "bola"
+     },
+     {
+      "texto": "*UNA BOLA*",
+      "en": "bola"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nueva York, mil novecientos cuatro. El New York Times estrena su torre en lo que hoy es Times Square.",
+   "sub": "Nueva York, 1904. El New York Times estrena su torre en lo que hoy es Times Square.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "Nueva York, 1904",
+    "marca": {
+     "forma": "flecha",
+     "x": 0.45,
+     "y": 0.1,
+     "w": 0.17,
+     "h": 0.25,
+     "texto": "la torre del Times",
+     "en": "torre"
+    },
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Exterior_view_of_the_Times_Building%2C_New_York_City_LCCN2006681168.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_Times_Building,_New_York_City_LCCN2006681168.jpg",
+     "credito": "Library of Congress / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "La torre del Times, c. 1905"
+    }
+   }
+  },
+  {
+   "say": "Para Año Nuevo, su dueño, Adolph Ochs, tira fuegos artificiales. Van doscientas mil personas.",
+   "sub": "Para Año Nuevo, su dueño, Adolph Ochs, tira fuegos artificiales. Van 200.000 personas.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 200000,
+    "etiqueta": "Año Nuevo en la torre",
+    "palabra": "PERSONAS",
+    "en": "doscientas"
+   }
+  },
+  {
+   "say": "Pero caen cenizas encendidas sobre la gente. Y la ciudad prohíbe los fuegos.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "CENIZAS",
+      "en": "cenizas"
+     },
+     {
+      "texto": "ENCENDIDAS",
+      "en": "encendidas"
+     },
+     {
+      "texto": "*PROHIBIDO*",
+      "en": "prohíbe"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La idea sale de las bolas horarias: bajaban a hora exacta para que los barcos pusieran en hora sus relojes.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "la bola horaria",
+    "palabras": [
+     {
+      "texto": "*A HORA EXACTA*",
+      "en": "exacta"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Boston_Time-Ball.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Boston_Time-Ball.jpg",
+     "credito": "Winslow Upton y William Babcock Hazen (eds.) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "epigrafe": "Bola horaria de Boston, 1881"
+    }
+   }
+  },
+  {
+   "say": "La arman de hierro y madera: unos trescientos veinte kilos y cien lamparitas.",
+   "sub": "La arman de hierro y madera: unos 320 kilos y 100 lamparitas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "numero": 320,
+    "etiqueta": "hierro y madera",
+    "palabra": "KILOS",
+    "en": "trescientos"
+   }
+  },
+  {
+   "say": "Medianoche del treinta y uno de diciembre de mil novecientos siete. La bajan a mano, con una soga.",
+   "sub": "Medianoche del 31 de diciembre de 1907. La bajan a mano, con una soga.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "hace 119 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 31,
+     "mes": "DICIEMBRE",
+     "anio": 1907
+    },
+    "palabras": [
+     {
+      "texto": "*A MANO*",
+      "en": "mano"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Llega abajo y se prende un cartel: mil novecientos ocho.",
+   "sub": "Llega abajo y se prende un cartel: 1908.",
+   "emocion": 0.9,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "palabras": [
+     {
+      "texto": "SE PRENDE",
+      "en": "prende"
+     },
+     {
+      "texto": "*1908*",
+      "en": "ocho"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Desde entonces baja cada año. Solo faltó en mil novecientos cuarenta y dos y cuarenta y tres, por la guerra.",
+   "sub": "Desde entonces baja cada año. Solo faltó en 1942 y 1943, por la guerra.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "arriba",
+    "etiqueta": "la bola de hoy",
+    "palabras": [
+     {
+      "texto": "*CADA AÑO*",
+      "en": "cada"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Seventh_Times_Square_Ball_Closeup.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Seventh_Times_Square_Ball_Closeup.jpg",
+     "credito": "Jtalvy / Wikimedia Commons",
+     "licencia": "CC0",
+     "tratamiento": "color",
+     "recorte": false,
+     "epigrafe": "La bola actual, 2025"
+    }
+   }
+  },
+  {
+   "say": "Esta noche vuelve a bajar. ¿Vos la vas a mirar? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "zoom",
+    "titulo": [
+     {
+      "texto": "¿LA VAS",
+      "en": "vas"
+     },
+     {
+      "texto": "*A MIRAR?*",
+      "en": "mirar"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "reloj",
+     "hora": "00:00"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Prohibieron los fuegos… y bajaron una bola #shorts",
+  "descripcion": "En 1904 el New York Times estrenó su torre en la plaza que hoy se llama Times Square, y su dueño, Adolph Ochs, festejó el Año Nuevo con fuegos artificiales: fueron unas 200.000 personas. Unos años después la ciudad los prohibió. Para reemplazarlos, el electricista del diario se inspiró en las bolas horarias, que se bajaban a hora exacta para que los barcos pusieran en hora sus relojes. La primera bola, de hierro y madera, pesaba unos 320 kilos (700 libras), tenía 100 lamparitas y se bajó a mano el 31 de diciembre de 1907. Desde entonces baja todos los años, salvo en 1942 y 1943 por las restricciones de luces de la guerra. Fotos: Library of Congress, Winslow Upton y W. B. Hazen (dominio público) y Jtalvy (CC0), vía Wikimedia Commons. ¿Vos la vas a mirar esta noche?",
+  "hashtags": [
+   "añonuevo",
+   "timessquare",
+   "nuevayork",
+   "historia",
+   "curiosidades",
+   "shorts"
+  ],
+  "categoria_youtube": "27"
+ }
+}
