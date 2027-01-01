@@ -1,0 +1,299 @@
+{
+ "titulo": "México 86: las camisetas azules compradas a pocos días de Inglaterra",
+ "paleta": "oceano",
+ "musica": {
+  "animo": "tension"
+ },
+ "ambiente": [
+  "ciudad",
+  "cancha"
+ ],
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Moschella": "Moskela",
+   "Steve Hodge": "Estiv Jodch",
+   "Azteca": "Asteca"
+  }
+ },
+ "fuentes": [
+  "https://www.elgrafico.com.ar/articulo/1088/4944/la-historia-de-la-camiseta-azul-contra-los-ingleses",
+  "https://www.tiempodesanjuan.com/tiempo-mundial/la-historia-de-la-camiseta-azul-del-86-del-capricho-de-bilardo-a-la-compra-de-cuarenta-camisetas-en-un-local-de-mexico_1784067124/amp",
+  "https://www.goal.com/es-mx/noticias/tepito-azteca-increible-historia-camisetas-argentina-mundial-1986/bltbcc4a6c991b06fa3",
+  "https://www.npr.org/2022/05/04/1096725190/maradona-hand-of-god-world-cup-shirt-auction",
+  "https://commons.wikimedia.org/wiki/File:Maradona_shilton_mano_dios.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "El gol del siglo, con una camiseta comprada.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "EL GOL",
+      "en": "gol"
+     },
+     {
+      "texto": "DEL SIGLO",
+      "en": "siglo"
+     },
+     {
+      "texto": "*COMPRADA*",
+      "en": "comprada"
+     }
+    ]
+   }
+  },
+  {
+   "say": "México, junio de mil novecientos ochenta y seis. Cuartos de final: Argentina contra Inglaterra.",
+   "sub": "México, junio de 1986. Cuartos de final: Argentina contra Inglaterra.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "cuartos de final",
+    "palabras": [
+     {
+      "texto": "MÉXICO",
+      "en": "México"
+     },
+     {
+      "texto": "JUNIO 1986",
+      "en": "junio"
+     },
+     {
+      "texto": "VS. *INGLATERRA*",
+      "en": "Inglaterra"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hay que jugar de azul, pero la suplente es pesada. Y con el calor del mediodía, pesa más.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "la camiseta suplente",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#1F4FA8",
+     "color": "#FFFFFF",
+     "estilo": "lisa"
+    },
+    "palabras": [
+     {
+      "texto": "*PESADA*",
+      "en": "pesada"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bilardo no la quiere. A pocos días del partido, Rubén Moschella recorre seis negocios del DF.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 6,
+    "etiqueta": "la búsqueda en el DF",
+    "palabra": "NEGOCIOS",
+    "en": "seis"
+   },
+   "sub": "Bilardo no la quiere. A pocos días del partido, Rubén Moschella recorre 6 negocios del DF."
+  },
+  {
+   "say": "Trae dos camisetas azules. Bilardo duda y se las muestra a Maradona. Diego elige una.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "derecha",
+    "etiqueta": "compradas en el DF",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#2A6BD1",
+     "color": "#FFFFFF",
+     "estilo": "lisa",
+     "en": "dos"
+    },
+    "objeto2": {
+     "tipo": "camiseta",
+     "base": "#173C80",
+     "color": "#FFFFFF",
+     "estilo": "lisa",
+     "en": "azules"
+    },
+    "palabras": [
+     {
+      "texto": "*DIEGO ELIGE*",
+      "en": "elige"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El día antes les cosen el escudo y les planchan números plateados, de fútbol americano.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "zoom",
+    "etiqueta": "el día antes",
+    "items": [
+     {
+      "texto": "Escudo cosido",
+      "en": "escudo"
+     },
+     {
+      "texto": "Números planchados",
+      "en": "planchan"
+     },
+     {
+      "texto": "Plateados",
+      "en": "plateados"
+     },
+     {
+      "texto": "De fútbol americano",
+      "en": "americano"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Al otro día, en el Azteca, Maradona hace la mano de Dios… y el gol del siglo.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "rasgado",
+    "etiqueta": "22 de junio de 1986",
+    "marca": {
+     "forma": "circulo",
+     "x": 0.38,
+     "y": 0.1,
+     "w": 0.2,
+     "h": 0.45,
+     "texto": "la camiseta azul",
+     "en": "Maradona"
+    },
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Maradona_shilton_mano_dios.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Maradona_shilton_mano_dios.jpg",
+     "credito": "El Gráfico (Eduardo Forte, Ricardo Alfieri Jr. o Gerardo Horovitz) / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "color",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "La mano de Dios, estadio Azteca"
+    },
+    "destello": false
+   }
+  },
+  {
+   "say": "Argentina gana dos a uno. Y una semana después, es campeona del mundo.",
+   "sub": "Argentina gana 2 a 1. Y una semana después, es campeona del mundo.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "cuartos de final",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Argentina",
+       2
+      ],
+      [
+       "Inglaterra",
+       1
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "*CAMPEONES*",
+      "en": "campeona"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En dos mil veintidós, la que le cambió a Steve Hodge se vendió en más de nueve millones de dólares.",
+   "sub": "En 2022, la que le cambió a Steve Hodge se vendió en más de 9 millones de dólares.",
+   "emocion": 0.88,
+   "pausa": 0.6,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "impacto",
+    "transicion": "corte",
+    "kicker": "subasta, 2022",
+    "palabras": [
+     {
+      "texto": "MÁS DE",
+      "en": "más"
+     },
+     {
+      "texto": "*9 MILLONES*",
+      "en": "nueve"
+     },
+     {
+      "texto": "DE DÓLARES",
+      "en": "dólares"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Te acordás de esa camiseta azul? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "izquierda",
+    "titulo": [
+     {
+      "texto": "¿TE ACORDÁS",
+      "en": "acordás"
+     },
+     {
+      "texto": "DE LA *AZUL*?",
+      "en": "azul"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#1F4FA8",
+     "color": "#FFFFFF",
+     "estilo": "lisa",
+     "numero": 10
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "El gol del siglo, con una camiseta comprada #shorts",
+  "descripcion": "México 86, cuartos de final contra Inglaterra (22/6/1986, estadio Azteca). Argentina tenía que jugar de azul, pero la camiseta suplente era pesada para el calor del mediodía. Bilardo no la quiso y, a pocos días del partido, Rubén Moschella (gerente administrativo de la AFA en el Mundial) recorrió seis negocios del DF y volvió con dos camisetas azules Le Coq Sportif. Bilardo dudaba, se las mostró a Maradona y Diego eligió una; después compraron las demás. El día antes les cosieron el escudo y les plancharon números plateados de fútbol americano. Con esa ropa llegaron la mano de Dios y el gol del siglo: 2 a 1, y una semana después, campeones del mundo. En 2022, la camiseta que Maradona le cambió a Steve Hodge se vendió en Sotheby's en unos 9,3 millones de dólares. (Los relatos difieren en detalles, como en qué negocio se compraron.) Foto: El Gráfico, dominio público, vía Wikimedia Commons. ¿Te acordás de esa camiseta azul?",
+  "hashtags": [
+   "maradona",
+   "mexico86",
+   "seleccionargentina",
+   "historiadelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}

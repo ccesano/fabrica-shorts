@@ -1,0 +1,284 @@
+{
+ "titulo": "Los que rechazaron a los Beatles: la audición de Decca, 1/1/1962",
+ "paleta": "banda",
+ "musica": {
+  "animo": "nostalgico"
+ },
+ "ambiente": "ciudad",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "voz": {
+  "pronunciar": {
+   "Beatles": "Bítels",
+   "Decca": "Deca",
+   "Liverpool": "Líverpul",
+   "Ringo": "Ringo",
+   "Pete Best": "Pit Best",
+   "Dick Rowe": "Dik Róu",
+   "Rowe": "Róu",
+   "Brian Poole and the Tremeloes": "Bráian Pul and de Trémelous",
+   "George Martin": "Yorch Martin",
+   "George Harrison": "Yorch Járison",
+   "Rolling Stones": "Rólin Stóuns",
+   "Nueva York": "Nueva York",
+   "John": "Yon",
+   "Paul": "Pol",
+   "George": "Yorch"
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/The_Beatles%27_Decca_audition",
+  "https://en.wikipedia.org/wiki/Dick_Rowe",
+  "https://www.rte.ie/entertainment/2021/0107/1188242-the-beatles-turned-down-after-london-audition-in-1962",
+  "https://ultimateclassicrock.com/the-beatles-decca-records-audition/",
+  "https://ultimateclassicrock.com/rolling-stones-sign-to-decca/",
+  "https://americansongwriter.com/how-george-harrison-was-responsible-for-the-rolling-stones-first-record-deal",
+  "https://commons.wikimedia.org/wiki/File:The_Beatles_arrive_at_JFK_Airport.jpg"
+ ],
+ "lineas": [
+  {
+   "say": "Una discográfica rechazó a los Beatles.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "RECHAZARON",
+      "en": "rechazó"
+     },
+     {
+      "texto": "A LOS",
+      "en": "los"
+     },
+     {
+      "texto": "*BEATLES*",
+      "en": "Beatles"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Primero de enero de mil novecientos sesenta y dos: audición en Decca, en Londres.",
+   "sub": "1 de enero de 1962: audición en Decca, en Londres.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "hace 65 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 1,
+     "mes": "ENERO",
+     "anio": 1962
+    },
+    "palabras": [
+     {
+      "texto": "*DECCA*",
+      "en": "Decca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Habían viajado desde Liverpool la noche de fin de año. Se perdieron, y tardaron diez horas.",
+   "sub": "Habían viajado desde Liverpool la noche de fin de año. Se perdieron, y tardaron 10 horas.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "arriba",
+    "numero": 10,
+    "etiqueta": "de Liverpool a Londres",
+    "palabra": "HORAS",
+    "en": "diez"
+   }
+  },
+  {
+   "say": "Eran John, Paul, George… y en la batería, Pete Best. Ringo todavía no estaba.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "derecha",
+    "etiqueta": "la banda, en 1962",
+    "items": [
+     {
+      "texto": "John Lennon",
+      "en": "John"
+     },
+     {
+      "texto": "Paul McCartney",
+      "en": "Paul"
+     },
+     {
+      "texto": "George Harrison",
+      "en": "George"
+     },
+     {
+      "texto": "*Pete Best*",
+      "en": "Pete"
+     }
+    ],
+    "remate": {
+     "texto": "(Ringo, todavía no)",
+     "en": "Ringo"
+    }
+   }
+  },
+  {
+   "say": "Tocaron quince canciones. Un mes después llegó la respuesta: no.",
+   "sub": "Tocaron 15 canciones. Un mes después llegó la respuesta: no.",
+   "emocion": 0.7,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "kicker": "15 canciones",
+    "palabras": [
+     {
+      "texto": "UN MES",
+      "en": "mes"
+     },
+     {
+      "texto": "DESPUÉS…",
+      "en": "después"
+     },
+     {
+      "texto": "CONTRATO",
+      "en": "respuesta",
+      "tachar_en": "no"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dicen que a su mánager le dijeron: los grupos de guitarras están pasando de moda.",
+   "emocion": 0.65,
+   "pausa": 1.0,
+   "escena": {
+    "tipo": "cita",
+    "transicion": "corte",
+    "texto": "Los grupos de guitarras están *pasando de moda*.",
+    "autor": "Atribuida a Dick Rowe, de Decca (él lo negó)"
+   }
+  },
+  {
+   "say": "Decca eligió a otra banda de ese día, Brian Poole and the Tremeloes, que vivían más cerca.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "los que sí firmaron",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "THE TREMELOES"
+    },
+    "palabras": [
+     {
+      "texto": "*MÁS CERCA*",
+      "en": "cerca"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Meses después, George Martin escuchó esa grabación y los firmó. Dos años más tarde, así llegaban a Nueva York.",
+   "emocion": 0.85,
+   "pausa": 0.6,
+   "musica": "subida",
+   "escena": {
+    "tipo": "foto",
+    "transicion": "rasgado",
+    "etiqueta": "Nueva York, 1964",
+    "palabras": [
+     {
+      "texto": "*1964*",
+      "en": "Nueva York"
+     }
+    ],
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Beatles_arrive_at_JFK_Airport.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:The_Beatles_arrive_at_JFK_Airport.jpg",
+     "credito": "United Press International / Library of Congress / Wikimedia Commons",
+     "licencia": "dominio público (EE. UU.)",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Llegada al aeropuerto JFK, febrero de 1964"
+    }
+   }
+  },
+  {
+   "say": "Y en Decca aprendieron: por consejo de George Harrison, firmaron a los Rolling Stones.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "derecha",
+    "kicker": "la revancha de Decca",
+    "partes": [
+     {
+      "palabra": {
+       "texto": "HARRISON",
+       "en": "Harrison"
+      },
+      "objeto": {
+       "tipo": "vinilo",
+       "titulo": "EL CONSEJO"
+      }
+     },
+     {
+      "palabra": {
+       "texto": "*STONES*",
+       "en": "Stones"
+      },
+      "objeto": {
+       "tipo": "vinilo",
+       "titulo": "FIRMADOS"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Vos los hubieras firmado? Contalo en los comentarios.",
+   "emocion": 0.5,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "¿LOS",
+      "en": "los"
+     },
+     {
+      "texto": "*FIRMABAS*?",
+      "en": "firmado"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "DECCA 1962"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "La discográfica que rechazó a los Beatles #shorts",
+  "descripcion": "El 1 de enero de 1962, hace 65 años, los Beatles (John Lennon, Paul McCartney, George Harrison y Pete Best en la batería; Ringo todavía no estaba) hicieron una audición en los estudios de Decca, en Londres. Habían viajado desde Liverpool la noche de fin de año y tardaron diez horas porque se perdieron. Grabaron 15 canciones, pero un mes después Decca los rechazó y firmó con Brian Poole and the Tremeloes, que audicionaron el mismo día y eran de la zona de Londres. Según la autobiografía de Brian Epstein, Dick Rowe le dijo que «los grupos de guitarras están pasando de moda»; Rowe lo negó siempre. Meses después George Martin escuchó esa misma grabación y los firmó en Parlophone (EMI), y en 1963, por recomendación de George Harrison, Rowe firmó a los Rolling Stones para Decca. Foto: United Press International (Library of Congress), dominio público en EE. UU., vía Wikimedia Commons. ¿Vos los hubieras firmado?",
+  "hashtags": [
+   "thebeatles",
+   "beatles",
+   "historiadelamusica",
+   "rock",
+   "shorts"
+  ],
+  "categoria_youtube": "10"
+ }
+}
