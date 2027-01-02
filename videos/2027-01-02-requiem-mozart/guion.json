@@ -1,0 +1,331 @@
+{
+ "titulo": "La misa de muertos que Mozart no terminó",
+ "paleta": "diario",
+ "musica": {
+  "animo": "misterio"
+ },
+ "ambiente": "ninguno",
+ "subtitulos": true,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Requiem_(Mozart)",
+  "https://en.wikipedia.org/wiki/Jahn%27s_Hall",
+  "https://en.wikipedia.org/wiki/1793_in_music",
+  "https://www.classical-music.com/features/works/requiem-mozart",
+  "https://www.eldiario.es/spin/le-pidio-mozart-escribiera-requiem-misterioso-encargo-marco-ultimos-dias-compositor-pm_1_12937014.amp.html",
+  "https://commons.wikimedia.org/wiki/File:Manuscript_of_the_last_page_of_Requiem.jpg",
+  "https://en.residentieorkest.nl/magazine/mozarts-requiem"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Süssmayr": "Süsmaier",
+   "Walsegg": "Válseg",
+   "Constanze": "Constántse",
+   "Lacrimosa": "Lacrimosa"
+  }
+ },
+ "lineas": [
+  {
+   "say": "Le encargaron una misa para un muerto.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "UNA MISA",
+      "en": "misa"
+     },
+     {
+      "texto": "PARA UN",
+      "en": "para"
+     },
+     {
+      "texto": "*MUERTO*",
+      "en": "muerto"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Viena, mil setecientos noventa y uno. Un desconocido le pide a Mozart un réquiem, y le exige secreto.",
+   "sub": "Viena, 1791. Un desconocido le pide a Mozart un réquiem, y le exige secreto.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "estilo": "maquina",
+    "transicion": "corte",
+    "kicker": "Viena, 1791",
+    "palabras": [
+     {
+      "texto": "UN RÉQUIEM",
+      "en": "réquiem"
+     },
+     {
+      "texto": "EN *SECRETO*",
+      "en": "secreto"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mozart tenía treinta y cinco años, y terminaba La flauta mágica. Lo fue postergando.",
+   "sub": "Mozart tenía 35 años y terminaba «La flauta mágica». Lo fue postergando.",
+   "emocion": 0.45,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "Mozart, 1791",
+    "objeto": {
+     "tipo": "planilla",
+     "volanta": "pendientes",
+     "titulo": "Mozart, 1791",
+     "filas": [
+      [
+       1,
+       "La flauta mágica"
+      ],
+      [
+       2,
+       "Réquiem (secreto)"
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "35 AÑOS",
+      "en": "treinta y cinco"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dicen que se convenció de que esa misa era para su propio funeral.",
+   "emocion": 0.7,
+   "pausa": 0.8,
+   "musica": "silencio",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "zoom",
+    "kicker": "dicen que…",
+    "palabras": [
+     {
+      "texto": "¿PARA SU",
+      "en": "para"
+     },
+     {
+      "texto": "*PROPIO*",
+      "en": "propio"
+     },
+     {
+      "texto": "FUNERAL?",
+      "en": "funeral"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Murió el cinco de diciembre. En su manuscrito, el Lacrimosa se corta a los ocho compases.",
+   "sub": "Murió el 5 de diciembre. En su manuscrito, el «Lacrimosa» se corta a los ocho compases.",
+   "emocion": 0.75,
+   "pausa": 0.7,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "derecha",
+    "etiqueta": "5 de diciembre de 1791",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Manuscript_of_the_last_page_of_Requiem.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Manuscript_of_the_last_page_of_Requiem.jpg",
+     "credito": "W. A. Mozart / Biblioteca Nacional de Austria, vía Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "sepia",
+     "recorte": false,
+     "profundidad": false,
+     "epigrafe": "Lacrimosa, de puño y letra de Mozart"
+    },
+    "lupa": {
+     "x": 0.22,
+     "y": 0.22,
+     "z": 0.25,
+     "en": "Lacrimosa"
+    },
+    "palabras": [
+     {
+      "texto": "8 COMPASES",
+      "en": "ocho compases"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su viuda, Constanze, quería cobrar el resto. En secreto, lo completó un alumno, Süssmayr.",
+   "emocion": 0.55,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "dupla",
+    "transicion": "arriba",
+    "kicker": "después de Mozart",
+    "partes": [
+     {
+      "palabra": "COBRAR",
+      "objeto": {
+       "tipo": "planilla",
+       "volanta": "el encargo",
+       "titulo": "Pago",
+       "filas": [
+        [
+         1,
+         "Adelanto: cobrado"
+        ],
+        [
+         2,
+         "El resto: pendiente"
+        ]
+       ]
+      }
+     },
+     {
+      "palabra": "TERMINAR",
+      "objeto": {
+       "tipo": "planilla",
+       "volanta": "Réquiem",
+       "titulo": "K. 626",
+       "filas": [
+        [
+         1,
+         "Mozart"
+        ],
+        [
+         2,
+         "Eybler"
+        ],
+        [
+         3,
+         "Süssmayr"
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Y el desconocido? Era un conde, Walsegg. La misa era para su esposa, muerta a los veinte años.",
+   "sub": "¿Y el desconocido? Era un conde, Walsegg. La misa era para su esposa, muerta a los 20 años.",
+   "emocion": 0.7,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "el desconocido",
+    "palabras": [
+     {
+      "texto": "EL CONDE",
+      "en": "conde"
+     },
+     {
+      "texto": "*WALSEGG*",
+      "en": "Walsegg"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y, al parecer, la quería hacer pasar por propia.",
+   "emocion": 0.85,
+   "pausa": 0.8,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "al parecer…",
+    "objeto": {
+     "tipo": "planilla",
+     "volanta": "Réquiem K. 626",
+     "titulo": "¿Autor?",
+     "filas": [
+      [
+       1,
+       "Mozart"
+      ],
+      [
+       2,
+       "¿Walsegg?"
+      ]
+     ]
+    },
+    "palabras": [
+     {
+      "texto": "COMO *PROPIA*",
+      "en": "propia"
+     }
+    ],
+    "destello": false
+   }
+  },
+  {
+   "say": "Pero el dos de enero de mil setecientos noventa y tres, como hoy, se estrenó en Viena a beneficio de la viuda.",
+   "sub": "Pero el 2 de enero de 1793, como hoy, se estrenó en Viena a beneficio de la viuda.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "izquierda",
+    "etiqueta": "hace 234 años, como hoy",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 2,
+     "mes": "ENERO",
+     "anio": 1793
+    },
+    "palabras": [
+     {
+      "texto": "A *BENEFICIO*",
+      "en": "beneficio"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Juntó más de trescientos ducados de oro. ¿Vos lo escuchaste alguna vez? Contalo en los comentarios.",
+   "sub": "Juntó más de 300 ducados de oro. ¿Vos lo escuchaste alguna vez? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "derecha",
+    "titulo": [
+     {
+      "texto": "+300 DUCADOS",
+      "en": "trescientos"
+     },
+     {
+      "texto": "¿LO *ESCUCHASTE?*",
+      "en": "escuchaste"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "vinilo",
+     "titulo": "Réquiem K. 626"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "La misa de muertos que Mozart no terminó #shorts",
+  "descripcion": "En 1791, un desconocido le encargó a Mozart, en secreto y a través de intermediarios, una misa de réquiem. Mozart, que tenía 35 años y estaba terminando «La flauta mágica», la fue postergando. Según contó después su viuda, Constanze, llegó a decir que la estaba escribiendo para su propio funeral (eso se cuenta como leyenda). Murió el 5 de diciembre de 1791 y dejó el Réquiem sin terminar: el «Lacrimosa» se corta a los ocho compases. Constanze, que quería cobrar el resto del encargo, lo hizo completar en secreto; después de un intento de Joseph Eybler, lo terminó Franz Xaver Süssmayr, alumno de Mozart. El que lo había encargado era el conde Franz von Walsegg, para homenajear a su esposa Anna, muerta a los 20 años, y al parecer pensaba hacerlo pasar como obra propia. El 2 de enero de 1793 se estrenó en Viena, en un concierto a beneficio de Constanze organizado por el barón van Swieten, que juntó más de 300 ducados de oro. Imagen: manuscrito de Mozart (Biblioteca Nacional de Austria), dominio público, vía Wikimedia Commons. ¿Lo escuchaste alguna vez?",
+  "hashtags": [
+   "mozart",
+   "requiem",
+   "musicaclasica",
+   "historia",
+   "shorts"
+  ],
+  "categoria_youtube": "10"
+ }
+}

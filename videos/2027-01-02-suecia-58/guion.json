@@ -1,0 +1,294 @@
+{
+ "titulo": "Seis a uno, y a la vuelta, monedas",
+ "paleta": "bosque",
+ "musica": {
+  "animo": "epico"
+ },
+ "ambiente": "cancha",
+ "textura": "pelicula",
+ "subtitulos": true,
+ "fuentes": [
+  "https://espndeportes.espn.com/futbol/mundial/nota/_/id/4158773/argentina-sufrio-su-peor-desastre-en-suecia-1958",
+  "https://www.elgrafico.com.ar/articulo/1090/31835/1958-era-pan-comido-fue-desastre",
+  "https://en.wikipedia.org/wiki/Disaster_of_Sweden",
+  "https://www.infobae.com/2012/06/14/653468-argentina-sufria-la-peor-derrota-un-mundial-el-desastre-suecia-1958/",
+  "https://commons.wikimedia.org/wiki/File:AmadeoCarrizo.jpg",
+  "https://www.mdzol.com/deportes/2020/3/20/suecia-58-la-mancha-indeleble-de-la-brillante-carrera-de-carrizo-68400.html",
+  "https://rsssf.org/miscellaneous/stabile-cintl.html"
+ ],
+ "voz": {
+  "pronunciar": {
+   "Stábile": "Stábile"
+  }
+ },
+ "lineas": [
+  {
+   "say": "Seis a uno, y los recibieron a monedazos.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "golpe",
+    "palabras": [
+     {
+      "texto": "6 A 1",
+      "en": "Seis a uno"
+     },
+     {
+      "texto": "Y A",
+      "en": "recibieron"
+     },
+     {
+      "texto": "*MONEDAZOS*",
+      "en": "monedazos"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Suecia, mil novecientos cincuenta y ocho. Argentina volvía a un Mundial después de veinticuatro años.",
+   "sub": "Suecia 1958. Argentina volvía a un Mundial después de 24 años.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "mapa",
+    "transicion": "zoom",
+    "etiqueta": "Suecia 1958",
+    "desde": {
+     "nombre": "Buenos Aires",
+     "lat": -34.6,
+     "lon": -58.38
+    },
+    "hasta": {
+     "nombre": "Suecia",
+     "lat": 56.05,
+     "lon": 12.69
+    },
+    "resaltar": [
+     "Suecia"
+    ],
+    "vehiculo": "avion",
+    "ruta_en": "volvía",
+    "palabras": [
+     {
+      "texto": "24 AÑOS DESPUÉS",
+      "en": "veinticuatro años"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Era campeona sudamericana, y el presidente de la AFA decía: «Nos sobran jugadores».",
+   "emocion": 0.55,
+   "pausa": 0.9,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "izquierda",
+    "kicker": "Colombo, presidente de la AFA",
+    "palabras": [
+     {
+      "texto": "NOS SOBRAN",
+      "en": "sobran"
+     },
+     {
+      "texto": "*JUGADORES*",
+      "en": "jugadores",
+      "tachar_en": "jugadores"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero sus estrellas jóvenes, Maschio, Angelillo y Sívori, jugaban en Italia. No los llamaron.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "lista",
+    "transicion": "derecha",
+    "etiqueta": "se fueron a Italia",
+    "items": [
+     "Maschio",
+     "Angelillo",
+     "Sívori"
+    ],
+    "remate": "NO LOS LLAMARON"
+   }
+  },
+  {
+   "say": "Debut: tres a uno abajo con Alemania. Después, tres a uno a Irlanda del Norte.",
+   "sub": "Debut: 3 a 1 abajo con Alemania. Después, 3 a 1 a Irlanda del Norte.",
+   "emocion": 0.5,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "collage",
+    "transicion": "arriba",
+    "etiqueta": "primera ronda",
+    "objeto": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Alemania",
+       3
+      ],
+      [
+       "Argentina",
+       1
+      ]
+     ]
+    },
+    "objeto2": {
+     "tipo": "marcador",
+     "filas": [
+      [
+       "Argentina",
+       3
+      ],
+      [
+       "Irlanda del N.",
+       1
+      ]
+     ],
+     "en": "Irlanda"
+    },
+    "palabras": [
+     {
+      "texto": "UNA Y UNA",
+      "en": "Después"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Quince de junio, contra Checoslovaquia. Al entretiempo perdía tres a cero.",
+   "sub": "15 de junio, contra Checoslovaquia. Al entretiempo perdía 3 a 0.",
+   "emocion": 0.65,
+   "pausa": 0.5,
+   "musica": "subida",
+   "escena": {
+    "tipo": "collage",
+    "transicion": "corte",
+    "etiqueta": "Helsingborg, última fecha",
+    "objeto": {
+     "tipo": "calendario",
+     "dia": 15,
+     "mes": "JUNIO",
+     "anio": 1958
+    },
+    "objeto2": {
+     "tipo": "reloj",
+     "minuto": 45,
+     "en": "entretiempo"
+    },
+    "palabras": [
+     {
+      "texto": "*3 A 0*",
+      "en": "tres a cero"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Terminó seis a uno. La peor derrota de Argentina en la historia de los Mundiales.",
+   "sub": "Terminó 6 a 1. La peor derrota de Argentina en la historia de los Mundiales.",
+   "emocion": 0.85,
+   "pausa": 0.7,
+   "musica": "golpe",
+   "escena": {
+    "tipo": "cifra",
+    "transicion": "zoom",
+    "etiqueta": "Checoslovaquia 6 · Argentina 1",
+    "numero": 6,
+    "en": "seis",
+    "palabra": "GOLES EN CONTRA",
+    "destello": true
+   }
+  },
+  {
+   "say": "A la vuelta, en Ezeiza, los esperaban con insultos y una lluvia de monedas.",
+   "emocion": 0.75,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "golpe",
+    "transicion": "rasgado",
+    "kicker": "Ezeiza, junio de 1958",
+    "palabras": [
+     {
+      "texto": "UNA LLUVIA",
+      "en": "lluvia"
+     },
+     {
+      "texto": "DE *MONEDAS*",
+      "en": "monedas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El arquero, Carrizo, fue el más criticado. Le dijeron vendepatria y tardó seis años en volver a la Selección.",
+   "sub": "El arquero, Amadeo Carrizo, fue el más criticado. Le dijeron «vendepatria» y recién volvió a la Selección en 1964.",
+   "emocion": 0.6,
+   "pausa": 0.5,
+   "escena": {
+    "tipo": "foto",
+    "transicion": "izquierda",
+    "etiqueta": "el más criticado",
+    "foto": {
+     "tipo": "foto",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/AmadeoCarrizo.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:AmadeoCarrizo.jpg",
+     "credito": "El Gráfico / Wikimedia Commons",
+     "licencia": "dominio público",
+     "tratamiento": "byn",
+     "recorte": false,
+     "epigrafe": "Amadeo Carrizo"
+    },
+    "palabras": [
+     {
+      "texto": "*VENDEPATRIA*",
+      "en": "vendepatria"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y Stábile, técnico desde el treinta y nueve, dejó el cargo. ¿Te lo contaron en casa? Contalo en los comentarios.",
+   "sub": "Y Stábile, técnico desde 1939, dejó el cargo. ¿Te lo contaron en casa? Contalo en los comentarios.",
+   "emocion": 0.55,
+   "pausa": 0.8,
+   "escena": {
+    "tipo": "cierre",
+    "transicion": "arriba",
+    "titulo": [
+     {
+      "texto": "EL DESASTRE",
+      "en": "Stábile"
+     },
+     {
+      "texto": "DE *SUECIA*",
+      "en": "dejó el cargo"
+     }
+    ],
+    "cta": "Contalo en los comentarios.",
+    "objeto": {
+     "tipo": "camiseta",
+     "base": "#FBFAF5",
+     "color": "#7FB8E6",
+     "estilo": "rayas",
+     "numero": "58"
+    }
+   }
+  }
+ ],
+ "publicar": {
+  "titulo": "Seis a uno, y a la vuelta, monedas #shorts",
+  "descripcion": "Mundial de Suecia 1958: Argentina volvía a una Copa del Mundo después de 24 años, como campeona sudamericana, y con el presidente de la AFA, Raúl Colombo, diciendo que «nos sobran jugadores», y sin los «carasucias» Maschio, Angelillo y Sívori, que se habían ido a jugar a Italia. Perdió 3-1 con Alemania Federal, le ganó 3-1 a Irlanda del Norte y el 15 de junio, en Helsingborg, cayó 6-1 con Checoslovaquia (3-0 en el primer tiempo): la peor derrota de su historia en un Mundial, conocida como «el desastre de Suecia». A la vuelta, en Ezeiza, los recibieron con insultos y monedas. Amadeo Carrizo fue el más criticado y volvió a la Selección recién en 1964, y Guillermo Stábile, técnico desde 1939, dejó el cargo (volvería brevemente en 1960). Foto: El Gráfico, dominio público, vía Wikimedia Commons. ¿Te lo contaron en casa?",
+  "hashtags": [
+   "seleccionargentina",
+   "mundiales",
+   "futbolargentino",
+   "historiadelfutbol",
+   "shorts"
+  ],
+  "categoria_youtube": "17"
+ }
+}
